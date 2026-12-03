@@ -1,0 +1,1 @@
+Estoy estudiando esto porque lo siguen preguntando en las entrevistas, aunque deberían enfocarse en otras cosas, como la seguridad, la criptografía poscuántica o el uso de algoritmos eficientes para optimizar tareas, tokens, etc.
