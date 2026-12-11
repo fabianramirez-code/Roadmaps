@@ -141,76 +141,76 @@ Retirar la marca `(sin verificar)` solo tras confirmar en https://openjdk.org/pr
 
 ## Temas
 
-### Historia y ediciones
-- [x] Historia de Java (Sun, Oracle, OpenJDK) — hitos desde JDK 1.0 hasta hoy; ver [[Java 07 - Versiones y migracion]]
-- [x] Ediciones: Java SE, Java EE renombrado a Jakarta EE, Java ME — qué cubre cada una
-- [x] JDK vs JRE vs JVM — qué contiene cada uno y por qué el JRE ya no se distribuye por separado
-- [x] WORA (write once, run anywhere) — cómo lo logran bytecode y JVM; sus límites reales
-- [ ] Compilación a bytecode y ejecución — ciclo fuente, `.class`, carga, interpretación y JIT
-- [ ] Cadencia de releases — un release cada seis meses (marzo y septiembre), JEP 322 (Java 10)
-- [ ] Política LTS — LTS cada dos años: 8, 11, 17, 21, 25, próximo 29 (sept 2027)
-- [ ] Proceso JEP / JCP / OpenJDK — quién propone, quién aprueba, qué es una JSR
-- [ ] Preview e incubator — qué son, cómo se habilitan (`--enable-preview --release N`, módulos `jdk.incubator.*`)
-- [ ] Ciclo de vida de una característica — incubator, preview 1..N, final, deprecación, eliminación
+### 01_1 Historia y ediciones
+- [x] 1.1 Historia de Java (Sun, Oracle, OpenJDK) — hitos desde JDK 1.0 hasta hoy; ver [[Java 07 - Versiones y migracion]]
+- [x] 1.2 Ediciones: Java SE, Java EE renombrado a Jakarta EE, Java ME — qué cubre cada una
+- [x] 1.3 JDK vs JRE vs JVM — qué contiene cada uno y por qué el JRE ya no se distribuye por separado
+- [x] 1.4 WORA (write once, run anywhere) — cómo lo logran bytecode y JVM; sus límites reales
+- [ ] 1.5 Compilación a bytecode y ejecución — ciclo fuente, `.class`, carga, interpretación y JIT
+- [ ] 1.6 Cadencia de releases — un release cada seis meses (marzo y septiembre), JEP 322 (Java 10)
+- [ ] 1.6 Política LTS — LTS cada dos años: 8, 11, 17, 21, 25, próximo 29 (sept 2027)
+- [ ] 1.6 Proceso JEP / JCP / OpenJDK — quién propone, quién aprueba, qué es una JSR
+- [ ] 1.7 Preview e incubator — qué son, cómo se habilitan (`--enable-preview --release N`, módulos `jdk.incubator.*`)
+- [ ] 1.7 Ciclo de vida de una característica — incubator, preview 1..N, final, deprecación, eliminación
 
-### Distribuciones y licencias
-- [ ] Oracle JDK vs OpenJDK — diferencias de licencia (NFTC) y soporte
-- [ ] Eclipse Temurin — distribución comunitaria de referencia
-- [ ] Amazon Corretto — soporte a largo plazo gratuito
-- [ ] Azul Zulu — builds y soporte comercial
-- [ ] BellSoft Liberica — incluye variantes con JavaFX
-- [ ] Microsoft Build of OpenJDK
-- [ ] GraalVM — JIT Graal y native image; la línea 25.x sigue a JDK 25
-- [ ] Criterios para elegir distribución — soporte, fecha de fin de actualizaciones, licencia, certificación TCK
-- [ ] Fin de actualizaciones gratuitas por versión — Oracle JDK 17 gratis terminó en oct 2024; Temurin 17 al menos hasta oct 2027; Temurin 21 al menos hasta dic 2029
+### 01_2 Distribuciones y licencias
+- [ ] 2.1 Oracle JDK vs OpenJDK — diferencias de licencia (NFTC) y soporte
+- [ ] 2.1 Eclipse Temurin — distribución comunitaria de referencia
+- [ ] 2.1 Amazon Corretto — soporte a largo plazo gratuito
+- [ ] 2.2 Azul Zulu — builds y soporte comercial
+- [ ] 2.2 BellSoft Liberica — incluye variantes con JavaFX
+- [ ] 2.2 Microsoft Build of OpenJDK
+- [ ] 2.3 GraalVM — JIT Graal y native image; la línea 25.x sigue a JDK 25
+- [ ] 2.3 Criterios para elegir distribución — soporte, fecha de fin de actualizaciones, licencia, certificación TCK
+- [ ] 2.4 Fin de actualizaciones gratuitas por versión — Oracle JDK 17 gratis terminó en oct 2024; Temurin 17 al menos hasta oct 2027; Temurin 21 al menos hasta dic 2029
 
-### Instalación y gestión de versiones
-- [ ] Instalar un JDK manualmente — `JAVA_HOME` y `PATH`
-- [ ] SDKMAN — instalar, listar y cambiar JDKs (Linux/macOS/WSL)
-- [ ] [[Jabba]] — gestor de JDKs en Windows
-- [ ] [[Scoop]] — instalar JDKs en Windows con buckets
-- [ ] Verificar versión activa — `java -version`, `javac -version`, `java --version`
-- [ ] Mantener JDK 8, 11, 17, 21 y 25 en paralelo — para reproducir código legado
-- [ ] Formato de número de versión — `Runtime.version()`, esquema `feature.interim.update.patch`
+### 01_3 Instalación y gestión de versiones
+- [ ] 3.1 Instalar un JDK manualmente — `JAVA_HOME` y `PATH`
+- [ ] 3.1 SDKMAN — instalar, listar y cambiar JDKs (Linux/macOS/WSL)
+- [ ] 3.1 [[Jabba]] — gestor de JDKs en Windows
+- [ ] 3.2 [[Scoop]] — instalar JDKs en Windows con buckets
+- [ ] 3.2 Verificar versión activa — `java -version`, `javac -version`, `java --version`
+- [ ] 3.2 Mantener JDK 8, 11, 17, 21 y 25 en paralelo — para reproducir código legado
+- [ ] 3.3 Formato de número de versión — `Runtime.version()`, esquema `feature.interim.update.patch`
 
-### Herramientas de línea de comandos
-- [ ] `javac` — opciones `-d`, `-cp`, `--release`, `-Xlint`, `-parameters`
-- [ ] `java` — lanzar clase, JAR (`-jar`), módulo (`-m`)
-- [ ] Lanzamiento de archivo fuente único — `java Hola.java` (Java 11+, JEP 330)
-- [ ] Lanzamiento de múltiples archivos fuente — Java 22+ (JEP 458)
-- [ ] `jshell` — REPL (Java 9+, JEP 222)
-- [ ] `jar` — crear, listar y extraer JARs; manifest
-- [ ] `javadoc` — generar documentación, snippets (Java 18+, JEP 413), comentarios Markdown (Java 23+, JEP 467)
-- [ ] `javap` — desensamblar bytecode (`-c -v -p`)
-- [ ] `jdeps` — análisis de dependencias entre módulos y paquetes
-- [ ] `jdeprscan` — detectar uso de APIs deprecadas
-- [ ] `jlink` — runtime a medida (Java 9+, JEP 282)
-- [ ] `jpackage` — instaladores nativos (incubator en 14, final en 16, JEP 392)
-- [ ] `jcmd` — comando de diagnóstico universal de la JVM
-- [ ] `jps`, `jstack`, `jmap`, `jstat`, `jinfo` — diagnóstico básico
-- [ ] `jfr` y `jconsole`/`jvisualvm` (este último ya no está en el JDK)
-- [ ] `jarsigner`, `keytool` — firma y almacenes de claves
-- [ ] `jmod`, `jimage` — formatos internos de módulos
-- [ ] `jwebserver` — Simple Web Server (Java 18+, JEP 408)
-- [ ] `jhsdb` y `serialver` — usos puntuales
-- [ ] Herramientas retiradas — `javah` (eliminado en 10), `jjs`/Nashorn (eliminado en 15, JEP 372), Pack200 (eliminado en 14, JEP 367)
+### 01_4 Herramientas de línea de comandos
+- [ ] 4.1 `javac` — opciones `-d`, `-cp`, `--release`, `-Xlint`, `-parameters`
+- [ ] 4.1 `java` — lanzar clase, JAR (`-jar`), módulo (`-m`)
+- [ ] 4.1 Lanzamiento de archivo fuente único — `java Hola.java` (Java 11+, JEP 330)
+- [ ] 4.2 Lanzamiento de múltiples archivos fuente — Java 22+ (JEP 458)
+- [ ] 4.2 `jshell` — REPL (Java 9+, JEP 222)
+- [ ] 4.2 `jar` — crear, listar y extraer JARs; manifest
+- [ ] 4.3 `javadoc` — generar documentación, snippets (Java 18+, JEP 413), comentarios Markdown (Java 23+, JEP 467)
+- [ ] 4.3 `javap` — desensamblar bytecode (`-c -v -p`)
+- [ ] 4.3 `jdeps` — análisis de dependencias entre módulos y paquetes
+- [ ] 4.4 `jdeprscan` — detectar uso de APIs deprecadas
+- [ ] 4.4 `jlink` — runtime a medida (Java 9+, JEP 282)
+- [ ] 4.4 `jpackage` — instaladores nativos (incubator en 14, final en 16, JEP 392)
+- [ ] 4.5 `jcmd` — comando de diagnóstico universal de la JVM
+- [ ] 4.5 `jps`, `jstack`, `jmap`, `jstat`, `jinfo` — diagnóstico básico
+- [ ] 4.5 `jfr` y `jconsole`/`jvisualvm` (este último ya no está en el JDK)
+- [ ] 4.6 `jarsigner`, `keytool` — firma y almacenes de claves
+- [ ] 4.6 `jmod`, `jimage` — formatos internos de módulos
+- [ ] 4.6 `jwebserver` — Simple Web Server (Java 18+, JEP 408)
+- [ ] 4.7 `jhsdb` y `serialver` — usos puntuales
+- [ ] 4.8 Herramientas retiradas — `javah` (eliminado en 10), `jjs`/Nashorn (eliminado en 15, JEP 372), Pack200 (eliminado en 14, JEP 367)
 
-### Código, paquetes y módulos
-- [ ] Classpath — resolución y orden, wildcard `lib/*`
-- [ ] Module path — diferencia con classpath; ver [[Java 10 - Plataforma avanzada]]
-- [ ] Paquetes y estructura de directorios — convención dominio inverso
-- [ ] JAR, manifest — `Main-Class`, `Class-Path`, `Multi-Release`
-- [ ] JAR ejecutable y "fat JAR" — cuándo usarlos
-- [ ] Opciones `-X`, `-XX` y archivos `@argfiles`; variable `JAVA_TOOL_OPTIONS`
+### 01_5 Código, paquetes y módulos
+- [ ] 5.1 Classpath — resolución y orden, wildcard `lib/*`
+- [ ] 5.1 Module path — diferencia con classpath; ver [[Java 10 - Plataforma avanzada]]
+- [ ] 5.1 Paquetes y estructura de directorios — convención dominio inverso
+- [ ] 5.2 JAR, manifest — `Main-Class`, `Class-Path`, `Multi-Release`
+- [ ] 5.2 JAR ejecutable y "fat JAR" — cuándo usarlos
+- [ ] 5.2 Opciones `-X`, `-XX` y archivos `@argfiles`; variable `JAVA_TOOL_OPTIONS`
 
-### IDEs y depuración
-- [ ] IntelliJ IDEA — proyectos, SDK por módulo, inspecciones, atajos
-- [ ] Eclipse — workspace, perfiles de compilador
-- [ ] VS Code con Extension Pack for Java
-- [ ] Depurador — breakpoints condicionales, watch, evaluate, step into/over/out
-- [ ] Depuración remota — `-agentlib:jdwp`
-- [ ] Hot swap y limitaciones — qué cambios admite la JVM sin reiniciar
-- [ ] Convenciones de estilo — Google Java Style, Oracle Code Conventions, nombres
+### 01_6 IDEs y depuración
+- [ ] 6.1 IntelliJ IDEA — proyectos, SDK por módulo, inspecciones, atajos
+- [ ] 6.1 Eclipse — workspace, perfiles de compilador
+- [ ] 6.1 VS Code con Extension Pack for Java
+- [ ] 6.2 Depurador — breakpoints condicionales, watch, evaluate, step into/over/out
+- [ ] 6.2 Depuración remota — `-agentlib:jdwp`
+- [ ] 6.2 Hot swap y limitaciones — qué cambios admite la JVM sin reiniciar
+- [ ] 6.3 Convenciones de estilo — Google Java Style, Oracle Code Conventions, nombres
 
 ## Preguntas de dominio
 1. ¿Qué diferencia hay entre JDK, JRE y JVM y qué se instala hoy en producción?
@@ -267,108 +267,108 @@ Retirar la marca `(sin verificar)` solo tras confirmar en https://openjdk.org/pr
 
 ## Temas
 
-### Estructura de un programa
-- [ ] Clase, método `main` clásico — `public static void main(String[] args)`
-- [ ] Archivos fuente compactos e instance main — Preview 21 (JEP 445), 22, 23, 24; Final en Java 25 (JEP 512)
-- [ ] Orden de elementos en un archivo — package, imports, tipo
-- [ ] Una clase pública por archivo — regla de nombre de archivo
-- [ ] Código de salida — `System.exit`, valor de retorno del proceso
+### 02_1 Estructura de un programa
+- [ ] 1.1 Clase, método `main` clásico — `public static void main(String[] args)`
+- [ ] 1.1 Archivos fuente compactos e instance main — Preview 21 (JEP 445), 22, 23, 24; Final en Java 25 (JEP 512)
+- [ ] 1.1 Orden de elementos en un archivo — package, imports, tipo
+- [ ] 1.2 Una clase pública por archivo — regla de nombre de archivo
+- [ ] 1.2 Código de salida — `System.exit`, valor de retorno del proceso
 
-### Tipos primitivos y conversiones
-- [ ] Los ocho primitivos — `byte`, `short`, `int`, `long`, `float`, `double`, `char`, `boolean`
-- [ ] Rangos y tamaños — constantes `MIN_VALUE`/`MAX_VALUE`
-- [ ] Literales — decimal, hexadecimal, octal, binario (`0b`), guiones bajos, sufijos `L`, `f`, `d`
-- [ ] Casting explícito y promoción numérica — reglas de `byte + byte` a `int`
-- [ ] Conversiones con pérdida — `long` a `int`, `double` a `int`
-- [ ] Tipos envoltorio — `Integer`, `Long`, `Double`, `Boolean`, `Character`
-- [ ] Autoboxing y unboxing — `NullPointerException` al desempaquetar `null`
-- [ ] Caché de enteros — `Integer.valueOf` cachea -128 a 127; `==` vs `equals`
-- [ ] Aritmética sin signo — `Integer.toUnsignedString`, `divideUnsigned` (Java 8+)
-- [ ] `char` y Unicode — code points, surrogate pairs
+### 02_2 Tipos primitivos y conversiones
+- [ ] 2.1 Los ocho primitivos — `byte`, `short`, `int`, `long`, `float`, `double`, `char`, `boolean`
+- [ ] 2.1 Rangos y tamaños — constantes `MIN_VALUE`/`MAX_VALUE`
+- [ ] 2.1 Literales — decimal, hexadecimal, octal, binario (`0b`), guiones bajos, sufijos `L`, `f`, `d`
+- [ ] 2.2 Casting explícito y promoción numérica — reglas de `byte + byte` a `int`
+- [ ] 2.2 Conversiones con pérdida — `long` a `int`, `double` a `int`
+- [ ] 2.2 Tipos envoltorio — `Integer`, `Long`, `Double`, `Boolean`, `Character`
+- [ ] 2.3 Autoboxing y unboxing — `NullPointerException` al desempaquetar `null`
+- [ ] 2.3 Caché de enteros — `Integer.valueOf` cachea -128 a 127; `==` vs `equals`
+- [ ] 2.3 Aritmética sin signo — `Integer.toUnsignedString`, `divideUnsigned` (Java 8+)
+- [ ] 2.4 `char` y Unicode — code points, surrogate pairs
 
-### Variables y alcance
-- [ ] Declaración, inicialización y valores por defecto de campos
-- [ ] Alcance — bloque, método, clase
-- [ ] Inferencia `var` — locales Java 10+ (JEP 286); en parámetros de lambda Java 11+ (JEP 323)
-- [ ] Restricciones de `var` — sin inicializador, `null`, campos, parámetros de método
-- [ ] `final` — variables, parámetros, constantes
-- [ ] Constantes `static final` y convención de nombres
+### 02_3 Variables y alcance
+- [ ] 3.1 Declaración, inicialización y valores por defecto de campos
+- [ ] 3.1 Alcance — bloque, método, clase
+- [ ] 3.1 Inferencia `var` — locales Java 10+ (JEP 286); en parámetros de lambda Java 11+ (JEP 323)
+- [ ] 3.2 Restricciones de `var` — sin inicializador, `null`, campos, parámetros de método
+- [ ] 3.2 `final` — variables, parámetros, constantes
+- [ ] 3.2 Constantes `static final` y convención de nombres
 
-### Operadores
-- [ ] Aritméticos, relacionales, lógicos, bit a bit y desplazamientos (`>>`, `>>>`)
-- [ ] Precedencia y asociatividad
-- [ ] Cortocircuito `&&` / `||` frente a `&` / `|`
-- [ ] Operador ternario y asignación compuesta (conversión implícita)
-- [ ] Incremento y decremento — pre y post
-- [ ] Desbordamiento de enteros — `Math.addExact`, `multiplyExact`, `toIntExact`
-- [ ] Trampas de coma flotante — `0.1 + 0.2`, `NaN`, `Infinity`, comparación con epsilon
-- [ ] Semántica estricta de coma flotante — siempre estricta desde Java 17 (JEP 306)
-- [ ] División entera y módulo con negativos — `%` vs `Math.floorMod`
+### 02_4 Operadores
+- [ ] 4.1 Aritméticos, relacionales, lógicos, bit a bit y desplazamientos (`>>`, `>>>`)
+- [ ] 4.1 Precedencia y asociatividad
+- [ ] 4.1 Cortocircuito `&&` / `||` frente a `&` / `|`
+- [ ] 4.2 Operador ternario y asignación compuesta (conversión implícita)
+- [ ] 4.2 Incremento y decremento — pre y post
+- [ ] 4.2 Desbordamiento de enteros — `Math.addExact`, `multiplyExact`, `toIntExact`
+- [ ] 4.3 Trampas de coma flotante — `0.1 + 0.2`, `NaN`, `Infinity`, comparación con epsilon
+- [ ] 4.3 Semántica estricta de coma flotante — siempre estricta desde Java 17 (JEP 306)
+- [ ] 4.3 División entera y módulo con negativos — `%` vs `Math.floorMod`
 
-### Cadenas (básico)
-- [ ] `String` como objeto inmutable — literales vs `new String`
-- [ ] Concatenación — `+`, `concat`, `StringBuilder`
-- [ ] Comparación — `equals`, `equalsIgnoreCase`, `compareTo`
-- [ ] Métodos básicos — `length`, `charAt`, `substring`, `indexOf`, `split`, `trim`
-- [ ] Text blocks — Final en Java 15 (JEP 378); ver [[Java 04 - APIs esenciales]]
+### 02_5 Cadenas (básico)
+- [ ] 5.1 `String` como objeto inmutable — literales vs `new String`
+- [ ] 5.1 Concatenación — `+`, `concat`, `StringBuilder`
+- [ ] 5.1 Comparación — `equals`, `equalsIgnoreCase`, `compareTo`
+- [ ] 5.2 Métodos básicos — `length`, `charAt`, `substring`, `indexOf`, `split`, `trim`
+- [ ] 5.2 Text blocks — Final en Java 15 (JEP 378); ver [[Java 04 - APIs esenciales]]
 
-### Control de flujo
-- [ ] `if` / `else if` / `else`
-- [ ] `switch` sentencia clásica — fall-through y `break`
-- [ ] `switch` expresión con `->` y `yield` — Final en Java 14 (JEP 361)
-- [ ] `switch` sobre `String` y `enum`; exhaustividad en expresiones
-- [ ] `for`, `for` mejorado, `while`, `do-while`
-- [ ] `break` y `continue` etiquetados
-- [ ] Bucles infinitos y condiciones de salida
-- [ ] Pattern matching en `switch` — adelanto; ver [[Java 03 - Programacion orientada a objetos]]
+### 02_6 Control de flujo
+- [ ] 6.1 `if` / `else if` / `else`
+- [ ] 6.1 `switch` sentencia clásica — fall-through y `break`
+- [ ] 6.1 `switch` expresión con `->` y `yield` — Final en Java 14 (JEP 361)
+- [ ] 6.2 `switch` sobre `String` y `enum`; exhaustividad en expresiones
+- [ ] 6.2 `for`, `for` mejorado, `while`, `do-while`
+- [ ] 6.2 `break` y `continue` etiquetados
+- [ ] 6.3 Bucles infinitos y condiciones de salida
+- [ ] 6.3 Pattern matching en `switch` — adelanto; ver [[Java 03 - Programacion orientada a objetos]]
 
-### Arrays
-- [ ] Declaración, creación e inicialización, `length`
-- [ ] Arrays multidimensionales y arrays irregulares (jagged)
-- [ ] Covarianza de arrays y `ArrayStoreException`
-- [ ] `java.util.Arrays` — `sort`, `binarySearch`, `fill`, `copyOf`, `copyOfRange`, `equals`, `deepEquals`, `toString`, `deepToString`, `asList`, `stream`
-- [ ] `Arrays.mismatch` y `Arrays.compare` — Java 9+
-- [ ] `Arrays.parallelSort` y `parallelPrefix` — Java 8+
-- [ ] Arrays y varargs
+### 02_7 Arrays
+- [ ] 7.1 Declaración, creación e inicialización, `length`
+- [ ] 7.1 Arrays multidimensionales y arrays irregulares (jagged)
+- [ ] 7.1 Covarianza de arrays y `ArrayStoreException`
+- [ ] 7.2 `java.util.Arrays` — `sort`, `binarySearch`, `fill`, `copyOf`, `copyOfRange`, `equals`, `deepEquals`, `toString`, `deepToString`, `asList`, `stream`
+- [ ] 7.3 `Arrays.mismatch` y `Arrays.compare` — Java 9+
+- [ ] 7.3 `Arrays.parallelSort` y `parallelPrefix` — Java 8+
+- [ ] 7.3 Arrays y varargs
 
-### Métodos
-- [ ] Declaración, parámetros, retorno, firma
-- [ ] Sobrecarga — resolución en tiempo de compilación, ambigüedades con boxing
-- [ ] Varargs — reglas y trampas con `null`
-- [ ] Paso por valor — referencias se copian; efecto sobre objetos mutables
-- [ ] Recursión — caso base, profundidad, `StackOverflowError`
-- [ ] Métodos `static` — cuándo usarlos
+### 02_8 Métodos
+- [ ] 8.1 Declaración, parámetros, retorno, firma
+- [ ] 8.1 Sobrecarga — resolución en tiempo de compilación, ambigüedades con boxing
+- [ ] 8.1 Varargs — reglas y trampas con `null`
+- [ ] 8.2 Paso por valor — referencias se copian; efecto sobre objetos mutables
+- [ ] 8.2 Recursión — caso base, profundidad, `StackOverflowError`
+- [ ] 8.2 Métodos `static` — cuándo usarlos
 
-### Memoria (modelo mental)
-- [ ] Pila vs montón — variables locales, frames, objetos
-- [ ] Referencias, `null` y alias
-- [ ] Recolección de basura — idea general; detalle en [[Java 09 - JVM por dentro]]
-- [ ] Identidad vs igualdad (`==` vs `equals`)
+### 02_9 Memoria (modelo mental)
+- [ ] 9.1 Stack (pila) y Heap (montón) — variables locales, frames, objetos
+- [ ] 9.1 Referencias, `null` y alias
+- [ ] 9.1 Garbage Collection (recolección de basura) — idea general; detalle en [[Java 09 - JVM por dentro]]
+- [ ] 9.2 Identidad vs igualdad (`==` vs `equals`)
 
-### Paquetes e imports
-- [ ] `package`, `import`, imports estáticos, conflicto de nombres
-- [ ] Declaraciones de import de módulo — Final en Java 25 (JEP 511)
-- [ ] `java.lang` implícito
+### 02_10 Paquetes e imports
+- [ ] 10.1 `package`, `import`, imports estáticos, conflicto de nombres
+- [ ] 10.1 Declaraciones de import de módulo — Final en Java 25 (JEP 511)
+- [ ] 10.1 `java.lang` implícito
 
-### Comentarios y documentación
-- [ ] Comentarios de línea y bloque
-- [ ] Javadoc — `@param`, `@return`, `@throws`, `{@code}`, `{@link}`
-- [ ] Comentarios de documentación en Markdown — Final en Java 23 (JEP 467)
-- [ ] Convenciones de nombres — `CamelCase`, `camelCase`, `UPPER_SNAKE`, paquetes en minúsculas
+### 02_11 Comentarios y documentación
+- [ ] 11.1 Comentarios de línea y bloque
+- [ ] 11.1 Javadoc — `@param`, `@return`, `@throws`, `{@code}`, `{@link}`
+- [ ] 11.1 Comentarios de documentación en Markdown — Final en Java 23 (JEP 467)
+- [ ] 11.2 Convenciones de nombres — `CamelCase`, `camelCase`, `UPPER_SNAKE`, paquetes en minúsculas
 
-### Entrada y salida de consola
-- [ ] `System.out`, `System.err`, `printf` y `String.format`
-- [ ] `Scanner` sobre `System.in`
-- [ ] `System.console()` y `IO` de consola — `java.lang.IO` en Java 25 (JEP 512)
-- [ ] Argumentos de línea de comandos
+### 02_12 Entrada y salida de consola
+- [ ] 12.1 `System.out`, `System.err`, `printf` y `String.format`
+- [ ] 12.1 `Scanner` sobre `System.in`
+- [ ] 12.1 `System.console()` y `IO` de consola — `java.lang.IO` en Java 25 (JEP 512)
+- [ ] 12.2 Argumentos de línea de comandos
 
-### Algoritmos y complejidad básica
-- [ ] Notación Big-O — constante, logarítmica, lineal, `n log n`, cuadrática
-- [ ] Búsqueda lineal y binaria
-- [ ] Ordenamientos — burbuja, inserción, selección, merge, quick
-- [ ] Recursión vs iteración
-- [ ] Manipulación de cadenas y arrays — palíndromos, anagramas, two-pointers
-- [ ] Números — primos, MCD, Fibonacci, factorial con desbordamiento
+### 02_13 Algoritmos y complejidad básica
+- [ ] 13.1 Notación Big-O — constante, logarítmica, lineal, `n log n`, cuadrática
+- [ ] 13.1 Búsqueda lineal y binaria
+- [ ] 13.1 Ordenamientos — burbuja, inserción, selección, merge, quick
+- [ ] 13.2 Recursión vs iteración
+- [ ] 13.2 Manipulación de cadenas y arrays — palíndromos, anagramas, two-pointers
+- [ ] 13.2 Números — primos, MCD, Fibonacci, factorial con desbordamiento
 
 ## Preguntas de dominio
 1. ¿Por qué `Integer a = 127, b = 127; a == b` es `true` y con 128 puede ser `false`?
@@ -426,101 +426,101 @@ Retirar la marca `(sin verificar)` solo tras confirmar en https://openjdk.org/pr
 
 ## Temas
 
-### Clases y objetos
-- [ ] Clase, objeto, instancia, estado y comportamiento
-- [ ] Campos, métodos y miembros `static`
-- [ ] Constructores — por defecto, sobrecarga, encadenamiento con `this(...)`
-- [ ] Cuerpos de constructor flexibles — sentencias antes de `super(...)`: P1 en 22 (JEP 447), P2 23, P3 24, Final en Java 25 (JEP 513)
-- [ ] Orden de inicialización — campos estáticos, bloques estáticos, campos de instancia, bloques de instancia, constructor
-- [ ] `this` y `super`
-- [ ] Encapsulación y modificadores de acceso — `private`, package-private, `protected`, `public`
-- [ ] `static` — miembros, bloques, clases anidadas estáticas
-- [ ] Métodos factoría estáticos y patrón builder
+### 03_1 Clases y objetos
+- [ ] 1.1 Clase, objeto, instancia, estado y comportamiento
+- [ ] 1.1 Campos, métodos y miembros `static`
+- [ ] 1.1 Constructores — por defecto, sobrecarga, encadenamiento con `this(...)`
+- [ ] 1.2 Cuerpos de constructor flexibles — sentencias antes de `super(...)`: P1 en 22 (JEP 447), P2 23, P3 24, Final en Java 25 (JEP 513)
+- [ ] 1.3 Orden de inicialización — campos estáticos, bloques estáticos, campos de instancia, bloques de instancia, constructor
+- [ ] 1.4 `this` y `super`
+- [ ] 1.4 Encapsulación y modificadores de acceso — `private`, package-private, `protected`, `public`
+- [ ] 1.4 `static` — miembros, bloques, clases anidadas estáticas
+- [ ] 1.5 Métodos factoría estáticos y patrón builder
 
-### Herencia y polimorfismo
-- [ ] Herencia simple de clases — `extends`
-- [ ] Reglas de sobrescritura (`@Override`) — visibilidad, tipo de retorno covariante, excepciones
-- [ ] Polimorfismo y despacho dinámico — resolución en tiempo de ejecución
-- [ ] Ocultamiento de campos y métodos estáticos (hiding)
-- [ ] Clases abstractas — cuándo usarlas
-- [ ] Interfaces — contrato, herencia múltiple de tipo
-- [ ] Métodos `default` y `static` en interfaces — Java 8
-- [ ] Métodos `private` en interfaces — Java 9
-- [ ] Problema del diamante con `default` — `Interface.super.metodo()`
-- [ ] Composición vs herencia — preferir composición
-- [ ] `final` en clases y métodos
-- [ ] Acoplamiento y cohesión
+### 03_2 Herencia y polimorfismo
+- [ ] 2.1 Herencia simple de clases — `extends`
+- [ ] 2.1 Reglas de sobrescritura (`@Override`) — visibilidad, tipo de retorno covariante, excepciones
+- [ ] 2.1 Polimorfismo y despacho dinámico — resolución en tiempo de ejecución
+- [ ] 2.2 Ocultamiento de campos y métodos estáticos (hiding)
+- [ ] 2.2 Clases abstractas — cuándo usarlas
+- [ ] 2.2 Interfaces — contrato, herencia múltiple de tipo
+- [ ] 2.3 Métodos `default` y `static` en interfaces — Java 8
+- [ ] 2.3 Métodos `private` en interfaces — Java 9
+- [ ] 2.3 Problema del diamante con `default` — `Interface.super.metodo()`
+- [ ] 2.4 Composición vs herencia — preferir composición
+- [ ] 2.4 `final` en clases y métodos
+- [ ] 2.4 Acoplamiento y cohesión
 
-### Métodos de `Object`
-- [ ] Contrato de `equals` — reflexivo, simétrico, transitivo, consistente, `null`
-- [ ] Contrato de `hashCode` — consistente con `equals`
-- [ ] `toString` útil
-- [ ] `clone` y por qué suele evitarse — constructor de copia, factoría
-- [ ] `finalize` — deprecado para eliminación en Java 18 (JEP 421); usar `Cleaner` o try-with-resources
-- [ ] `getClass`, `wait`, `notify` — ver [[Java 08 - Concurrencia]]
-- [ ] `compareTo` y consistencia con `equals`
+### 03_3 Métodos de `Object`
+- [ ] 3.1 Contrato de `equals` — reflexivo, simétrico, transitivo, consistente, `null`
+- [ ] 3.1 Contrato de `hashCode` — consistente con `equals`
+- [ ] 3.1 `toString` útil
+- [ ] 3.2 `clone` y por qué suele evitarse — constructor de copia, factoría
+- [ ] 3.2 `finalize` — deprecado para eliminación en Java 18 (JEP 421); usar `Cleaner` o try-with-resources
+- [ ] 3.2 `getClass`, `wait`, `notify` — ver [[Java 08 - Concurrencia]]
+- [ ] 3.3 `compareTo` y consistencia con `equals`
 
-### Clases anidadas
-- [ ] Clase interna (inner) — referencia implícita a la externa, fugas de memoria
-- [ ] Clase anidada estática
-- [ ] Clase local
-- [ ] Clase anónima — vs lambda
-- [ ] Clases internas e interfaces — control de acceso con "nest-based access" (Java 11, JEP 181)
+### 03_4 Clases anidadas
+- [ ] 4.1 Clase interna (inner) — referencia implícita a la externa, fugas de memoria
+- [ ] 4.1 Clase anidada estática
+- [ ] 4.1 Clase local
+- [ ] 4.2 Clase anónima — vs lambda
+- [ ] 4.2 Clases internas e interfaces — control de acceso con "nest-based access" (Java 11, JEP 181)
 
-### Enums
-- [ ] Enum básico — constantes, `values`, `valueOf`, `ordinal`, `name`
-- [ ] Campos, constructores y métodos en enums
-- [ ] Cuerpos específicos por constante
-- [ ] Enums que implementan interfaces
-- [ ] `EnumSet` y `EnumMap`
-- [ ] `switch` sobre enums y exhaustividad
-- [ ] Enum como singleton y máquina de estados
+### 03_5 Enums
+- [ ] 5.1 Enum básico — constantes, `values`, `valueOf`, `ordinal`, `name`
+- [ ] 5.1 Campos, constructores y métodos en enums
+- [ ] 5.1 Cuerpos específicos por constante
+- [ ] 5.2 Enums que implementan interfaces
+- [ ] 5.2 `EnumSet` y `EnumMap`
+- [ ] 5.2 `switch` sobre enums y exhaustividad
+- [ ] 5.3 Enum como singleton y máquina de estados
 
-### Records
-- [ ] Record — Preview 14 (JEP 359), 15; Final en Java 16 (JEP 395)
-- [ ] Constructor compacto y canónico
-- [ ] Métodos adicionales, campos estáticos, interfaces
-- [ ] Limitaciones — sin herencia, campos finales
-- [ ] Records genéricos y anidados
-- [ ] Records como DTOs y claves de mapa
-- [ ] Serialización de records
+### 03_6 Records
+- [ ] 6.1 Record — Preview 14 (JEP 359), 15; Final en Java 16 (JEP 395)
+- [ ] 6.1 Constructor compacto y canónico
+- [ ] 6.1 Métodos adicionales, campos estáticos, interfaces
+- [ ] 6.2 Limitaciones — sin herencia, campos finales
+- [ ] 6.2 Records genéricos y anidados
+- [ ] 6.2 Records como DTOs y claves de mapa
+- [ ] 6.3 Serialización de records
 
-### Sealed classes e interfaces
-- [ ] `sealed`, `permits`, `non-sealed`, `final` — P1 en 15 (JEP 360), P2 16, Final en Java 17 (JEP 409)
-- [ ] Jerarquías cerradas y tipos de datos algebraicos con records
-- [ ] Exhaustividad en `switch` sobre jerarquías selladas
+### 03_7 Sealed classes e interfaces
+- [ ] 7.1 `sealed`, `permits`, `non-sealed`, `final` — P1 en 15 (JEP 360), P2 16, Final en Java 17 (JEP 409)
+- [ ] 7.1 Jerarquías cerradas y tipos de datos algebraicos con records
+- [ ] 7.1 Exhaustividad en `switch` sobre jerarquías selladas
 
-### Pattern matching
-- [ ] `instanceof` con patrón — P1 14 (JEP 305), P2 15; Final en Java 16 (JEP 394)
-- [ ] `switch` con patrones — P1 17 (JEP 406); Final en Java 21 (JEP 441)
-- [ ] Guardas `when` y dominancia de patrones
-- [ ] Patrones de record — Final en Java 21 (JEP 440)
-- [ ] Patrones anidados y `null` en `switch`
-- [ ] Variables y patrones sin nombre (`_`) — Preview 21 (JEP 443); Final en Java 22 (JEP 456)
-- [ ] Tipos primitivos en patrones — Preview 23 (JEP 455), P2 24, P3 25, P4 26, P5 27; según una única fuente, retirado y se eliminará en 28 (sin verificar). No es final en ninguna versión
-- [ ] String Templates — Preview 21/22 y retirada antes de 23 (no usar)
+### 03_8 Pattern matching
+- [ ] 8.1 `instanceof` con patrón — P1 14 (JEP 305), P2 15; Final en Java 16 (JEP 394)
+- [ ] 8.1 `switch` con patrones — P1 17 (JEP 406); Final en Java 21 (JEP 441)
+- [ ] 8.1 Guardas `when` y dominancia de patrones
+- [ ] 8.2 Patrones de record — Final en Java 21 (JEP 440)
+- [ ] 8.2 Patrones anidados y `null` en `switch`
+- [ ] 8.2 Variables y patrones sin nombre (`_`) — Preview 21 (JEP 443); Final en Java 22 (JEP 456)
+- [ ] 8.3 Tipos primitivos en patrones — Preview 23 (JEP 455), P2 24, P3 25, P4 26, P5 27; según una única fuente, retirado y se eliminará en 28 (sin verificar). No es final en ninguna versión
+- [ ] 8.4 String Templates — Preview 21/22 y retirada antes de 23 (no usar)
 
-### Inmutabilidad
-- [ ] Objetos inmutables — campos `final`, sin setters, copias defensivas
-- [ ] Records e inmutabilidad superficial
-- [ ] Colecciones inmutables — ver [[Java 05 - Genericos y colecciones]]
-- [ ] Clases basadas en valor (value-based) — advertencias en Java 16 (JEP 390)
-- [ ] Project Valhalla — JEP 401 Value Classes en Preview, objetivo JDK 28 (en desarrollo); ver [[Java 26-27 y futuro]]
+### 03_9 Inmutabilidad
+- [ ] 9.1 Objetos inmutables — campos `final`, sin setters, copias defensivas
+- [ ] 9.1 Records e inmutabilidad superficial
+- [ ] 9.1 Colecciones inmutables — ver [[Java 05 - Genericos y colecciones]]
+- [ ] 9.2 Clases basadas en valor (value-based) — advertencias en Java 16 (JEP 390)
+- [ ] 9.3 Project Valhalla — JEP 401 Value Classes en Preview, objetivo JDK 28 (en desarrollo); ver [[Java 26-27 y futuro]]
 
-### Anotaciones (básico)
-- [ ] Anotaciones estándar — `@Override`, `@Deprecated`, `@SuppressWarnings`, `@FunctionalInterface`, `@SafeVarargs`
-- [ ] Definir anotaciones propias — retención y destino
-- [ ] Anotaciones de tipo y repetibles — Java 8
-- [ ] Detalle de procesamiento — ver [[Java 10 - Plataforma avanzada]]
+### 03_10 Anotaciones (básico)
+- [ ] 10.1 Anotaciones estándar — `@Override`, `@Deprecated`, `@SuppressWarnings`, `@FunctionalInterface`, `@SafeVarargs`
+- [ ] 10.1 Definir anotaciones propias — retención y destino
+- [ ] 10.1 Anotaciones de tipo y repetibles — Java 8
+- [ ] 10.2 Detalle de procesamiento — ver [[Java 10 - Plataforma avanzada]]
 
-### Principios de diseño
-- [ ] SOLID — ver [[Guia SOLID - Principios con ejemplos Java y Spring]]
-- [ ] GRASP — ver [[Guia GRASP - Principios de asignacion de responsabilidades]]
-- [ ] DRY, KISS, YAGNI, ley de Demeter
-- [ ] Programar contra interfaces, "tell, don't ask"
-- [ ] Más conceptos de POO — [[POO]]
+### 03_11 Principios de diseño
+- [ ] 11.1 SOLID — ver [[Guia SOLID - Principios con ejemplos Java y Spring]]
+- [ ] 11.1 GRASP — ver [[Guia GRASP - Principios de asignacion de responsabilidades]]
+- [ ] 11.1 DRY, KISS, YAGNI, ley de Demeter
+- [ ] 11.2 Programar contra interfaces, "tell, don't ask"
+- [ ] 11.2 Más conceptos de POO — [[POO]]
 
-### Patrones de diseño GoF
+### 03_12 Patrones de diseño GoF
 Cada patrón con su modismo Java.
 
 | Categoría | Patrones y modismo Java |
@@ -529,11 +529,11 @@ Cada patrón con su modismo Java.
 | Estructurales | Adapter (clase o lambda), Bridge, Composite (sealed + record), Decorator (`InputStream` wrappers), Facade, Flyweight (`Integer.valueOf`), Proxy (`java.lang.reflect.Proxy`) |
 | Comportamiento | Chain of Responsibility, Command (`Runnable`), Interpreter, Iterator (`Iterable`), Mediator, Memento, Observer (`Flow`), State (enum), Strategy (lambda), Template Method, Visitor (switch con patrones sobre sealed) |
 
-- [ ] Creacionales — implementar los cinco
-- [ ] Estructurales — implementar los siete
-- [ ] De comportamiento — implementar los once
-- [ ] Reemplazar Visitor por `switch` con patrones sobre jerarquía sellada — Java 21+
-- [ ] Antipatrones — God object, Anemic domain model, Singleton global mutable
+- [ ] 12.1 Creacionales — implementar los cinco
+- [ ] 12.1 Estructurales — implementar los siete
+- [ ] 12.1 De comportamiento — implementar los once
+- [ ] 12.2 Reemplazar Visitor por `switch` con patrones sobre jerarquía sellada — Java 21+
+- [ ] 12.2 Antipatrones — God object, Anemic domain model, Singleton global mutable
 
 ## Preguntas de dominio
 1. ¿Cuál es el orden exacto de inicialización al instanciar una subclase?
@@ -595,129 +595,129 @@ Cada patrón con su modismo Java.
 
 ## Temas
 
-### Cadenas en profundidad
-- [ ] Internals de `String` — pool de literales, inmutabilidad, `intern`
-- [ ] Compact Strings — Java 9 (JEP 254): representación Latin-1 o UTF-16
-- [ ] `StringBuilder` vs `StringBuffer` — cuándo cada uno; capacidad inicial
-- [ ] Concatenación con `invokedynamic` — Java 9+
-- [ ] Text blocks — Final en Java 15 (JEP 378): indentación, escapes, `\s`, `\<newline>`
-- [ ] Métodos de `String` añadidos en 11 — `isBlank`, `lines`, `strip`, `stripLeading`, `stripTrailing`, `repeat`
-- [ ] Métodos añadidos en 12 a 15 — `indent`, `transform`, `stripIndent`, `translateEscapes`, `formatted`
-- [ ] Métodos añadidos en 21 — `indexOf` con rango, `splitWithDelimiters`, `StringBuilder.repeat`
-- [ ] `String.format`, `printf`, `Formatter` — especificadores y `Locale`
-- [ ] Unicode, code points y normalización — `Normalizer`
-- [ ] UTF-8 por defecto — Java 18 (JEP 400): efecto en `Charset.defaultCharset()`
-- [ ] `HexFormat` — Java 17
-- [ ] Base64 — `java.util.Base64`, variantes URL y MIME (Java 8)
+### 04_1 Cadenas en profundidad
+- [ ] 1.1 Internals de `String` — pool de literales, inmutabilidad, `intern`
+- [ ] 1.1 Compact Strings — Java 9 (JEP 254): representación Latin-1 o UTF-16
+- [ ] 1.1 `StringBuilder` vs `StringBuffer` — cuándo cada uno; capacidad inicial
+- [ ] 1.2 Concatenación con `invokedynamic` — Java 9+
+- [ ] 1.2 Text blocks — Final en Java 15 (JEP 378): indentación, escapes, `\s`, `\<newline>`
+- [ ] 1.2 Métodos de `String` añadidos en 11 — `isBlank`, `lines`, `strip`, `stripLeading`, `stripTrailing`, `repeat`
+- [ ] 1.3 Métodos añadidos en 12 a 15 — `indent`, `transform`, `stripIndent`, `translateEscapes`, `formatted`
+- [ ] 1.3 Métodos añadidos en 21 — `indexOf` con rango, `splitWithDelimiters`, `StringBuilder.repeat`
+- [ ] 1.3 `String.format`, `printf`, `Formatter` — especificadores y `Locale`
+- [ ] 1.4 Unicode, code points y normalización — `Normalizer`
+- [ ] 1.4 UTF-8 por defecto — Java 18 (JEP 400): efecto en `Charset.defaultCharset()`
+- [ ] 1.4 `HexFormat` — Java 17
+- [ ] 1.5 Base64 — `java.util.Base64`, variantes URL y MIME (Java 8)
 
-### Expresiones regulares
-- [ ] `Pattern`, `Matcher`, `find`, `matches`, `group`, grupos con nombre
-- [ ] Flags, cuantificadores voraces, perezosos y posesivos
-- [ ] Lookahead y lookbehind
-- [ ] Rendimiento y ReDoS (backtracking catastrófico)
-- [ ] `replaceAll` con lambdas — `Matcher.replaceAll(Function)` (Java 9)
+### 04_2 Expresiones regulares
+- [ ] 2.1 `Pattern`, `Matcher`, `find`, `matches`, `group`, grupos con nombre
+- [ ] 2.1 Flags, cuantificadores voraces, perezosos y posesivos
+- [ ] 2.1 Lookahead y lookbehind
+- [ ] 2.2 Rendimiento y ReDoS (backtracking catastrófico)
+- [ ] 2.2 `replaceAll` con lambdas — `Matcher.replaceAll(Function)` (Java 9)
 
-### Números
-- [ ] `Math`, `StrictMath`, funciones exactas (`addExact`, etc.)
-- [ ] `BigInteger` — operaciones, primalidad, rendimiento
-- [ ] `BigDecimal` — escala, precisión, `MathContext`, `RoundingMode`
-- [ ] Manejo de dinero — `BigDecimal` con escala fija o unidades menores; no `double`
-- [ ] `equals` vs `compareTo` en `BigDecimal`
-- [ ] `Math.clamp` — Java 21
+### 04_3 Números
+- [ ] 3.1 `Math`, `StrictMath`, funciones exactas (`addExact`, etc.)
+- [ ] 3.1 `BigInteger` — operaciones, primalidad, rendimiento
+- [ ] 3.1 `BigDecimal` — escala, precisión, `MathContext`, `RoundingMode`
+- [ ] 3.2 Manejo de dinero — `BigDecimal` con escala fija o unidades menores; no `double`
+- [ ] 3.2 `equals` vs `compareTo` en `BigDecimal`
+- [ ] 3.2 `Math.clamp` — Java 21
 
-### Fecha y hora
-- [ ] `java.time` — Java 8 (JEP 150): `LocalDate`, `LocalTime`, `LocalDateTime`
-- [ ] `Instant`, `ZonedDateTime`, `OffsetDateTime`, `ZoneId`, `ZoneOffset`
-- [ ] `Duration` vs `Period`
-- [ ] `DateTimeFormatter` y parseo (ISO-8601)
-- [ ] `TemporalAdjusters`, `ChronoUnit`, `Clock` para pruebas
-- [ ] Zonas horarias y horario de verano — trampas
-- [ ] API legada — `Date`, `Calendar`, `SimpleDateFormat` (no thread-safe); conversión con `toInstant`
-- [ ] `java.sql.Timestamp` y mapeo JDBC 4.2 de `java.time`
+### 04_4 Fecha y hora
+- [ ] 4.1 `java.time` — Java 8 (JEP 150): `LocalDate`, `LocalTime`, `LocalDateTime`
+- [ ] 4.1 `Instant`, `ZonedDateTime`, `OffsetDateTime`, `ZoneId`, `ZoneOffset`
+- [ ] 4.1 `Duration` vs `Period`
+- [ ] 4.2 `DateTimeFormatter` y parseo (ISO-8601)
+- [ ] 4.2 `TemporalAdjusters`, `ChronoUnit`, `Clock` para pruebas
+- [ ] 4.2 Zonas horarias y horario de verano — trampas
+- [ ] 4.3 API legada — `Date`, `Calendar`, `SimpleDateFormat` (no thread-safe); conversión con `toInstant`
+- [ ] 4.3 `java.sql.Timestamp` y mapeo JDBC 4.2 de `java.time`
 
-### Optional
-- [ ] `Optional` — Java 8: `map`, `flatMap`, `filter`, `orElse`, `orElseGet`, `orElseThrow`
-- [ ] `ifPresentOrElse`, `or`, `stream` — Java 9
-- [ ] `isEmpty` — Java 11
-- [ ] `Optional` como tipo de retorno, no en campos ni parámetros
-- [ ] `OptionalInt`, `OptionalLong`, `OptionalDouble`
+### 04_5 Optional
+- [ ] 5.1 `Optional` — Java 8: `map`, `flatMap`, `filter`, `orElse`, `orElseGet`, `orElseThrow`
+- [ ] 5.1 `ifPresentOrElse`, `or`, `stream` — Java 9
+- [ ] 5.1 `isEmpty` — Java 11
+- [ ] 5.2 `Optional` como tipo de retorno, no en campos ni parámetros
+- [ ] 5.2 `OptionalInt`, `OptionalLong`, `OptionalDouble`
 
-### Excepciones
-- [ ] Jerarquía — `Throwable`, `Error`, `Exception`, `RuntimeException`
-- [ ] Checked vs unchecked — criterio de diseño
-- [ ] `try`/`catch`/`finally` — orden, multi-catch, rethrow preciso
-- [ ] `try-with-resources` — `AutoCloseable`, orden de cierre; recursos efectivamente finales (Java 9)
-- [ ] Excepciones suprimidas — `getSuppressed`, `addSuppressed`
-- [ ] Excepciones personalizadas — cuándo crearlas, causa encadenada
-- [ ] Mensajes útiles de `NullPointerException` — Final en Java 14 (JEP 358)
-- [ ] Buenas prácticas — no tragar excepciones, no usar para control de flujo, fail fast
-- [ ] `StackOverflowError`, `OutOfMemoryError` — qué se puede y qué no recuperar
-- [ ] `Objects.requireNonNull` y validación de argumentos
-- [ ] `assert` — habilitación con `-ea`
-- [ ] `StackWalker` — Java 9
+### 04_6 Excepciones
+- [ ] 6.1 Jerarquía — `Throwable`, `Error`, `Exception`, `RuntimeException`
+- [ ] 6.1 Checked vs unchecked — criterio de diseño
+- [ ] 6.1 `try`/`catch`/`finally` — orden, multi-catch, rethrow preciso
+- [ ] 6.2 `try-with-resources` — `AutoCloseable`, orden de cierre; recursos efectivamente finales (Java 9)
+- [ ] 6.2 Excepciones suprimidas — `getSuppressed`, `addSuppressed`
+- [ ] 6.2 Excepciones personalizadas — cuándo crearlas, causa encadenada
+- [ ] 6.3 Mensajes útiles de `NullPointerException` — Final en Java 14 (JEP 358)
+- [ ] 6.3 Buenas prácticas — no tragar excepciones, no usar para control de flujo, fail fast
+- [ ] 6.3 `StackOverflowError`, `OutOfMemoryError` — qué se puede y qué no recuperar
+- [ ] 6.4 `Objects.requireNonNull` y validación de argumentos
+- [ ] 6.4 `assert` — habilitación con `-ea`
+- [ ] 6.4 `StackWalker` — Java 9
 
-### Entrada/salida clásica
-- [ ] Streams de bytes — `InputStream`, `OutputStream`, buffering
-- [ ] Readers y Writers — codificaciones, `InputStreamReader`
-- [ ] `File` (legado), `RandomAccessFile`
-- [ ] `PrintStream`, `Scanner`, `Console`
-- [ ] `InputStream.transferTo` y `readAllBytes` — Java 9
+### 04_7 Entrada/salida clásica
+- [ ] 7.1 Streams de bytes — `InputStream`, `OutputStream`, buffering
+- [ ] 7.1 Readers y Writers — codificaciones, `InputStreamReader`
+- [ ] 7.1 `File` (legado), `RandomAccessFile`
+- [ ] 7.2 `PrintStream`, `Scanner`, `Console`
+- [ ] 7.2 `InputStream.transferTo` y `readAllBytes` — Java 9
 
-### NIO y NIO.2
-- [ ] `Path`, `Paths`, `Path.of` — Java 11 para `Path.of`
-- [ ] `Files` — `readString`, `writeString` (Java 11), `lines`, `walk`, `list`, `copy`, `move`
-- [ ] Atributos de archivo, enlaces simbólicos, permisos
-- [ ] Canales y buffers — `ByteBuffer`, `FileChannel`, direct buffers
-- [ ] `MappedByteBuffer` y buffers mapeados no volátiles (Java 14, JEP 352)
-- [ ] `WatchService`
-- [ ] `AsynchronousFileChannel` y NIO selector (`Selector`, `SocketChannel`)
-- [ ] Canales de socket de dominio Unix — Java 16 (JEP 380)
-- [ ] Reimplementación de la API de sockets legados — Java 13 (JEP 353) y `DatagramSocket` en 15 (JEP 373)
+### 04_8 NIO y NIO.2
+- [ ] 8.1 `Path`, `Paths`, `Path.of` — Java 11 para `Path.of`
+- [ ] 8.1 `Files` — `readString`, `writeString` (Java 11), `lines`, `walk`, `list`, `copy`, `move`
+- [ ] 8.1 Atributos de archivo, enlaces simbólicos, permisos
+- [ ] 8.2 Canales y buffers — `ByteBuffer`, `FileChannel`, direct buffers
+- [ ] 8.2 `MappedByteBuffer` y buffers mapeados no volátiles (Java 14, JEP 352)
+- [ ] 8.2 `WatchService`
+- [ ] 8.3 `AsynchronousFileChannel` y NIO selector (`Selector`, `SocketChannel`)
+- [ ] 8.3 Canales de socket de dominio Unix — Java 16 (JEP 380)
+- [ ] 8.3 Reimplementación de la API de sockets legados — Java 13 (JEP 353) y `DatagramSocket` en 15 (JEP 373)
 
-### Serialización
-- [ ] `Serializable`, `serialVersionUID`, `transient`
-- [ ] Peligros de la deserialización — gadget chains, no deserializar datos no confiables
-- [ ] Filtros de deserialización — Java 9; específicos de contexto en Java 17 (JEP 415)
-- [ ] Alternativas — JSON (Jackson), Protobuf, Avro; ver [[Java 14 - Arquitectura, APIs y sistemas distribuidos]]
+### 04_9 Serialización
+- [ ] 9.1 `Serializable`, `serialVersionUID`, `transient`
+- [ ] 9.1 Peligros de la deserialización — gadget chains, no deserializar datos no confiables
+- [ ] 9.1 Filtros de deserialización — Java 9; específicos de contexto en Java 17 (JEP 415)
+- [ ] 9.2 Alternativas — JSON (Jackson), Protobuf, Avro; ver [[Java 14 - Arquitectura, APIs y sistemas distribuidos]]
 
-### Red y HTTP
-- [ ] `java.net` — `URI`, `URL`, `Socket`, `ServerSocket`, `InetAddress`
-- [ ] SPI de resolución de direcciones — Java 18 (JEP 418)
-- [ ] `HttpClient` — incubator en 9, estándar en Java 11 (JEP 321): sync, async, HTTP/2, WebSocket
-- [ ] HTTP/3 en `HttpClient` — Final en Java 26 (JEP 517)
-- [ ] Simple Web Server — Java 18 (JEP 408)
-- [ ] TLS 1.3 — Java 11 (JEP 332)
-- [ ] `HttpURLConnection` (legado)
+### 04_10 Red y HTTP
+- [ ] 10.1 `java.net` — `URI`, `URL`, `Socket`, `ServerSocket`, `InetAddress`
+- [ ] 10.1 SPI de resolución de direcciones — Java 18 (JEP 418)
+- [ ] 10.1 `HttpClient` — incubator en 9, estándar en Java 11 (JEP 321): sync, async, HTTP/2, WebSocket
+- [ ] 10.2 HTTP/3 en `HttpClient` — Final en Java 26 (JEP 517)
+- [ ] 10.2 Simple Web Server — Java 18 (JEP 408)
+- [ ] 10.2 TLS 1.3 — Java 11 (JEP 332)
+- [ ] 10.3 `HttpURLConnection` (legado)
 
-### Utilidades
-- [ ] `Objects` — `equals`, `hash`, `toString`, `requireNonNullElse`, `checkIndex`
-- [ ] `Random`, `ThreadLocalRandom`, `SecureRandom`
-- [ ] API de generadores aleatorios — Java 17 (JEP 356): `RandomGenerator`, `RandomGeneratorFactory`
-- [ ] `UUID` — versiones, `randomUUID`
-- [ ] `Locale`, i18n, `ResourceBundle`, `NumberFormat`, `MessageFormat`, `Collator`
-- [ ] `Properties` y `java.util.prefs`
-- [ ] `Runtime`, `System` — `getProperty`, `getenv`, `nanoTime`, `currentTimeMillis`, `gc`
-- [ ] `ProcessBuilder` y `ProcessHandle` — Java 9 para `ProcessHandle`
-- [ ] `Timer`/`TimerTask` y `ScheduledExecutorService` — ver [[Java 08 - Concurrencia]]
-- [ ] Stable Values / Lazy Constants — Preview 25 (JEP 502) renombrado en 26; Preview 26 (JEP 526) y 27 (JEP 531)
+### 04_11 Utilidades
+- [ ] 11.1 `Objects` — `equals`, `hash`, `toString`, `requireNonNullElse`, `checkIndex`
+- [ ] 11.1 `Random`, `ThreadLocalRandom`, `SecureRandom`
+- [ ] 11.1 API de generadores aleatorios — Java 17 (JEP 356): `RandomGenerator`, `RandomGeneratorFactory`
+- [ ] 11.2 `UUID` — versiones, `randomUUID`
+- [ ] 11.2 `Locale`, i18n, `ResourceBundle`, `NumberFormat`, `MessageFormat`, `Collator`
+- [ ] 11.2 `Properties` y `java.util.prefs`
+- [ ] 11.3 `Runtime`, `System` — `getProperty`, `getenv`, `nanoTime`, `currentTimeMillis`, `gc`
+- [ ] 11.3 `ProcessBuilder` y `ProcessHandle` — Java 9 para `ProcessHandle`
+- [ ] 11.3 `Timer`/`TimerTask` y `ScheduledExecutorService` — ver [[Java 08 - Concurrencia]]
+- [ ] 11.4 Stable Values / Lazy Constants — Preview 25 (JEP 502) renombrado en 26; Preview 26 (JEP 526) y 27 (JEP 531)
 
-### Logging
-- [ ] `java.util.logging`
-- [ ] `System.Logger` — Java 9
-- [ ] SLF4J como fachada
-- [ ] Logback y Log4j2 — configuración, appenders, niveles
-- [ ] Logging estructurado y MDC — ver [[Java 15 - Produccion]]
-- [ ] No registrar datos sensibles; costo de construir mensajes
+### 04_12 Logging
+- [ ] 12.1 `java.util.logging`
+- [ ] 12.1 `System.Logger` — Java 9
+- [ ] 12.1 SLF4J como fachada
+- [ ] 12.2 Logback y Log4j2 — configuración, appenders, niveles
+- [ ] 12.2 Logging estructurado y MDC — ver [[Java 15 - Produccion]]
+- [ ] 12.2 No registrar datos sensibles; costo de construir mensajes
 
-### Criptografía (visión general)
-- [ ] JCA/JCE — `MessageDigest`, `Cipher`, `Signature`, `KeyStore`, `SecureRandom`
-- [ ] Curve25519/448 — Java 11 (JEP 324); ChaCha20-Poly1305 — Java 11 (JEP 329)
-- [ ] EdDSA — Java 15 (JEP 339)
-- [ ] API de Key Encapsulation Mechanism — Final en Java 21 (JEP 452)
-- [ ] Key Derivation Function API — P1 en 24 (JEP 478), Final en Java 25 (JEP 510)
-- [ ] Criptografía poscuántica — ML-KEM y ML-DSA Final en Java 24 (JEP 496, 497); intercambio híbrido en TLS 1.3 Final en Java 27 (JEP 527)
-- [ ] Codificación PEM — P1 en 25 (JEP 470), P2 26 (JEP 524), P3 27 (JEP 538); Final objetivo JDK 28 (JEP 542, en desarrollo)
-- [ ] Hash de contraseñas — bcrypt, Argon2 (no `MessageDigest` directo)
+### 04_13 Criptografía (visión general)
+- [ ] 13.1 JCA/JCE — `MessageDigest`, `Cipher`, `Signature`, `KeyStore`, `SecureRandom`
+- [ ] 13.1 Curve25519/448 — Java 11 (JEP 324); ChaCha20-Poly1305 — Java 11 (JEP 329)
+- [ ] 13.1 EdDSA — Java 15 (JEP 339)
+- [ ] 13.2 API de Key Encapsulation Mechanism — Final en Java 21 (JEP 452)
+- [ ] 13.2 Key Derivation Function API — P1 en 24 (JEP 478), Final en Java 25 (JEP 510)
+- [ ] 13.3 Criptografía poscuántica — ML-KEM y ML-DSA Final en Java 24 (JEP 496, 497); intercambio híbrido en TLS 1.3 Final en Java 27 (JEP 527)
+- [ ] 13.4 Codificación PEM — P1 en 25 (JEP 470), P2 26 (JEP 524), P3 27 (JEP 538); Final objetivo JDK 28 (JEP 542, en desarrollo)
+- [ ] 13.5 Hash de contraseñas — bcrypt, Argon2 (no `MessageDigest` directo)
 
 ## Preguntas de dominio
 1. ¿Por qué `String` es inmutable y qué implica `intern`?
@@ -778,30 +778,30 @@ Cada patrón con su modismo Java.
 
 ## Temas
 
-### Genéricos
-- [ ] Clases, interfaces y métodos genéricos — parámetros de tipo
-- [ ] Inferencia de tipos y diamante `<>` — diamante con clases anónimas en Java 9
-- [ ] Tipos acotados — `<T extends Number & Comparable<T>>`
-- [ ] Wildcards — `?`, `? extends`, `? super`
-- [ ] PECS (Producer Extends, Consumer Super)
-- [ ] Borrado de tipos (type erasure) y consecuencias — sin `new T()`, sin `instanceof List<String>`, sobrecarga ambigua
-- [ ] Métodos puente (bridge methods)
-- [ ] Contaminación del heap (heap pollution) — `@SafeVarargs`
-- [ ] Tipos reificables — qué son y por qué importan para arrays
-- [ ] Cotas recursivas — `<T extends Comparable<T>>`, `Enum<E extends Enum<E>>`
-- [ ] Genéricos y arrays — por qué no se pueden crear arrays genéricos
-- [ ] Reglas de subtipado — `List<Object>` no es supertipo de `List<String>`
-- [ ] Captura de wildcard (wildcard capture)
-- [ ] Futuro: genéricos especializados (Valhalla); no incluidos en JDK 28 (ver [[Java 26-27 y futuro]])
+### 05_1 Genéricos
+- [ ] 1.1 Clases, interfaces y métodos genéricos — parámetros de tipo
+- [ ] 1.1 Inferencia de tipos y diamante `<>` — diamante con clases anónimas en Java 9
+- [ ] 1.1 Tipos acotados — `<T extends Number & Comparable<T>>`
+- [ ] 1.2 Wildcards — `?`, `? extends`, `? super`
+- [ ] 1.2 PECS (Producer Extends, Consumer Super)
+- [ ] 1.3 Borrado de tipos (type erasure) y consecuencias — sin `new T()`, sin `instanceof List<String>`, sobrecarga ambigua
+- [ ] 1.4 Métodos puente (bridge methods)
+- [ ] 1.4 Contaminación del heap (heap pollution) — `@SafeVarargs`
+- [ ] 1.4 Tipos reificables — qué son y por qué importan para arrays
+- [ ] 1.5 Cotas recursivas — `<T extends Comparable<T>>`, `Enum<E extends Enum<E>>`
+- [ ] 1.5 Genéricos y arrays — por qué no se pueden crear arrays genéricos
+- [ ] 1.5 Reglas de subtipado — `List<Object>` no es supertipo de `List<String>`
+- [ ] 1.6 Captura de wildcard (wildcard capture)
+- [ ] 1.6 Futuro: genéricos especializados (Valhalla); no incluidos en JDK 28 (ver [[Java 26-27 y futuro]])
 
-### Jerarquía del framework
-- [ ] `Iterable` y `Collection`
-- [ ] `List`, `Set`, `Queue`, `Deque`, `Map` — contratos
-- [ ] `SortedSet`/`NavigableSet`, `SortedMap`/`NavigableMap`
-- [ ] Colecciones secuenciadas — `SequencedCollection`, `SequencedSet`, `SequencedMap`: Final en Java 21 (JEP 431)
-- [ ] `Collection.toArray`, `removeIf` (Java 8), `stream`
+### 05_2 Jerarquía del framework
+- [ ] 2.1 `Iterable` y `Collection`
+- [ ] 2.1 `List`, `Set`, `Queue`, `Deque`, `Map` — contratos
+- [ ] 2.1 `SortedSet`/`NavigableSet`, `SortedMap`/`NavigableMap`
+- [ ] 2.2 Colecciones secuenciadas — `SequencedCollection`, `SequencedSet`, `SequencedMap`: Final en Java 21 (JEP 431)
+- [ ] 2.2 `Collection.toArray`, `removeIf` (Java 8), `stream`
 
-### Implementaciones e internals
+### 05_3 Implementaciones e internals
 | Implementación | Estructura | Operaciones clave |
 |---|---|---|
 | `ArrayList` | Array redimensionable | get O(1), add amortizado O(1), insert/remove medio O(n) |
@@ -816,58 +816,58 @@ Cada patrón con su modismo Java.
 | `IdentityHashMap` | Compara por `==` | O(1) |
 | `WeakHashMap` | Claves débiles | limpieza por GC |
 
-- [ ] `ArrayList` — capacidad, crecimiento, `ensureCapacity`, `trimToSize`
-- [ ] `LinkedList` — cuándo realmente conviene (casi nunca)
-- [ ] `ArrayDeque` — preferida a `Stack` y `LinkedList` como pila/cola
-- [ ] `PriorityQueue` — orden con `Comparator`, no es ordenada al iterar
-- [ ] `HashMap` — función hash, colisiones, factor de carga 0.75, redimensionamiento (resize)
-- [ ] Treeificación — bucket pasa de lista a árbol (umbral 8, tabla mínima 64)
-- [ ] `LinkedHashMap` — `accessOrder` y `removeEldestEntry` para caché LRU
-- [ ] `TreeMap` y `TreeSet` — `NavigableMap`: `floorKey`, `ceilingKey`, `subMap`
-- [ ] `HashSet` y `LinkedHashSet`
-- [ ] `EnumMap` y `EnumSet`
-- [ ] `IdentityHashMap`, `WeakHashMap`
-- [ ] Legadas — `Vector`, `Stack`, `Hashtable`, `Enumeration`: por qué evitarlas
-- [ ] `BitSet`
+- [ ] 3.1 `ArrayList` — capacidad, crecimiento, `ensureCapacity`, `trimToSize`
+- [ ] 3.1 `LinkedList` — cuándo realmente conviene (casi nunca)
+- [ ] 3.1 `ArrayDeque` — preferida a `Stack` y `LinkedList` como pila/cola
+- [ ] 3.2 `PriorityQueue` — orden con `Comparator`, no es ordenada al iterar
+- [ ] 3.2 `HashMap` — función hash, colisiones, factor de carga 0.75, redimensionamiento (resize)
+- [ ] 3.2 Treeificación — bucket pasa de lista a árbol (umbral 8, tabla mínima 64)
+- [ ] 3.3 `LinkedHashMap` — `accessOrder` y `removeEldestEntry` para caché LRU
+- [ ] 3.3 `TreeMap` y `TreeSet` — `NavigableMap`: `floorKey`, `ceilingKey`, `subMap`
+- [ ] 3.3 `HashSet` y `LinkedHashSet`
+- [ ] 3.4 `EnumMap` y `EnumSet`
+- [ ] 3.4 `IdentityHashMap`, `WeakHashMap`
+- [ ] 3.4 Legadas — `Vector`, `Stack`, `Hashtable`, `Enumeration`: por qué evitarlas
+- [ ] 3.5 `BitSet`
 
-### Ordenación y comparación
-- [ ] `Comparable` y `compareTo`
-- [ ] `Comparator` — `comparing`, `thenComparing`, `reversed`, `nullsFirst`, `naturalOrder` (Java 8)
-- [ ] Consistencia entre `compareTo` y `equals`
-- [ ] Estabilidad del ordenamiento (TimSort para objetos, dual-pivot quicksort para primitivos)
+### 05_4 Ordenación y comparación
+- [ ] 4.1 `Comparable` y `compareTo`
+- [ ] 4.1 `Comparator` — `comparing`, `thenComparing`, `reversed`, `nullsFirst`, `naturalOrder` (Java 8)
+- [ ] 4.1 Consistencia entre `compareTo` y `equals`
+- [ ] 4.2 Estabilidad del ordenamiento (TimSort para objetos, dual-pivot quicksort para primitivos)
 
-### Iteración
-- [ ] `Iterator` y `ListIterator`
-- [ ] `Spliterator` — Java 8; base de los streams paralelos
-- [ ] Fail-fast vs fail-safe — `ConcurrentModificationException`, `modCount`
-- [ ] Eliminar durante la iteración — `Iterator.remove`, `removeIf`
-- [ ] `forEach`, `forEachRemaining`
+### 05_5 Iteración
+- [ ] 5.1 `Iterator` y `ListIterator`
+- [ ] 5.1 `Spliterator` — Java 8; base de los streams paralelos
+- [ ] 5.1 Fail-fast vs fail-safe — `ConcurrentModificationException`, `modCount`
+- [ ] 5.2 Eliminar durante la iteración — `Iterator.remove`, `removeIf`
+- [ ] 5.2 `forEach`, `forEachRemaining`
 
-### Colecciones inmutables y utilidades
-- [ ] Vistas no modificables — `Collections.unmodifiableList`
-- [ ] Fábricas inmutables — `List.of`, `Set.of`, `Map.of`, `Map.entry`, `Map.ofEntries` (Java 9, JEP 269)
-- [ ] `List.copyOf`, `Set.copyOf`, `Map.copyOf` — Java 10
-- [ ] Diferencia entre vista no modificable e inmutable
-- [ ] Hostilidad a `null` en fábricas inmutables
-- [ ] `Collections` — `sort`, `shuffle`, `reverse`, `binarySearch`, `frequency`, `nCopies`, `synchronizedList`, `emptyList`
-- [ ] `Arrays.asList` — vista de tamaño fijo
-- [ ] Métodos de `Map` de Java 8 — `getOrDefault`, `putIfAbsent`, `computeIfAbsent`, `compute`, `merge`, `replaceAll`
-- [ ] `reversed()`, `getFirst`, `getLast`, `addFirst`, `removeLast` en `List` — Java 21 (JEP 431)
+### 05_6 Colecciones inmutables y utilidades
+- [ ] 6.1 Vistas no modificables — `Collections.unmodifiableList`
+- [ ] 6.1 Fábricas inmutables — `List.of`, `Set.of`, `Map.of`, `Map.entry`, `Map.ofEntries` (Java 9, JEP 269)
+- [ ] 6.1 `List.copyOf`, `Set.copyOf`, `Map.copyOf` — Java 10
+- [ ] 6.2 Diferencia entre vista no modificable e inmutable
+- [ ] 6.2 Hostilidad a `null` en fábricas inmutables
+- [ ] 6.3 `Collections` — `sort`, `shuffle`, `reverse`, `binarySearch`, `frequency`, `nCopies`, `synchronizedList`, `emptyList`
+- [ ] 6.4 `Arrays.asList` — vista de tamaño fijo
+- [ ] 6.5 Métodos de `Map` de Java 8 — `getOrDefault`, `putIfAbsent`, `computeIfAbsent`, `compute`, `merge`, `replaceAll`
+- [ ] 6.6 `reversed()`, `getFirst`, `getLast`, `addFirst`, `removeLast` en `List` — Java 21 (JEP 431)
 
-### Colecciones concurrentes (puntero)
-- [ ] `ConcurrentHashMap`, `CopyOnWriteArrayList`, `ConcurrentLinkedQueue`, `BlockingQueue` — detalle en [[Java 08 - Concurrencia]]
+### 05_7 Colecciones concurrentes (puntero)
+- [ ] 7.1 `ConcurrentHashMap`, `CopyOnWriteArrayList`, `ConcurrentLinkedQueue`, `BlockingQueue` — detalle en [[Java 08 - Concurrencia]]
 
-### Elección y estructuras a mano
-- [ ] Árbol de decisión para elegir colección — acceso, orden, duplicados, concurrencia
-- [ ] Implementar lista enlazada, pila, cola y deque
-- [ ] Implementar tabla hash con encadenamiento
-- [ ] Implementar heap binario y `PriorityQueue`
-- [ ] Implementar árbol binario de búsqueda y recorridos (pre, in, post, nivel)
-- [ ] Árbol AVL o rojo-negro (conceptual)
-- [ ] Grafo — lista de adyacencia, BFS, DFS, Dijkstra
-- [ ] Trie y union-find
-- [ ] Algoritmos: ordenamientos, búsqueda binaria, programación dinámica básica, backtracking
-- [ ] Caché LRU con `LinkedHashMap`
+### 05_8 Elección y estructuras a mano
+- [ ] 8.1 Árbol de decisión para elegir colección — acceso, orden, duplicados, concurrencia
+- [ ] 8.1 Implementar lista enlazada, pila, cola y deque
+- [ ] 8.1 Implementar tabla hash con encadenamiento
+- [ ] 8.2 Implementar heap binario y `PriorityQueue`
+- [ ] 8.2 Implementar árbol binario de búsqueda y recorridos (pre, in, post, nivel)
+- [ ] 8.2 Árbol AVL o rojo-negro (conceptual)
+- [ ] 8.3 Grafo — lista de adyacencia, BFS, DFS, Dijkstra
+- [ ] 8.3 Trie y union-find
+- [ ] 8.3 Algoritmos: ordenamientos, búsqueda binaria, programación dinámica básica, backtracking
+- [ ] 8.4 Caché LRU con `LinkedHashMap`
 
 ## Preguntas de dominio
 1. ¿Cómo funciona `HashMap.put` desde el hash hasta la treeificación?
@@ -926,98 +926,98 @@ Cada patrón con su modismo Java.
 
 ## Temas
 
-### Lambdas y interfaces funcionales
-- [ ] Sintaxis de lambda — Java 8 (JSR 335, JEP 126); ver [[λ - Lambdas]]
-- [ ] Interfaz funcional y `@FunctionalInterface`
-- [ ] Inferencia de tipos en lambdas y `var` en parámetros — Java 11 (JEP 323)
-- [ ] Paquete `java.util.function` completo: `Function`, `BiFunction`, `UnaryOperator`, `BinaryOperator`, `Supplier`, `Consumer`, `BiConsumer`, `Predicate`, `BiPredicate`
-- [ ] Variantes primitivas — `IntFunction`, `ToIntFunction`, `IntPredicate`, `IntUnaryOperator`, `IntSupplier`, `LongX`, `DoubleX`, `BooleanSupplier`, `ObjIntConsumer`
-- [ ] Métodos por defecto — `andThen`, `compose`, `negate`, `and`, `or`, `Function.identity`
-- [ ] `Predicate.not` — Java 11
-- [ ] Lambdas vs clases anónimas — `this`, alcance, bytecode con `invokedynamic`
-- [ ] Interfaces funcionales del JDK fuera de `java.util.function` — `Runnable`, `Callable`, `Comparator`
+### 06_1 Lambdas y interfaces funcionales
+- [ ] 1.1 Sintaxis de lambda — Java 8 (JSR 335, JEP 126); ver [[λ - Lambdas]]
+- [ ] 1.1 Interfaz funcional y `@FunctionalInterface`
+- [ ] 1.1 Inferencia de tipos en lambdas y `var` en parámetros — Java 11 (JEP 323)
+- [ ] 1.2 Paquete `java.util.function` completo: `Function`, `BiFunction`, `UnaryOperator`, `BinaryOperator`, `Supplier`, `Consumer`, `BiConsumer`, `Predicate`, `BiPredicate`
+- [ ] 1.3 Variantes primitivas — `IntFunction`, `ToIntFunction`, `IntPredicate`, `IntUnaryOperator`, `IntSupplier`, `LongX`, `DoubleX`, `BooleanSupplier`, `ObjIntConsumer`
+- [ ] 1.4 Métodos por defecto — `andThen`, `compose`, `negate`, `and`, `or`, `Function.identity`
+- [ ] 1.4 `Predicate.not` — Java 11
+- [ ] 1.4 Lambdas vs clases anónimas — `this`, alcance, bytecode con `invokedynamic`
+- [ ] 1.5 Interfaces funcionales del JDK fuera de `java.util.function` — `Runnable`, `Callable`, `Comparator`
 
-### Referencias a métodos
-- [ ] Cuatro tipos — estática, de instancia ligada, de instancia no ligada, de constructor (`Clase::new`); ver [[Method references]]
-- [ ] Referencias a constructores de arrays (`int[]::new`)
-- [ ] Cuándo preferir referencia a lambda
+### 06_2 Referencias a métodos
+- [ ] 2.1 Cuatro tipos — estática, de instancia ligada, de instancia no ligada, de constructor (`Clase::new`); ver [[Method references]]
+- [ ] 2.2 Referencias a constructores de arrays (`int[]::new`)
+- [ ] 2.2 Cuándo preferir referencia a lambda
 
-### Closures y funciones de orden superior
-- [ ] Variables capturadas — efectivamente finales; ver [[Closures]]
-- [ ] Captura de `this` y fugas de memoria
-- [ ] Funciones de orden superior — recibir y devolver funciones; ver [[Callbacks - HOF]]
-- [ ] Composición de funciones y currying en Java
-- [ ] Lambdas reutilizables — ver [[Reusable Lambdas]]
-- [ ] Firmas funcionales — ver [[Firmas]]
-- [ ] Paradigma — ver [[Functional Programming]]
+### 06_3 Closures y funciones de orden superior
+- [ ] 3.1 Variables capturadas — efectivamente finales; ver [[Closures]]
+- [ ] 3.1 Captura de `this` y fugas de memoria
+- [ ] 3.1 Funciones de orden superior — recibir y devolver funciones; ver [[Callbacks - HOF]]
+- [ ] 3.2 Composición de funciones y currying en Java
+- [ ] 3.2 Lambdas reutilizables — ver [[Reusable Lambdas]]
+- [ ] 3.2 Firmas funcionales — ver [[Firmas]]
+- [ ] 3.3 Paradigma — ver [[Functional Programming]]
 
-### Optional (modismos)
-- [ ] Encadenar con `map`/`flatMap`/`filter`; evitar `isPresent` + `get`
-- [ ] `orElseThrow()` sin argumentos — Java 10
-- [ ] Anti-patrones: `Optional` en campos, parámetros y colecciones
+### 06_4 Optional (modismos)
+- [ ] 4.1 Encadenar con `map`/`flatMap`/`filter`; evitar `isPresent` + `get`
+- [ ] 4.1 `orElseThrow()` sin argumentos — Java 10
+- [ ] 4.1 Anti-patrones: `Optional` en campos, parámetros y colecciones
 
-### Stream API
-- [ ] Concepto — pipeline: fuente, operaciones intermedias, terminal; ver [[Streams]]
-- [ ] Creación — `collection.stream()`, `Stream.of`, `Arrays.stream`, `Stream.generate`, `Stream.iterate`, `Stream.empty`, `Stream.concat`, `Stream.builder`, `Files.lines`, `String.chars`
-- [ ] `Stream.iterate` con predicado y `Stream.ofNullable` — Java 9
-- [ ] Intermedias sin estado — `filter` ([[Filter]]), `map`, `flatMap` ([[FlatMap, sum]]), `peek`, `mapToInt`, `mapToObj`, `boxed`
-- [ ] Intermedias con estado — `distinct`, `sorted`, `limit`, `skip`
-- [ ] `takeWhile` y `dropWhile` — Java 9
-- [ ] `mapMulti` — Java 16
-- [ ] Terminales — `forEach` ([[forEach()]]), `forEachOrdered`, `collect`, `reduce`, `count`, `min`, `max`, `toArray`
-- [ ] Terminales de cortocircuito — `findFirst`, `findAny`, `anyMatch`, `allMatch`, `noneMatch`
-- [ ] `Stream.toList()` — Java 16; lista inmutable
-- [ ] Pereza (laziness) — nada se ejecuta sin terminal
-- [ ] Cortocircuito y orden de evaluación elemento a elemento
-- [ ] Orden de encuentro (encounter order), `unordered`
-- [ ] Reutilización — un stream se consume una vez
-- [ ] `flatMapToInt`, `Stream.flatMap` con optionals
-- [ ] Efectos secundarios y requisitos de no interferencia, `stateless` y `associativity`
+### 06_5 Stream API
+- [ ] 5.1 Concepto — pipeline: fuente, operaciones intermedias, terminal; ver [[Streams]]
+- [ ] 5.2 Creación — `collection.stream()`, `Stream.of`, `Arrays.stream`, `Stream.generate`, `Stream.iterate`, `Stream.empty`, `Stream.concat`, `Stream.builder`, `Files.lines`, `String.chars`
+- [ ] 5.3 `Stream.iterate` con predicado y `Stream.ofNullable` — Java 9
+- [ ] 5.4 Intermedias sin estado — `filter` ([[Filter]]), `map`, `flatMap` ([[FlatMap, sum]]), `peek`, `mapToInt`, `mapToObj`, `boxed`
+- [ ] 5.5 Intermedias con estado — `distinct`, `sorted`, `limit`, `skip`
+- [ ] 5.5 `takeWhile` y `dropWhile` — Java 9
+- [ ] 5.5 `mapMulti` — Java 16
+- [ ] 5.6 Terminales — `forEach` ([[forEach()]]), `forEachOrdered`, `collect`, `reduce`, `count`, `min`, `max`, `toArray`
+- [ ] 5.7 Terminales de cortocircuito — `findFirst`, `findAny`, `anyMatch`, `allMatch`, `noneMatch`
+- [ ] 5.7 `Stream.toList()` — Java 16; lista inmutable
+- [ ] 5.7 Pereza (laziness) — nada se ejecuta sin terminal
+- [ ] 5.8 Cortocircuito y orden de evaluación elemento a elemento
+- [ ] 5.8 Orden de encuentro (encounter order), `unordered`
+- [ ] 5.8 Reutilización — un stream se consume una vez
+- [ ] 5.9 `flatMapToInt`, `Stream.flatMap` con optionals
+- [ ] 5.9 Efectos secundarios y requisitos de no interferencia, `stateless` y `associativity`
 
-### Collectors
-- [ ] `toList`, `toSet`, `toCollection`, `joining`, `counting`, `summingX`, `averagingX`, `summarizingX`, `minBy`, `maxBy`
-- [ ] `groupingBy` — clasificador, mapa downstream, colector downstream
-- [ ] `partitioningBy`
-- [ ] `toMap` — claves duplicadas lanzan excepción, función de mezcla, tipo de mapa
-- [ ] `mapping`, `filtering`, `flatMapping` — Java 9 para `filtering`/`flatMapping`
-- [ ] `reducing`, `collectingAndThen`
-- [ ] `teeing` — Java 12
-- [ ] `toUnmodifiableList/Set/Map` — Java 10
-- [ ] Colectores personalizados — `Collector.of`, características
-- [ ] `Collectors.groupingByConcurrent`
+### 06_6 Collectors
+- [ ] 6.1 `toList`, `toSet`, `toCollection`, `joining`, `counting`, `summingX`, `averagingX`, `summarizingX`, `minBy`, `maxBy`
+- [ ] 6.2 `groupingBy` — clasificador, mapa downstream, colector downstream
+- [ ] 6.2 `partitioningBy`
+- [ ] 6.2 `toMap` — claves duplicadas lanzan excepción, función de mezcla, tipo de mapa
+- [ ] 6.3 `mapping`, `filtering`, `flatMapping` — Java 9 para `filtering`/`flatMapping`
+- [ ] 6.3 `reducing`, `collectingAndThen`
+- [ ] 6.3 `teeing` — Java 12
+- [ ] 6.4 `toUnmodifiableList/Set/Map` — Java 10
+- [ ] 6.4 Colectores personalizados — `Collector.of`, características
+- [ ] 6.4 `Collectors.groupingByConcurrent`
 
-### Streams primitivos
-- [ ] `IntStream`, `LongStream`, `DoubleStream` — `range`, `rangeClosed`, `sum`, `average`, `summaryStatistics`
-- [ ] Conversiones — `boxed`, `mapToObj`, `asLongStream`
-- [ ] Evitar boxing en rutas calientes
+### 06_7 Streams primitivos
+- [ ] 7.1 `IntStream`, `LongStream`, `DoubleStream` — `range`, `rangeClosed`, `sum`, `average`, `summaryStatistics`
+- [ ] 7.1 Conversiones — `boxed`, `mapToObj`, `asLongStream`
+- [ ] 7.1 Evitar boxing en rutas calientes
 
-### Streams paralelos
-- [ ] `parallel()`/`parallelStream()` y `ForkJoinPool.commonPool`
-- [ ] Cuándo ayudan — datos grandes, operaciones costosas y sin estado, fuentes que se dividen bien
-- [ ] Riesgos — I/O bloqueante, estado compartido, orden, contención en el pool común
-- [ ] Medir con JMH antes de paralelizar; ver [[Java 09 - JVM por dentro]]
+### 06_8 Streams paralelos
+- [ ] 8.1 `parallel()`/`parallelStream()` y `ForkJoinPool.commonPool`
+- [ ] 8.1 Cuándo ayudan — datos grandes, operaciones costosas y sin estado, fuentes que se dividen bien
+- [ ] 8.1 Riesgos — I/O bloqueante, estado compartido, orden, contención en el pool común
+- [ ] 8.2 Medir con JMH antes de paralelizar; ver [[Java 09 - JVM por dentro]]
 
-### Stream Gatherers
-- [ ] `Gatherer` — P1 en 22 (JEP 461), P2 23 (JEP 473), Final en Java 24 (JEP 485)
-- [ ] Gatherers integrados — `windowFixed`, `windowSliding`, `fold`, `scan`, `mapConcurrent`
-- [ ] Escribir un gatherer propio con estado
+### 06_9 Stream Gatherers
+- [ ] 9.1 `Gatherer` — P1 en 22 (JEP 461), P2 23 (JEP 473), Final en Java 24 (JEP 485)
+- [ ] 9.1 Gatherers integrados — `windowFixed`, `windowSliding`, `fold`, `scan`, `mapConcurrent`
+- [ ] 9.1 Escribir un gatherer propio con estado
 
-### Diseño funcional en Java
-- [ ] Funciones puras y efectos laterales
-- [ ] Inmutabilidad y estructuras de datos persistentes (concepto)
-- [ ] Records y sealed types como tipos de datos algebraicos
-- [ ] Manejo de errores sin excepciones — `Optional`, tipos `Result` propios
-- [ ] Evaluación perezosa con `Supplier`
-- [ ] Librerías: Vavr (visión general)
+### 06_10 Diseño funcional en Java
+- [ ] 10.1 Funciones puras y efectos laterales
+- [ ] 10.1 Inmutabilidad y estructuras de datos persistentes (concepto)
+- [ ] 10.1 Records y sealed types como tipos de datos algebraicos
+- [ ] 10.2 Manejo de errores sin excepciones — `Optional`, tipos `Result` propios
+- [ ] 10.2 Evaluación perezosa con `Supplier`
+- [ ] 10.2 Librerías: Vavr (visión general)
 
-### Cuándo no usar streams
-- [ ] Bucles simples con índices o mutación — un `for` es más legible
-- [ ] Excepciones checked dentro de lambdas
-- [ ] Depuración difícil y stack traces opacos
-- [ ] Streams anidados complejos y `peek` para lógica
-- [ ] Rendimiento en rutas críticas pequeñas
+### 06_11 Cuándo no usar streams
+- [ ] 11.1 Bucles simples con índices o mutación — un `for` es más legible
+- [ ] 11.1 Excepciones checked dentro de lambdas
+- [ ] 11.1 Depuración difícil y stack traces opacos
+- [ ] 11.2 Streams anidados complejos y `peek` para lógica
+- [ ] 11.2 Rendimiento en rutas críticas pequeñas
 
-### Disponibilidad por versión
+### 06_12 Disponibilidad por versión
 | Característica | Final en |
 |---|---|
 | Lambdas, streams, `Optional`, `java.time` | 8 |
@@ -1085,7 +1085,7 @@ Notas por versión: [[Java LTS 8]] · [[Java LTS 11]] · [[Java LTS 17]] · [[Ja
 
 ## Temas
 
-### Cronología de releases
+### 07_1 Cronología de releases
 | Release | GA | LTS |
 |---|---|---|
 | JDK 1.0 | 1996 | no |
@@ -1116,14 +1116,14 @@ Notas por versión: [[Java LTS 8]] · [[Java LTS 11]] · [[Java LTS 17]] · [[Ja
 | 28 | 2027-03-09 (previsto) | no (en desarrollo) |
 | 29 | sept 2027 (previsto) | sí (próximo LTS) |
 
-- [ ] Memorizar la cadencia — seis meses entre releases y dos años entre LTS desde 17 (antes tres años: 11 a 17)
-- [ ] Entender el cambio de versionado — JEP 322 (Java 10)
-- [ ] Saber ubicar cada release en su nota `Java LTS N`
+- [ ] 1.1 Memorizar la cadencia — seis meses entre releases y dos años entre LTS desde 17 (antes tres años: 11 a 17)
+- [ ] 1.1 Entender el cambio de versionado — JEP 322 (Java 10)
+- [ ] 1.1 Saber ubicar cada release en su nota `Java LTS N`
 
-### Hitos previos a Java 8
+### 07_2 Hitos previos a Java 8
 Checklist de los releases 1.2 a 7 en [[Java LTS 8]] (sección "Hitos previos a Java 8").
 
-### Matriz: característica a release final
+### 07_3 Matriz: característica a release final
 | Característica | Final en | JEP / nota |
 |---|---|---|
 | Lambdas, default methods | 8 | JEP 126 |
@@ -1166,16 +1166,16 @@ Checklist de los releases 1.2 a 7 en [[Java LTS 8]] (sección "Hitos previos a J
 
 Esta matriz es solo un índice de consulta; el detalle de cada JEP y su checklist están en las notas por versión (enlazadas arriba).
 
-- [ ] Reproducir esta matriz de memoria
-- [ ] Explicar el ciclo de vida de una característica preview
+- [ ] 3.1 Reproducir esta matriz de memoria
+- [ ] 3.1 Explicar el ciclo de vida de una característica preview
 
-### Ciclo de vida preview
-- [ ] Incubator → Preview → Final → deprecación → eliminación
-- [ ] Un preview puede cambiar entre rondas o retirarse (String Templates)
-- [ ] Preview requiere `--enable-preview` y compilar con `--release` igual al JDK de ejecución
-- [ ] El bytecode con preview solo corre en el mismo release
+### 07_4 Ciclo de vida preview
+- [ ] 4.1 Incubator → Preview → Final → deprecación → eliminación
+- [ ] 4.1 Un preview puede cambiar entre rondas o retirarse (String Templates)
+- [ ] 4.1 Preview requiere `--enable-preview` y compilar con `--release` igual al JDK de ejecución
+- [ ] 4.2 El bytecode con preview solo corre en el mismo release
 
-### Soporte y fin de vida (por proveedor)
+### 07_5 Soporte y fin de vida (por proveedor)
 | Versión | Oracle | Otros |
 |---|---|---|
 | 17 | Premier hasta sept 2026, Extended hasta sept 2029; actualizaciones gratuitas de Oracle JDK 17 terminaron en oct 2024 | Temurin 17 al menos hasta oct 2027 |
@@ -1183,59 +1183,59 @@ Esta matriz es solo un índice de consulta; el detalle de cada JEP y su checklis
 | 25 | Premier hasta sept 2030, Extended hasta sept 2033; gratis (NFTC) planificado hasta sept 2028 | |
 | 27 | Premier hasta marzo 2027, sin Extended | |
 | 29 | Premier hasta sept 2032, Extended hasta sept 2035 (previsto) | |
-- [ ] Revisar fechas en https://www.oracle.com/java/technologies/java-se-support-roadmap.html (datos de terceros en este cuadro)
-- [ ] Comparar soporte de Temurin, Corretto, Zulu y otros
+- [ ] 5.1 Revisar fechas en https://www.oracle.com/java/technologies/java-se-support-roadmap.html (datos de terceros en este cuadro)
+- [ ] 5.2 Comparar soporte de Temurin, Corretto, Zulu y otros
 
-### Playbook 8 a 11
-- [ ] Reemplazo de módulos Java EE/CORBA eliminados (JEP 320) — añadir dependencias Jakarta/JAXB como bibliotecas
-- [ ] JavaFX ya no incluido
-- [ ] Acceso reflectivo ilegal a internos — avisos en 9 a 15
-- [ ] `sun.misc.*`/`jdk.internal.*` y `--add-opens`
-- [ ] Cambio de versionado de `java.version`
-- [ ] Nashorn deprecado (JEP 335), Pack200 deprecado (JEP 336)
-- [ ] Verificar `jdeps --jdk-internals` y `jdeprscan`
-- [ ] Actualizar plugins de build y bibliotecas que manipulan bytecode (ASM, ByteBuddy, Lombok, Mockito)
-- [ ] G1 pasa a GC por defecto (Java 9)
-- [ ] Adaptar scripts de arranque que usaban `-XX:+UseConcMarkSweepGC`, flags eliminados
+### 07_6 Playbook 8 a 11
+- [ ] 6.1 Reemplazo de módulos Java EE/CORBA eliminados (JEP 320) — añadir dependencias Jakarta/JAXB como bibliotecas
+- [ ] 6.1 JavaFX ya no incluido
+- [ ] 6.1 Acceso reflectivo ilegal a internos — avisos en 9 a 15
+- [ ] 6.2 `sun.misc.*`/`jdk.internal.*` y `--add-opens`
+- [ ] 6.2 Cambio de versionado de `java.version`
+- [ ] 6.2 Nashorn deprecado (JEP 335), Pack200 deprecado (JEP 336)
+- [ ] 6.3 Verificar `jdeps --jdk-internals` y `jdeprscan`
+- [ ] 6.3 Actualizar plugins de build y bibliotecas que manipulan bytecode (ASM, ByteBuddy, Lombok, Mockito)
+- [ ] 6.3 G1 pasa a GC por defecto (Java 9)
+- [ ] 6.4 Adaptar scripts de arranque que usaban `-XX:+UseConcMarkSweepGC`, flags eliminados
 
-### Playbook 11 a 17
-- [ ] Eliminación de CMS (Java 14, JEP 363), Nashorn (15, JEP 372), Pack200 (14, JEP 367)
-- [ ] Encapsulación fuerte: `--illegal-access=deny` en 16 (JEP 396), flag eliminado en 17 (JEP 403)
-- [ ] Desactivación de biased locking (JEP 374)
-- [ ] Eliminación de RMI Activation (JEP 407), del compilador AOT/JIT experimental (JEP 410)
-- [ ] Security Manager deprecado para eliminación (JEP 411)
-- [ ] Semántica estricta de coma flotante (JEP 306)
-- [ ] Bibliotecas que dependen de reflexión profunda (Hibernate, Spring, Jackson, Mockito) — versiones compatibles
-- [ ] Aprovechar `--release 17`, records, sealed, text blocks
+### 07_7 Playbook 11 a 17
+- [ ] 7.1 Eliminación de CMS (Java 14, JEP 363), Nashorn (15, JEP 372), Pack200 (14, JEP 367)
+- [ ] 7.1 Encapsulación fuerte: `--illegal-access=deny` en 16 (JEP 396), flag eliminado en 17 (JEP 403)
+- [ ] 7.1 Desactivación de biased locking (JEP 374)
+- [ ] 7.2 Eliminación de RMI Activation (JEP 407), del compilador AOT/JIT experimental (JEP 410)
+- [ ] 7.2 Security Manager deprecado para eliminación (JEP 411)
+- [ ] 7.2 Semántica estricta de coma flotante (JEP 306)
+- [ ] 7.3 Bibliotecas que dependen de reflexión profunda (Hibernate, Spring, Jackson, Mockito) — versiones compatibles
+- [ ] 7.3 Aprovechar `--release 17`, records, sealed, text blocks
 
-### Playbook 17 a 21
-- [ ] UTF-8 por defecto (JEP 400) — revisar lectura/escritura de archivos
-- [ ] Finalización deprecada para eliminación (JEP 421)
-- [ ] Advertencia de carga dinámica de agentes (JEP 451)
-- [ ] Deprecación del puerto Windows x86 de 32 bits (JEP 449)
-- [ ] Adoptar virtual threads con cuidado de pinning; Sequenced Collections
-- [ ] Verificar frameworks (Spring Boot 3.2+ para virtual threads)
+### 07_8 Playbook 17 a 21
+- [ ] 8.1 UTF-8 por defecto (JEP 400) — revisar lectura/escritura de archivos
+- [ ] 8.1 Finalización deprecada para eliminación (JEP 421)
+- [ ] 8.1 Advertencia de carga dinámica de agentes (JEP 451)
+- [ ] 8.2 Deprecación del puerto Windows x86 de 32 bits (JEP 449)
+- [ ] 8.2 Adoptar virtual threads con cuidado de pinning; Sequenced Collections
+- [ ] 8.2 Verificar frameworks (Spring Boot 3.2+ para virtual threads)
 
-### Playbook 21 a 25
-- [ ] Security Manager deshabilitado permanentemente (JEP 486)
-- [ ] Eliminación del puerto x86 de 32 bits (JEP 479 Windows, JEP 503 Linux)
-- [ ] `sun.misc.Unsafe` — advertencias (JEP 471, JEP 498)
-- [ ] JNI: advertencias de acceso nativo no restringido (JEP 472)
-- [ ] Eliminación de ZGC no generacional (JEP 490); Generational ZGC por defecto (JEP 474)
-- [ ] Mejora: virtual threads sin pinning en `synchronized` (JEP 491)
-- [ ] Mejora: Scoped Values, Class-File API, Gatherers finales
-- [ ] Opcional: AOT cache (JEP 483, 514, 515), Compact Object Headers (JEP 519)
-- [ ] Mirar hacia delante: "final means final" (JEP 500, Java 26), Applet API eliminada (JEP 504, Java 26), `Thread.stop()` eliminado (26), G1 por defecto en todo entorno (JEP 523, 27)
+### 07_9 Playbook 21 a 25
+- [ ] 9.1 Security Manager deshabilitado permanentemente (JEP 486)
+- [ ] 9.1 Eliminación del puerto x86 de 32 bits (JEP 479 Windows, JEP 503 Linux)
+- [ ] 9.1 `sun.misc.Unsafe` — advertencias (JEP 471, JEP 498)
+- [ ] 9.2 JNI: advertencias de acceso nativo no restringido (JEP 472)
+- [ ] 9.2 Eliminación de ZGC no generacional (JEP 490); Generational ZGC por defecto (JEP 474)
+- [ ] 9.2 Mejora: virtual threads sin pinning en `synchronized` (JEP 491)
+- [ ] 9.3 Mejora: Scoped Values, Class-File API, Gatherers finales
+- [ ] 9.3 Opcional: AOT cache (JEP 483, 514, 515), Compact Object Headers (JEP 519)
+- [ ] 9.4 Mirar hacia delante: "final means final" (JEP 500, Java 26), Applet API eliminada (JEP 504, Java 26), `Thread.stop()` eliminado (26), G1 por defecto en todo entorno (JEP 523, 27)
 
-### Herramientas de migración
-- [ ] `jdeps` — dependencias y uso de APIs internas
-- [ ] `jdeprscan` — APIs deprecadas
-- [ ] OpenRewrite — recetas automatizadas (`UpgradeToJava17`, `UpgradeSpringBoot_3_x`)
-- [ ] `--release N` frente a `-source/-target`
-- [ ] Multi-release JARs — `Multi-Release: true`, `META-INF/versions/N`
-- [ ] Toolchains en Maven/Gradle para compilar con distintos JDKs
-- [ ] Migrar `javax.*` a `jakarta.*` — ver [[Java 13 - Spring y ecosistema backend]]
-- [ ] Estrategia: compilar con JDK nuevo y `--release` antiguo, subir gradualmente, pruebas de regresión y comparación de rendimiento
+### 07_10 Herramientas de migración
+- [ ] 10.1 `jdeps` — dependencias y uso de APIs internas
+- [ ] 10.1 `jdeprscan` — APIs deprecadas
+- [ ] 10.1 OpenRewrite — recetas automatizadas (`UpgradeToJava17`, `UpgradeSpringBoot_3_x`)
+- [ ] 10.2 `--release N` frente a `-source/-target`
+- [ ] 10.2 Multi-release JARs — `Multi-Release: true`, `META-INF/versions/N`
+- [ ] 10.2 Toolchains en Maven/Gradle para compilar con distintos JDKs
+- [ ] 10.3 Migrar `javax.*` a `jakarta.*` — ver [[Java 13 - Spring y ecosistema backend]]
+- [ ] 10.4 Estrategia: compilar con JDK nuevo y `--release` antiguo, subir gradualmente, pruebas de regresión y comparación de rendimiento
 
 ## Preguntas de dominio
 1. ¿En qué release se hizo final cada una de: records, sealed, pattern matching para `switch`, virtual threads, Scoped Values?
@@ -1291,94 +1291,94 @@ Esta matriz es solo un índice de consulta; el detalle de cada JEP y su checklis
 
 ## Temas
 
-### Fundamentos de hilos
-- [ ] Proceso vs hilo; concurrencia vs paralelismo
-- [ ] `Thread`, `Runnable`, `Callable`
-- [ ] Ciclo de vida — NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING, TERMINATED
-- [ ] `start` vs `run`, `join`, `sleep`, `yield`, daemon threads
-- [ ] Interrupción — `interrupt`, `isInterrupted`, `InterruptedException`
-- [ ] `Thread.stop()` — eliminado en Java 26 (JDK-8368226)
-- [ ] `UncaughtExceptionHandler`
-- [ ] `Thread.onSpinWait` — Java 9
+### 08_1 Fundamentos de hilos
+- [ ] 1.1 Proceso vs hilo; concurrencia vs paralelismo
+- [ ] 1.1 `Thread`, `Runnable`, `Callable`
+- [ ] 1.1 Ciclo de vida — NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING, TERMINATED
+- [ ] 1.2 `start` vs `run`, `join`, `sleep`, `yield`, daemon threads
+- [ ] 1.2 Interrupción — `interrupt`, `isInterrupted`, `InterruptedException`
+- [ ] 1.2 `Thread.stop()` — eliminado en Java 26 (JDK-8368226)
+- [ ] 1.3 `UncaughtExceptionHandler`
+- [ ] 1.3 `Thread.onSpinWait` — Java 9
 
-### Sincronización básica
-- [ ] `synchronized` — método, bloque, monitor, reentrancia
-- [ ] `wait`, `notify`, `notifyAll` — condición en bucle
-- [ ] `volatile` — visibilidad, no atomicidad
-- [ ] Biased locking deshabilitado y deprecado — Java 15 (JEP 374)
+### 08_2 Sincronización básica
+- [ ] 2.1 `synchronized` — método, bloque, monitor, reentrancia
+- [ ] 2.1 `wait`, `notify`, `notifyAll` — condición en bucle
+- [ ] 2.1 `volatile` — visibilidad, no atomicidad
+- [ ] 2.2 Biased locking deshabilitado y deprecado — Java 15 (JEP 374)
 
-### Modelo de memoria de Java
-- [ ] Java Memory Model — happens-before
-- [ ] Reordenamiento, visibilidad y atomicidad
-- [ ] Publicación segura — `final`, `volatile`, inicialización estática, holder idiom
-- [ ] Double-checked locking correcto
-- [ ] Inmutabilidad como estrategia de seguridad en hilos
-- [ ] Estrategias: confinamiento al hilo, inmutabilidad, sincronización, estructuras concurrentes
+### 08_3 Modelo de memoria de Java
+- [ ] 3.1 Java Memory Model — happens-before
+- [ ] 3.1 Reordenamiento, visibilidad y atomicidad
+- [ ] 3.1 Publicación segura — `final`, `volatile`, inicialización estática, holder idiom
+- [ ] 3.2 Double-checked locking correcto
+- [ ] 3.2 Inmutabilidad como estrategia de seguridad en hilos
+- [ ] 3.2 Estrategias: confinamiento al hilo, inmutabilidad, sincronización, estructuras concurrentes
 
-### Problemas de vida
-- [ ] Condiciones de carrera (race condition) y data race
-- [ ] Deadlock — condiciones, orden de adquisición de locks
-- [ ] Livelock y starvation
-- [ ] Inversión de prioridad
+### 08_4 Problemas de vida
+- [ ] 4.1 Condiciones de carrera (race condition) y data race
+- [ ] 4.1 Deadlock — condiciones, orden de adquisición de locks
+- [ ] 4.1 Livelock y starvation
+- [ ] 4.2 Inversión de prioridad
 
-### `java.util.concurrent`
-- [ ] `Executor`, `ExecutorService`, `Executors` — fábricas
-- [ ] `ThreadPoolExecutor` — tamaños de core/max, cola, política de rechazo
-- [ ] Dimensionamiento de pools — CPU-bound vs I/O-bound, Little's law
-- [ ] `ScheduledExecutorService`
-- [ ] `Future`, cancelación, `invokeAll`, `invokeAny`
-- [ ] `CompletableFuture` — Java 8: `supplyAsync`, `thenApply`, `thenCompose`, `thenCombine`, `allOf`, `anyOf`, `exceptionally`, `handle`
-- [ ] `CompletableFuture` posterior — `orTimeout`, `completeOnTimeout`, `delayedExecutor` (Java 9)
-- [ ] Executors propios para `CompletableFuture`; evitar el pool común para I/O
-- [ ] Locks — `Lock`, `ReentrantLock`, `tryLock`, `lockInterruptibly`
-- [ ] `ReadWriteLock` y `ReentrantReadWriteLock`
-- [ ] `StampedLock` — Java 8: lecturas optimistas
-- [ ] `Condition`
-- [ ] Atómicos — `AtomicInteger`, `AtomicReference`, `AtomicLongArray`, CAS
-- [ ] `LongAdder`, `LongAccumulator` — Java 8; alta contención
-- [ ] `VarHandle` — Java 9 (JEP 193)
-- [ ] Sincronizadores — `CountDownLatch`, `CyclicBarrier`, `Semaphore`, `Phaser`, `Exchanger`
-- [ ] Colecciones concurrentes — `ConcurrentHashMap` (operaciones atómicas, `compute`), `CopyOnWriteArrayList`, `ConcurrentSkipListMap`, `ConcurrentLinkedQueue`
-- [ ] Colas bloqueantes — `ArrayBlockingQueue`, `LinkedBlockingQueue`, `SynchronousQueue`, `PriorityBlockingQueue`, `DelayQueue`, `LinkedTransferQueue`
-- [ ] Fork/Join — `ForkJoinPool`, `RecursiveTask`, work stealing, common pool
-- [ ] `ThreadLocal` y `InheritableThreadLocal` — fugas en pools
+### 08_5 `java.util.concurrent`
+- [ ] 5.1 `Executor`, `ExecutorService`, `Executors` — fábricas
+- [ ] 5.1 `ThreadPoolExecutor` — tamaños de core/max, cola, política de rechazo
+- [ ] 5.1 Dimensionamiento de pools — CPU-bound vs I/O-bound, Little's law
+- [ ] 5.2 `ScheduledExecutorService`
+- [ ] 5.2 `Future`, cancelación, `invokeAll`, `invokeAny`
+- [ ] 5.3 `CompletableFuture` — Java 8: `supplyAsync`, `thenApply`, `thenCompose`, `thenCombine`, `allOf`, `anyOf`, `exceptionally`, `handle`
+- [ ] 5.4 `CompletableFuture` posterior — `orTimeout`, `completeOnTimeout`, `delayedExecutor` (Java 9)
+- [ ] 5.4 Executors propios para `CompletableFuture`; evitar el pool común para I/O
+- [ ] 5.4 Locks — `Lock`, `ReentrantLock`, `tryLock`, `lockInterruptibly`
+- [ ] 5.5 `ReadWriteLock` y `ReentrantReadWriteLock`
+- [ ] 5.5 `StampedLock` — Java 8: lecturas optimistas
+- [ ] 5.5 `Condition`
+- [ ] 5.6 Atómicos — `AtomicInteger`, `AtomicReference`, `AtomicLongArray`, CAS
+- [ ] 5.6 `LongAdder`, `LongAccumulator` — Java 8; alta contención
+- [ ] 5.6 `VarHandle` — Java 9 (JEP 193)
+- [ ] 5.7 Sincronizadores — `CountDownLatch`, `CyclicBarrier`, `Semaphore`, `Phaser`, `Exchanger`
+- [ ] 5.8 Colecciones concurrentes — `ConcurrentHashMap` (operaciones atómicas, `compute`), `CopyOnWriteArrayList`, `ConcurrentSkipListMap`, `ConcurrentLinkedQueue`
+- [ ] 5.9 Colas bloqueantes — `ArrayBlockingQueue`, `LinkedBlockingQueue`, `SynchronousQueue`, `PriorityBlockingQueue`, `DelayQueue`, `LinkedTransferQueue`
+- [ ] 5.10 Fork/Join — `ForkJoinPool`, `RecursiveTask`, work stealing, common pool
+- [ ] 5.10 `ThreadLocal` y `InheritableThreadLocal` — fugas en pools
 
-### Virtual threads
-- [ ] Concepto — Preview 19 (JEP 425), P2 20 (JEP 436), Final en Java 21 (JEP 444)
-- [ ] Creación — `Thread.ofVirtual()`, `Executors.newVirtualThreadPerTaskExecutor()`
-- [ ] Carrier threads y planificador (`ForkJoinPool`)
-- [ ] Pinning con `synchronized` — corregido en Java 24 (JEP 491)
-- [ ] Pinning residual tras Java 24 (JEP 491) — llamadas nativas/FFM e inicializadores de clase
-- [ ] Cuándo ayudan — I/O bloqueante masivo; cuándo no — CPU-bound
-- [ ] No usar pools de virtual threads; limitar con `Semaphore`
-- [ ] Diagnóstico — `jcmd Thread.dump_to_file`, eventos JFR de pinning
-- [ ] Virtual threads y `ThreadLocal`
+### 08_6 Virtual threads
+- [ ] 6.1 Concepto — Preview 19 (JEP 425), P2 20 (JEP 436), Final en Java 21 (JEP 444)
+- [ ] 6.1 Creación — `Thread.ofVirtual()`, `Executors.newVirtualThreadPerTaskExecutor()`
+- [ ] 6.1 Carrier threads y planificador (`ForkJoinPool`)
+- [ ] 6.2 Pinning con `synchronized` — corregido en Java 24 (JEP 491)
+- [ ] 6.2 Pinning residual tras Java 24 (JEP 491) — llamadas nativas/FFM e inicializadores de clase
+- [ ] 6.2 Cuándo ayudan — I/O bloqueante masivo; cuándo no — CPU-bound
+- [ ] 6.3 No usar pools de virtual threads; limitar con `Semaphore`
+- [ ] 6.3 Diagnóstico — `jcmd Thread.dump_to_file`, eventos JFR de pinning
+- [ ] 6.3 Virtual threads y `ThreadLocal`
 
-### Concurrencia estructurada y valores con ámbito
-- [ ] Structured Concurrency — I1 19, I2 20, P1 21 (JEP 453), P2..P6 hasta 26, P7 en 27 (JEP 533); Final previsto en 28 (JEP 543, en desarrollo). No es final aún
-- [ ] `StructuredTaskScope` y políticas de cierre
-- [ ] Scoped Values — I1 20, P1 21, P2 22, P3 23, P4 24, Final en Java 25 (JEP 506)
-- [ ] Scoped Values vs `ThreadLocal`
+### 08_7 Concurrencia estructurada y valores con ámbito
+- [ ] 7.1 Structured Concurrency — I1 19, I2 20, P1 21 (JEP 453), P2..P6 hasta 26, P7 en 27 (JEP 533); Final previsto en 28 (JEP 543, en desarrollo). No es final aún
+- [ ] 7.2 `StructuredTaskScope` y políticas de cierre
+- [ ] 7.2 Scoped Values — I1 20, P1 21, P2 22, P3 23, P4 24, Final en Java 25 (JEP 506)
+- [ ] 7.2 Scoped Values vs `ThreadLocal`
 
-### Flujos reactivos
-- [ ] Reactive Streams y `java.util.concurrent.Flow` — Java 9 (JEP 266)
-- [ ] Backpressure
-- [ ] Project Reactor y RxJava (visión general); ver [[Java 13 - Spring y ecosistema backend]]
-- [ ] Reactivo vs virtual threads — cuándo elegir cada modelo
+### 08_8 Flujos reactivos
+- [ ] 8.1 Reactive Streams y `java.util.concurrent.Flow` — Java 9 (JEP 266)
+- [ ] 8.1 Backpressure
+- [ ] 8.1 Project Reactor y RxJava (visión general); ver [[Java 13 - Spring y ecosistema backend]]
+- [ ] 8.2 Reactivo vs virtual threads — cuándo elegir cada modelo
 
-### Pruebas y depuración
-- [ ] Thread dumps — `jstack`, `jcmd Thread.print`
-- [ ] Detección de deadlocks
-- [ ] jcstress — pruebas del modelo de memoria
-- [ ] Pruebas de estrés y `CountDownLatch` para coordinar
-- [ ] JFR para contención de locks; ver [[Java 09 - JVM por dentro]]
-- [ ] Awaitility para pruebas asíncronas
+### 08_9 Pruebas y depuración
+- [ ] 9.1 Thread dumps — `jstack`, `jcmd Thread.print`
+- [ ] 9.1 Detección de deadlocks
+- [ ] 9.1 jcstress — pruebas del modelo de memoria
+- [ ] 9.2 Pruebas de estrés y `CountDownLatch` para coordinar
+- [ ] 9.2 JFR para contención de locks; ver [[Java 09 - JVM por dentro]]
+- [ ] 9.2 Awaitility para pruebas asíncronas
 
-### Rendimiento
-- [ ] False sharing y `@Contended`
-- [ ] Contención de locks y amplitud de secciones críticas
-- [ ] Ley de Amdahl
-- [ ] Costo de cambios de contexto
+### 08_10 Rendimiento
+- [ ] 10.1 False sharing y `@Contended`
+- [ ] 10.1 Contención de locks y amplitud de secciones críticas
+- [ ] 10.1 Ley de Amdahl
+- [ ] 10.2 Costo de cambios de contexto
 
 ## Preguntas de dominio
 1. ¿Qué garantiza `volatile` y qué no?
@@ -1438,100 +1438,100 @@ Esta matriz es solo un índice de consulta; el detalle de cada JEP y su checklis
 
 ## Temas
 
-### Arquitectura y bytecode
-- [ ] Arquitectura de la JVM — cargador de clases, áreas de datos, motor de ejecución
-- [ ] Formato de archivo `.class` — constant pool, campos, métodos, atributos, versión mayor
-- [ ] Bytecode — pila de operandos, instrucciones, `javap -c -v`
-- [ ] `invokedynamic`, `invokevirtual`, `invokeinterface`, `invokespecial`, `invokestatic`
-- [ ] Verificación de bytecode
-- [ ] Constantes dinámicas de class-file — Java 11 (JEP 309)
-- [ ] API de constantes de la JVM — Java 12 (JEP 334)
-- [ ] Clases ocultas (hidden classes) — Java 15 (JEP 371)
-- [ ] Control de acceso basado en nidos (nestmates) — Java 11 (JEP 181)
-- [ ] Especificación JVMS — leer capítulos 2, 4 y 5
+### 09_1 Arquitectura y bytecode
+- [ ] 1.1 Arquitectura de la JVM — cargador de clases, áreas de datos, motor de ejecución
+- [ ] 1.1 Formato de archivo `.class` — constant pool, campos, métodos, atributos, versión mayor
+- [ ] 1.1 Bytecode — pila de operandos, instrucciones, `javap -c -v`
+- [ ] 1.2 `invokedynamic`, `invokevirtual`, `invokeinterface`, `invokespecial`, `invokestatic`
+- [ ] 1.2 Verificación de bytecode
+- [ ] 1.2 Constantes dinámicas de class-file — Java 11 (JEP 309)
+- [ ] 1.3 API de constantes de la JVM — Java 12 (JEP 334)
+- [ ] 1.3 Clases ocultas (hidden classes) — Java 15 (JEP 371)
+- [ ] 1.3 Control de acceso basado en nidos (nestmates) — Java 11 (JEP 181)
+- [ ] 1.4 Especificación JVMS — leer capítulos 2, 4 y 5
 
-### Carga de clases
-- [ ] Jerarquía de cargadores — bootstrap, platform, application
-- [ ] Delegación al padre y rupturas del modelo (servlet containers, OSGi)
-- [ ] Cargadores personalizados
-- [ ] Fases — carga, enlace (verificación, preparación, resolución), inicialización
-- [ ] `<clinit>` e inicialización de clases; deadlocks de inicialización
-- [ ] `ClassNotFoundException` vs `NoClassDefFoundError`
-- [ ] Fugas de classloader
+### 09_2 Carga de clases
+- [ ] 2.1 Jerarquía de cargadores — bootstrap, platform, application
+- [ ] 2.1 Delegación al padre y rupturas del modelo (servlet containers, OSGi)
+- [ ] 2.1 Cargadores personalizados
+- [ ] 2.2 Fases — carga, enlace (verificación, preparación, resolución), inicialización
+- [ ] 2.2 `<clinit>` e inicialización de clases; deadlocks de inicialización
+- [ ] 2.2 `ClassNotFoundException` vs `NoClassDefFoundError`
+- [ ] 2.3 Fugas de classloader
 
-### Áreas de memoria
-- [ ] Heap — generaciones, regiones
-- [ ] Stacks de hilos y frames
-- [ ] Metaspace — reemplaza PermGen en Java 8 (JEP 122); Elastic Metaspace en Java 16 (JEP 387)
-- [ ] Code cache
-- [ ] Memoria directa y off-heap; `-XX:MaxDirectMemorySize`
-- [ ] Native Memory Tracking (`-XX:NativeMemoryTracking`)
+### 09_3 Áreas de memoria
+- [ ] 3.1 Heap — generaciones, regiones
+- [ ] 3.1 Stacks de hilos y frames
+- [ ] 3.1 Metaspace — reemplaza PermGen en Java 8 (JEP 122); Elastic Metaspace en Java 16 (JEP 387)
+- [ ] 3.2 Code cache
+- [ ] 3.2 Memoria directa y off-heap; `-XX:MaxDirectMemorySize`
+- [ ] 3.2 Native Memory Tracking (`-XX:NativeMemoryTracking`)
 
-### Diseño de objetos
-- [ ] Cabecera de objeto — mark word y klass pointer
-- [ ] Compact Object Headers — Exp 24 (JEP 450); producto en 25 (JEP 519, opt-in); por defecto en Java 27 (JEP 534)
-- [ ] Compressed oops y punteros comprimidos de clase; punteros de clase sin comprimir eliminados en 27
-- [ ] Alineación y padding, herramienta JOL (Java Object Layout)
-- [ ] Escape analysis y asignación en pila (scalar replacement)
+### 09_4 Diseño de objetos
+- [ ] 4.1 Cabecera de objeto — mark word y klass pointer
+- [ ] 4.1 Compact Object Headers — Exp 24 (JEP 450); producto en 25 (JEP 519, opt-in); por defecto en Java 27 (JEP 534)
+- [ ] 4.1 Compressed oops y punteros comprimidos de clase; punteros de clase sin comprimir eliminados en 27
+- [ ] 4.2 Alineación y padding, herramienta JOL (Java Object Layout)
+- [ ] 4.2 Escape analysis y asignación en pila (scalar replacement)
 
-### Referencias
-- [ ] Fuertes, blandas (`SoftReference`), débiles (`WeakReference`), fantasma (`PhantomReference`)
-- [ ] `ReferenceQueue`
-- [ ] `Cleaner` — alternativa a `finalize`; finalización deprecada para eliminación (JEP 421)
-- [ ] `WeakHashMap` y cachés con referencias
+### 09_5 Referencias
+- [ ] 5.1 Fuertes, blandas (`SoftReference`), débiles (`WeakReference`), fantasma (`PhantomReference`)
+- [ ] 5.1 `ReferenceQueue`
+- [ ] 5.1 `Cleaner` — alternativa a `finalize`; finalización deprecada para eliminación (JEP 421)
+- [ ] 5.2 `WeakHashMap` y cachés con referencias
 
-### Recolección de basura
-- [ ] Teoría — alcanzabilidad, marcado, barrido, compactación, generaciones, write barriers, stop-the-world
-- [ ] Serial GC
-- [ ] Parallel GC (throughput)
-- [ ] CMS — historia; eliminado en Java 14 (JEP 363)
-- [ ] G1 — regiones, mixed collections, pausas objetivo; por defecto desde Java 9 y en todos los entornos desde 27 (JEP 523)
-- [ ] G1 mejoras — GC completo paralelo (10, JEP 307), mixed abortables (12, JEP 344), devolución de memoria (12, JEP 346), NUMA (14, JEP 345), region pinning (22, JEP 423), late barrier expansion (24, JEP 475), menos sincronización (26, JEP 522)
-- [ ] ZGC — Exp 11 (JEP 333), producción en 15 (JEP 377), generacional Final en 21 (JEP 439), generacional por defecto 23 (JEP 474), no generacional eliminado 24 (JEP 490)
-- [ ] ZGC mejoras previstas — arranque más rápido y heap adaptativo (JEP 545, 546, objetivo 28, en desarrollo)
-- [ ] Shenandoah — Exp 12 (JEP 189), producción 15 (JEP 379), generacional Final 25 (JEP 521), modo generacional por defecto previsto 28 (JEP 535, en desarrollo)
-- [ ] Epsilon — Exp 11 (JEP 318), para pruebas
-- [ ] GC por defecto por versión — 8: Parallel; 9 a 26: G1 con reglas por tamaño de máquina; 27: G1 siempre
-- [ ] Interfaz de GC — Java 10 (JEP 304)
-- [ ] Logs de GC unificados — `-Xlog:gc*`; análisis con GCViewer o GCeasy
-- [ ] Ajuste — `-Xms`, `-Xmx`, `-XX:MaxGCPauseMillis`, `-XX:MaxRAMPercentage`
-- [ ] `InitialRAMPercentage` sin valor por defecto en 26; `-XX:G1IHOP` en 27
+### 09_6 Recolección de basura
+- [ ] 6.1 Teoría — alcanzabilidad, marcado, barrido, compactación, generaciones, write barriers, stop-the-world
+- [ ] 6.1 Serial GC
+- [ ] 6.1 Parallel GC (throughput)
+- [ ] 6.2 CMS — historia; eliminado en Java 14 (JEP 363)
+- [ ] 6.3 G1 — regiones, mixed collections, pausas objetivo; por defecto desde Java 9 y en todos los entornos desde 27 (JEP 523)
+- [ ] 6.4 G1 mejoras — GC completo paralelo (10, JEP 307), mixed abortables (12, JEP 344), devolución de memoria (12, JEP 346), NUMA (14, JEP 345), region pinning (22, JEP 423), late barrier expansion (24, JEP 475), menos sincronización (26, JEP 522)
+- [ ] 6.5 ZGC — Exp 11 (JEP 333), producción en 15 (JEP 377), generacional Final en 21 (JEP 439), generacional por defecto 23 (JEP 474), no generacional eliminado 24 (JEP 490)
+- [ ] 6.6 ZGC mejoras previstas — arranque más rápido y heap adaptativo (JEP 545, 546, objetivo 28, en desarrollo)
+- [ ] 6.7 Shenandoah — Exp 12 (JEP 189), producción 15 (JEP 379), generacional Final 25 (JEP 521), modo generacional por defecto previsto 28 (JEP 535, en desarrollo)
+- [ ] 6.8 Epsilon — Exp 11 (JEP 318), para pruebas
+- [ ] 6.8 GC por defecto por versión — 8: Parallel; 9 a 26: G1 con reglas por tamaño de máquina; 27: G1 siempre
+- [ ] 6.8 Interfaz de GC — Java 10 (JEP 304)
+- [ ] 6.9 Logs de GC unificados — `-Xlog:gc*`; análisis con GCViewer o GCeasy
+- [ ] 6.9 Ajuste — `-Xms`, `-Xmx`, `-XX:MaxGCPauseMillis`, `-XX:MaxRAMPercentage`
+- [ ] 6.9 `InitialRAMPercentage` sin valor por defecto en 26; `-XX:G1IHOP` en 27
 
-### Compilación JIT
-- [ ] Intérprete, C1 y C2; compilación escalonada (tiered)
-- [ ] Inlining, análisis de escape, eliminación de código muerto, loop unrolling
-- [ ] Desoptimización y "uncommon traps"
-- [ ] OSR (on-stack replacement)
-- [ ] Graal como JIT — JEP 317 experimental en 10; compilador AOT/JIT experimental eliminado del JDK en 17 (JEP 410); GraalVM sigue aparte
-- [ ] Flags de diagnóstico — `-XX:+PrintCompilation`, `-XX:+UnlockDiagnosticVMOptions`
-- [ ] Warm-up y su impacto en benchmarks
+### 09_7 Compilación JIT
+- [ ] 7.1 Intérprete, C1 y C2; compilación escalonada (tiered)
+- [ ] 7.1 Inlining, análisis de escape, eliminación de código muerto, loop unrolling
+- [ ] 7.1 Desoptimización y "uncommon traps"
+- [ ] 7.2 OSR (on-stack replacement)
+- [ ] 7.3 Graal como JIT — JEP 317 experimental en 10; compilador AOT/JIT experimental eliminado del JDK en 17 (JEP 410); GraalVM sigue aparte
+- [ ] 7.4 Flags de diagnóstico — `-XX:+PrintCompilation`, `-XX:+UnlockDiagnosticVMOptions`
+- [ ] 7.4 Warm-up y su impacto en benchmarks
 
-### Arranque y huella
-- [ ] CDS — Default CDS archives (12, JEP 341), Dynamic CDS (13, JEP 350), AppCDS (10, JEP 310)
-- [ ] Proyecto Leyden — AOT class loading & linking Final 24 (JEP 483); ergonomía de línea de comandos Final 25 (JEP 514); método profiling AOT Final 25 (JEP 515); caché de objetos con cualquier GC Final 26 (JEP 516); compilación de código AOT objetivo 28 (JEP 544, en desarrollo)
-- [ ] CRaC — checkpoint/restore (visión general)
-- [ ] GraalVM native image — compilación AOT, limitaciones (reflexión, recursos), ver [[Java 13 - Spring y ecosistema backend]]
-- [ ] `jlink` para reducir tamaño
+### 09_8 Arranque y huella
+- [ ] 8.1 CDS — Default CDS archives (12, JEP 341), Dynamic CDS (13, JEP 350), AppCDS (10, JEP 310)
+- [ ] 8.2 Proyecto Leyden — AOT class loading & linking Final 24 (JEP 483); ergonomía de línea de comandos Final 25 (JEP 514); método profiling AOT Final 25 (JEP 515); caché de objetos con cualquier GC Final 26 (JEP 516); compilación de código AOT objetivo 28 (JEP 544, en desarrollo)
+- [ ] 8.3 CRaC — checkpoint/restore (visión general)
+- [ ] 8.4 GraalVM native image — compilación AOT, limitaciones (reflexión, recursos), ver [[Java 13 - Spring y ecosistema backend]]
+- [ ] 8.5 `jlink` para reducir tamaño
 
-### Diagnóstico y perfilado
-- [ ] JFR — open-sourced en 11 (JEP 328); streaming en 14 (JEP 349); muestreo cooperativo en 25 (JEP 518); CPU-time profiling Exp en 25 (JEP 509); method timing & tracing en 25 (JEP 520); redacción en proceso en 27 (JEP 536)
-- [ ] JMC (Mission Control)
-- [ ] `jcmd` — `GC.heap_dump`, `Thread.print`, `VM.flags`, `JFR.start`
-- [ ] `jstack`, `jmap`, `jstat`, `jinfo`
-- [ ] Heap dumps y análisis con Eclipse MAT
-- [ ] async-profiler y flame graphs
-- [ ] Perfilado de heap de bajo costo — Java 11 (JEP 331)
-- [ ] JMH — benchmarking correcto (JEP 230, Java 12 suite de microbenchmarks en el JDK)
-- [ ] Fugas de memoria — patrones típicos (listeners, ThreadLocal, cachés sin límite, classloaders)
-- [ ] `OutOfMemoryError` — tipos (heap, metaspace, direct, "unable to create native thread") y análisis
-- [ ] Comportamiento en contenedores — soporte de cgroups, `MaxRAMPercentage`, CPU limitada
+### 09_9 Diagnóstico y perfilado
+- [ ] 9.1 JFR — open-sourced en 11 (JEP 328); streaming en 14 (JEP 349); muestreo cooperativo en 25 (JEP 518); CPU-time profiling Exp en 25 (JEP 509); method timing & tracing en 25 (JEP 520); redacción en proceso en 27 (JEP 536)
+- [ ] 9.2 JMC (Mission Control)
+- [ ] 9.2 `jcmd` — `GC.heap_dump`, `Thread.print`, `VM.flags`, `JFR.start`
+- [ ] 9.2 `jstack`, `jmap`, `jstat`, `jinfo`
+- [ ] 9.3 Heap dumps y análisis con Eclipse MAT
+- [ ] 9.3 async-profiler y flame graphs
+- [ ] 9.3 Perfilado de heap de bajo costo — Java 11 (JEP 331)
+- [ ] 9.4 JMH — benchmarking correcto (JEP 230, Java 12 suite de microbenchmarks en el JDK)
+- [ ] 9.4 Fugas de memoria — patrones típicos (listeners, ThreadLocal, cachés sin límite, classloaders)
+- [ ] 9.4 `OutOfMemoryError` — tipos (heap, metaspace, direct, "unable to create native thread") y análisis
+- [ ] 9.5 Comportamiento en contenedores — soporte de cgroups, `MaxRAMPercentage`, CPU limitada
 
-### Flags esenciales
-- [ ] `-Xms`, `-Xmx`, `-Xss`, `-XX:+UseG1GC`, `-XX:+UseZGC`, `-XX:+UseSerialGC`
-- [ ] `-XX:+HeapDumpOnOutOfMemoryError`, `-XX:HeapDumpPath`
-- [ ] `-XX:+UseStringDeduplication`, `-XX:+AlwaysPreTouch`
-- [ ] `-XX:+PrintFlagsFinal`, `-XX:+UseCompactObjectHeaders` (opt-in en 25)
-- [ ] `-Xlog` — selección de etiquetas y destinos
+### 09_10 Flags esenciales
+- [ ] 10.1 `-Xms`, `-Xmx`, `-Xss`, `-XX:+UseG1GC`, `-XX:+UseZGC`, `-XX:+UseSerialGC`
+- [ ] 10.1 `-XX:+HeapDumpOnOutOfMemoryError`, `-XX:HeapDumpPath`
+- [ ] 10.1 `-XX:+UseStringDeduplication`, `-XX:+AlwaysPreTouch`
+- [ ] 10.2 `-XX:+PrintFlagsFinal`, `-XX:+UseCompactObjectHeaders` (opt-in en 25)
+- [ ] 10.2 `-Xlog` — selección de etiquetas y destinos
 
 ## Preguntas de dominio
 1. ¿Qué pasos ocurren desde `java Main` hasta que corre `main`?
@@ -1590,83 +1590,83 @@ Esta matriz es solo un índice de consulta; el detalle de cada JEP y su checklis
 
 ## Temas
 
-### Módulos (JPMS)
-- [ ] Sistema de módulos — Java 9 (JSR 376, Project Jigsaw)
-- [ ] `module-info.java` — `requires`, `requires transitive`, `requires static`
-- [ ] `exports`, `exports ... to`, `opens`, `opens ... to`
-- [ ] Servicios — `uses`, `provides ... with`
-- [ ] Módulos automáticos y sin nombre
-- [ ] Migración de classpath a módulos — ir de abajo hacia arriba
-- [ ] `jdeps --generate-module-info`
-- [ ] Capas y grafos de módulos; `ModuleLayer`
-- [ ] Módulos y frameworks — reflexión con `opens`
+### 10_1 Módulos (JPMS)
+- [ ] 1.1 Sistema de módulos — Java 9 (JSR 376, Project Jigsaw)
+- [ ] 1.1 `module-info.java` — `requires`, `requires transitive`, `requires static`
+- [ ] 1.1 `exports`, `exports ... to`, `opens`, `opens ... to`
+- [ ] 1.2 Servicios — `uses`, `provides ... with`
+- [ ] 1.2 Módulos automáticos y sin nombre
+- [ ] 1.2 Migración de classpath a módulos — ir de abajo hacia arriba
+- [ ] 1.3 `jdeps --generate-module-info`
+- [ ] 1.3 Capas y grafos de módulos; `ModuleLayer`
+- [ ] 1.3 Módulos y frameworks — reflexión con `opens`
 
-### Reflexión
-- [ ] `Class`, `Method`, `Field`, `Constructor`, `Modifier`
-- [ ] `setAccessible` y sus restricciones por módulos
-- [ ] Reflexión sobre records y sealed (`getRecordComponents`, `getPermittedSubclasses`)
-- [ ] Reflexión reimplementada con method handles — Java 18 (JEP 416)
-- [ ] Costos de rendimiento y alternativas
+### 10_2 Reflexión
+- [ ] 2.1 `Class`, `Method`, `Field`, `Constructor`, `Modifier`
+- [ ] 2.1 `setAccessible` y sus restricciones por módulos
+- [ ] 2.1 Reflexión sobre records y sealed (`getRecordComponents`, `getPermittedSubclasses`)
+- [ ] 2.2 Reflexión reimplementada con method handles — Java 18 (JEP 416)
+- [ ] 2.2 Costos de rendimiento y alternativas
 
-### Proxies, method handles e invokedynamic
-- [ ] Proxies dinámicos — `java.lang.reflect.Proxy`, `InvocationHandler`
-- [ ] `MethodHandle`, `MethodHandles.Lookup`, `MethodType`
-- [ ] `VarHandle` — Java 9 (JEP 193)
-- [ ] `invokedynamic` y bootstrap methods — lambdas y concatenación de cadenas
-- [ ] `LambdaMetafactory`
+### 10_3 Proxies, method handles e invokedynamic
+- [ ] 3.1 Proxies dinámicos — `java.lang.reflect.Proxy`, `InvocationHandler`
+- [ ] 3.1 `MethodHandle`, `MethodHandles.Lookup`, `MethodType`
+- [ ] 3.1 `VarHandle` — Java 9 (JEP 193)
+- [ ] 3.2 `invokedynamic` y bootstrap methods — lambdas y concatenación de cadenas
+- [ ] 3.2 `LambdaMetafactory`
 
-### Anotaciones
-- [ ] Retención (`SOURCE`, `CLASS`, `RUNTIME`), `@Target`, `@Inherited`, `@Repeatable`
-- [ ] Lectura por reflexión
-- [ ] Procesamiento de anotaciones — `javax.annotation.processing`, `AbstractProcessor`
-- [ ] Generación de código en compilación (Lombok, MapStruct, Dagger)
-- [ ] `@Retention` y compatibilidad de anotaciones de tipo (Java 8)
+### 10_4 Anotaciones
+- [ ] 4.1 Retención (`SOURCE`, `CLASS`, `RUNTIME`), `@Target`, `@Inherited`, `@Repeatable`
+- [ ] 4.1 Lectura por reflexión
+- [ ] 4.1 Procesamiento de anotaciones — `javax.annotation.processing`, `AbstractProcessor`
+- [ ] 4.2 Generación de código en compilación (Lombok, MapStruct, Dagger)
+- [ ] 4.2 `@Retention` y compatibilidad de anotaciones de tipo (Java 8)
 
-### Manipulación de bytecode
-- [ ] ASM
-- [ ] ByteBuddy
-- [ ] Javassist y CGLIB (histórico)
-- [ ] Class-File API — P1 22 (JEP 457), P2 23 (JEP 466), Final en Java 24 (JEP 484)
-- [ ] Cuándo generar bytecode y cuándo evitarlo
+### 10_5 Manipulación de bytecode
+- [ ] 5.1 ASM
+- [ ] 5.1 ByteBuddy
+- [ ] 5.1 Javassist y CGLIB (histórico)
+- [ ] 5.2 Class-File API — P1 22 (JEP 457), P2 23 (JEP 466), Final en Java 24 (JEP 484)
+- [ ] 5.2 Cuándo generar bytecode y cuándo evitarlo
 
-### Instrumentación y agentes
-- [ ] `java.lang.instrument`, `-javaagent`, `Premain-Class`, `Agent-Class`
-- [ ] Carga dinámica de agentes — avisos en Java 21 (JEP 451); caminos de restricción futuros
-- [ ] Uso: APM, perfiladores, cobertura (JaCoCo), mocks
+### 10_6 Instrumentación y agentes
+- [ ] 6.1 `java.lang.instrument`, `-javaagent`, `Premain-Class`, `Agent-Class`
+- [ ] 6.1 Carga dinámica de agentes — avisos en Java 21 (JEP 451); caminos de restricción futuros
+- [ ] 6.1 Uso: APM, perfiladores, cobertura (JaCoCo), mocks
 
-### Interoperabilidad nativa
-- [ ] `ServiceLoader` — SPI clásico y con módulos
-- [ ] JNI — escribir una función nativa, `javac -h` (reemplaza `javah` eliminado en 10)
-- [ ] Restricciones a JNI — preparación en Java 24 (JEP 472), `--enable-native-access`
-- [ ] FFM API (Foreign Function & Memory) — I 17/18 (JEP 412, 419), P 19/20/21 (JEP 424, 434, 442), Final en Java 22 (JEP 454)
-- [ ] `Arena`, `MemorySegment`, `Linker`, `jextract` (herramienta)
-- [ ] Antecesores: Foreign-Memory Access API (I 14, 15, 16) y Foreign Linker API (I 16)
-- [ ] Vector API — incubator desde 16 (JEP 338) hasta I12 en 27 (JEP 537); a la espera de Valhalla
-- [ ] `sun.misc.Unsafe` — métodos de memoria deprecados para eliminación en 23 (JEP 471); advertencias en 24 (JEP 498)
-- [ ] Alternativas a `Unsafe` — `VarHandle`, FFM
+### 10_7 Interoperabilidad nativa
+- [ ] 7.1 `ServiceLoader` — SPI clásico y con módulos
+- [ ] 7.1 JNI — escribir una función nativa, `javac -h` (reemplaza `javah` eliminado en 10)
+- [ ] 7.1 Restricciones a JNI — preparación en Java 24 (JEP 472), `--enable-native-access`
+- [ ] 7.2 FFM API (Foreign Function & Memory) — I 17/18 (JEP 412, 419), P 19/20/21 (JEP 424, 434, 442), Final en Java 22 (JEP 454)
+- [ ] 7.3 `Arena`, `MemorySegment`, `Linker`, `jextract` (herramienta)
+- [ ] 7.3 Antecesores: Foreign-Memory Access API (I 14, 15, 16) y Foreign Linker API (I 16)
+- [ ] 7.3 Vector API — incubator desde 16 (JEP 338) hasta I12 en 27 (JEP 537); a la espera de Valhalla
+- [ ] 7.4 `sun.misc.Unsafe` — métodos de memoria deprecados para eliminación en 23 (JEP 471); advertencias en 24 (JEP 498)
+- [ ] 7.5 Alternativas a `Unsafe` — `VarHandle`, FFM
 
-### Integridad y seguridad de la plataforma
-- [ ] Encapsulación fuerte de internos — Java 16 (JEP 396), `--illegal-access` eliminado en 17 (JEP 403)
-- [ ] "Final means final" — advertencias por mutación reflectiva de campos finales en Java 26 (JEP 500)
-- [ ] Integridad por defecto — dirección de la plataforma
-- [ ] Security Manager — deprecado en 17 (JEP 411); deshabilitado permanentemente en 24 (JEP 486)
-- [ ] Filtros de serialización — Java 17 (JEP 415)
-- [ ] Guías de codificación segura (Secure Coding Guidelines for Java SE)
-- [ ] Firmas de JAR y `jarsigner`
-- [ ] Criptografía — ver [[Java 04 - APIs esenciales]]
+### 10_8 Integridad y seguridad de la plataforma
+- [ ] 8.1 Encapsulación fuerte de internos — Java 16 (JEP 396), `--illegal-access` eliminado en 17 (JEP 403)
+- [ ] 8.1 "Final means final" — advertencias por mutación reflectiva de campos finales en Java 26 (JEP 500)
+- [ ] 8.1 Integridad por defecto — dirección de la plataforma
+- [ ] 8.2 Security Manager — deprecado en 17 (JEP 411); deshabilitado permanentemente en 24 (JEP 486)
+- [ ] 8.2 Filtros de serialización — Java 17 (JEP 415)
+- [ ] 8.2 Guías de codificación segura (Secure Coding Guidelines for Java SE)
+- [ ] 8.3 Firmas de JAR y `jarsigner`
+- [ ] 8.3 Criptografía — ver [[Java 04 - APIs esenciales]]
 
-### Empaquetado y runtime
-- [ ] `jlink` — runtimes a medida; enlazado sin JMODs en Java 24 (JEP 493)
-- [ ] `jpackage` — Final en Java 16 (JEP 392)
-- [ ] Multi-release JARs
-- [ ] Imágenes de contenedores minimalistas con `jlink`; ver [[Java 15 - Produccion]]
+### 10_9 Empaquetado y runtime
+- [ ] 9.1 `jlink` — runtimes a medida; enlazado sin JMODs en Java 24 (JEP 493)
+- [ ] 9.1 `jpackage` — Final en Java 16 (JEP 392)
+- [ ] 9.1 Multi-release JARs
+- [ ] 9.2 Imágenes de contenedores minimalistas con `jlink`; ver [[Java 15 - Produccion]]
 
-### Otros
-- [ ] Scripting API (`javax.script`) — Nashorn eliminado en 15 (JEP 372); alternativas (GraalJS)
-- [ ] Internacionalización avanzada — `ResourceBundle` modular, CLDR
-- [ ] Interoperabilidad con Kotlin, Scala y Groovy — una línea por lenguaje: Kotlin (nulabilidad y data classes), Scala (colecciones propias), Groovy (dinámico); ver [[Java 13 - Spring y ecosistema backend]]
-- [ ] Proyecto Babylon (code reflection, HAT) — sin release; JEP en borrador (8361105)
-- [ ] Hidden classes (JEP 371) y su uso por lambdas
+### 10_10 Otros
+- [ ] 10.1 Scripting API (`javax.script`) — Nashorn eliminado en 15 (JEP 372); alternativas (GraalJS)
+- [ ] 10.1 Internacionalización avanzada — `ResourceBundle` modular, CLDR
+- [ ] 10.2 Interoperabilidad con Kotlin, Scala y Groovy — una línea por lenguaje: Kotlin (nulabilidad y data classes), Scala (colecciones propias), Groovy (dinámico); ver [[Java 13 - Spring y ecosistema backend]]
+- [ ] 10.3 Proyecto Babylon (code reflection, HAT) — sin release; JEP en borrador (8361105)
+- [ ] 10.3 Hidden classes (JEP 371) y su uso por lambdas
 
 ## Preguntas de dominio
 1. ¿Qué diferencia hay entre `exports` y `opens`?
@@ -1725,88 +1725,88 @@ Estado verificado al 2026-11-11: Maven 3.9.16 (Maven 4.0.0-rc-7, no GA), Gradle 
 
 ## Temas
 
-### Maven
-- [ ] Ciclo de vida — `validate`, `compile`, `test`, `package`, `verify`, `install`, `deploy`; `clean` y `site`
-- [ ] POM — coordenadas, herencia, `dependencyManagement`, propiedades
-- [ ] Alcances de dependencias — `compile`, `provided`, `runtime`, `test`, `import`
-- [ ] Mediación de dependencias — "nearest wins", exclusiones, `dependency:tree`
-- [ ] BOMs — `import` scope, Spring Boot BOM
-- [ ] Plugins esenciales — compiler, surefire, failsafe, jar, shade, enforcer, versions, release, dependency
-- [ ] Perfiles
-- [ ] Multi-módulo y reactor
-- [ ] Maven Wrapper (`mvnw`)
-- [ ] Toolchains
-- [ ] Maven 4 — 4.0.0-rc-7, no GA a la fecha
-- [ ] Repositorios — Central, locales, Nexus/Artifactory
+### 11_1 Maven
+- [ ] 1.1 Ciclo de vida — `validate`, `compile`, `test`, `package`, `verify`, `install`, `deploy`; `clean` y `site`
+- [ ] 1.1 POM — coordenadas, herencia, `dependencyManagement`, propiedades
+- [ ] 1.1 Alcances de dependencias — `compile`, `provided`, `runtime`, `test`, `import`
+- [ ] 1.2 Mediación de dependencias — "nearest wins", exclusiones, `dependency:tree`
+- [ ] 1.2 BOMs — `import` scope, Spring Boot BOM
+- [ ] 1.2 Plugins esenciales — compiler, surefire, failsafe, jar, shade, enforcer, versions, release, dependency
+- [ ] 1.3 Perfiles
+- [ ] 1.3 Multi-módulo y reactor
+- [ ] 1.3 Maven Wrapper (`mvnw`)
+- [ ] 1.4 Toolchains
+- [ ] 1.4 Maven 4 — 4.0.0-rc-7, no GA a la fecha
+- [ ] 1.4 Repositorios — Central, locales, Nexus/Artifactory
 
-### Gradle
-- [ ] Kotlin DSL (`build.gradle.kts`) vs Groovy
-- [ ] Tareas — grafo, `dependsOn`, tareas personalizadas, `@Input`/`@Output`
-- [ ] Configuraciones — `implementation`, `api`, `compileOnly`, `runtimeOnly`, `testImplementation`
-- [ ] Plugin `java-library` y `application`
-- [ ] Version catalogs (`libs.versions.toml`)
-- [ ] Build cache y daemon, configuración bajo demanda, configuration cache
-- [ ] Toolchains de Java
-- [ ] Multiproyecto y convention plugins
-- [ ] Gradle Wrapper
-- [ ] Gradle vs Maven — criterios de elección
+### 11_2 Gradle
+- [ ] 2.1 Kotlin DSL (`build.gradle.kts`) vs Groovy
+- [ ] 2.1 Tareas — grafo, `dependsOn`, tareas personalizadas, `@Input`/`@Output`
+- [ ] 2.1 Configuraciones — `implementation`, `api`, `compileOnly`, `runtimeOnly`, `testImplementation`
+- [ ] 2.2 Plugin `java-library` y `application`
+- [ ] 2.2 Version catalogs (`libs.versions.toml`)
+- [ ] 2.2 Build cache y daemon, configuración bajo demanda, configuration cache
+- [ ] 2.3 Toolchains de Java
+- [ ] 2.3 Multiproyecto y convention plugins
+- [ ] 2.3 Gradle Wrapper
+- [ ] 2.4 Gradle vs Maven — criterios de elección
 
-### Dependencias y cadena de suministro
-- [ ] Versionado semántico y rangos de versiones
-- [ ] Dependencias transitivas y conflictos
-- [ ] SBOM — CycloneDX o SPDX
-- [ ] Escaneo de vulnerabilidades — OWASP Dependency-Check, Dependabot, Renovate, Snyk
-- [ ] Verificación de firmas y checksums
-- [ ] Repositorios privados y proxy
+### 11_3 Dependencias y cadena de suministro
+- [ ] 3.1 Versionado semántico y rangos de versiones
+- [ ] 3.1 Dependencias transitivas y conflictos
+- [ ] 3.1 SBOM — CycloneDX o SPDX
+- [ ] 3.2 Escaneo de vulnerabilidades — OWASP Dependency-Check, Dependabot, Renovate, Snyk
+- [ ] 3.2 Verificación de firmas y checksums
+- [ ] 3.2 Repositorios privados y proxy
 
-### Pruebas con JUnit
-- [ ] JUnit 5 — Jupiter, Platform, Vintage
-- [ ] JUnit 6 — 6.0.0 GA 2025-09-30, base Java 17; 6.1 con `org.junit.start` para archivos compactos y nuevo ejecutor paralelo; soporte JUnit 4 eliminado en Spring Boot 4
-- [ ] Ciclo de vida — `@BeforeEach`, `@AfterEach`, `@BeforeAll`, `@AfterAll`
-- [ ] Pruebas parametrizadas — `@ParameterizedTest`, `@ValueSource`, `@MethodSource`, `@CsvSource`
-- [ ] `@Nested`, `@DisplayName`, `@Tag`, `@Disabled`, `@Timeout`
-- [ ] Extensiones — `@ExtendWith`, `ParameterResolver`
-- [ ] Ejecución paralela
-- [ ] Aserciones: `assertThrows`, `assertAll`, `assertTimeout`
-- [ ] AssertJ — aserciones fluidas, `assertThat`, extractores
-- [ ] Hamcrest (visión general)
+### 11_4 Pruebas con JUnit
+- [ ] 4.1 JUnit 5 — Jupiter, Platform, Vintage
+- [ ] 4.2 JUnit 6 — 6.0.0 GA 2025-09-30, base Java 17; 6.1 con `org.junit.start` para archivos compactos y nuevo ejecutor paralelo; soporte JUnit 4 eliminado en Spring Boot 4
+- [ ] 4.3 Ciclo de vida — `@BeforeEach`, `@AfterEach`, `@BeforeAll`, `@AfterAll`
+- [ ] 4.3 Pruebas parametrizadas — `@ParameterizedTest`, `@ValueSource`, `@MethodSource`, `@CsvSource`
+- [ ] 4.3 `@Nested`, `@DisplayName`, `@Tag`, `@Disabled`, `@Timeout`
+- [ ] 4.4 Extensiones — `@ExtendWith`, `ParameterResolver`
+- [ ] 4.4 Ejecución paralela
+- [ ] 4.4 Aserciones: `assertThrows`, `assertAll`, `assertTimeout`
+- [ ] 4.5 AssertJ — aserciones fluidas, `assertThat`, extractores
+- [ ] 4.5 Hamcrest (visión general)
 
-### Dobles de prueba y pruebas de integración
-- [ ] Dummy, stub, fake, mock, spy
-- [ ] Mockito — `@Mock`, `@InjectMocks`, `when/thenReturn`, `verify`, `ArgumentCaptor`, mocks estáticos
-- [ ] Diseñar para testabilidad — inyección de dependencias, `Clock` inyectado
-- [ ] Testcontainers — contenedores de base de datos, Kafka; Testcontainers 2.x
-- [ ] Pruebas de integración vs unitarias vs E2E
-- [ ] Pruebas de contrato — Pact, Spring Cloud Contract
-- [ ] WireMock y MockWebServer
-- [ ] Pruebas de API — REST Assured
-- [ ] Pruebas de UI — Selenium/Playwright (visión general)
+### 11_5 Dobles de prueba y pruebas de integración
+- [ ] 5.1 Dummy, stub, fake, mock, spy
+- [ ] 5.1 Mockito — `@Mock`, `@InjectMocks`, `when/thenReturn`, `verify`, `ArgumentCaptor`, mocks estáticos
+- [ ] 5.1 Diseñar para testabilidad — inyección de dependencias, `Clock` inyectado
+- [ ] 5.2 Testcontainers — contenedores de base de datos, Kafka; Testcontainers 2.x
+- [ ] 5.2 Pruebas de integración vs unitarias vs E2E
+- [ ] 5.2 Pruebas de contrato — Pact, Spring Cloud Contract
+- [ ] 5.3 WireMock y MockWebServer
+- [ ] 5.3 Pruebas de API — REST Assured
+- [ ] 5.3 Pruebas de UI — Selenium/Playwright (visión general)
 
-### Metodologías y técnicas
-- [ ] TDD — rojo, verde, refactor
-- [ ] BDD — Cucumber, Given/When/Then
-- [ ] Pruebas basadas en propiedades — jqwik
-- [ ] Pruebas de mutación — PIT
-- [ ] Pruebas de arquitectura — ArchUnit
-- [ ] Pirámide y trofeo de pruebas
-- [ ] Cobertura — JaCoCo; cobertura de líneas vs ramas; límites del indicador
+### 11_6 Metodologías y técnicas
+- [ ] 6.1 TDD — rojo, verde, refactor
+- [ ] 6.1 BDD — Cucumber, Given/When/Then
+- [ ] 6.1 Pruebas basadas en propiedades — jqwik
+- [ ] 6.2 Pruebas de mutación — PIT
+- [ ] 6.2 Pruebas de arquitectura — ArchUnit
+- [ ] 6.2 Pirámide y trofeo de pruebas
+- [ ] 6.3 Cobertura — JaCoCo; cobertura de líneas vs ramas; límites del indicador
 
-### Análisis estático y formato
-- [ ] Checkstyle, PMD, SpotBugs
-- [ ] Error Prone
-- [ ] SonarQube / SonarCloud
-- [ ] Nulabilidad — NullAway y JSpecify (`@NullMarked`; Spring Framework 7 lo adopta)
-- [ ] Formato — Spotless, google-java-format
-- [ ] EditorConfig
+### 11_7 Análisis estático y formato
+- [ ] 7.1 Checkstyle, PMD, SpotBugs
+- [ ] 7.1 Error Prone
+- [ ] 7.1 SonarQube / SonarCloud
+- [ ] 7.2 Nulabilidad — NullAway y JSpecify (`@NullMarked`; Spring Framework 7 lo adopta)
+- [ ] 7.2 Formato — Spotless, google-java-format
+- [ ] 7.2 EditorConfig
 
-### Calidad y colaboración
-- [ ] Clean code — nombres, funciones pequeñas, comentarios útiles
-- [ ] Catálogo de refactorización — extract method, introduce parameter object, replace conditional with polymorphism
-- [ ] Code smells — long method, feature envy, shotgun surgery
-- [ ] Revisión de código — qué mirar
-- [ ] Flujo con Git — ramas, rebase vs merge, commits convencionales, trunk-based
-- [ ] CI básica — GitHub Actions: build, test, cache, matriz de JDKs
-- [ ] Reproducibilidad — builds reproducibles y versiones fijadas
+### 11_8 Calidad y colaboración
+- [ ] 8.1 Clean code — nombres, funciones pequeñas, comentarios útiles
+- [ ] 8.2 Catálogo de refactorización — extract method, introduce parameter object, replace conditional with polymorphism
+- [ ] 8.3 Code smells — long method, feature envy, shotgun surgery
+- [ ] 8.3 Revisión de código — qué mirar
+- [ ] 8.3 Flujo con Git — ramas, rebase vs merge, commits convencionales, trunk-based
+- [ ] 8.4 CI básica — GitHub Actions: build, test, cache, matriz de JDKs
+- [ ] 8.4 Reproducibilidad — builds reproducibles y versiones fijadas
 
 ## Preguntas de dominio
 1. ¿Qué fases tiene el ciclo de vida de Maven y qué plugin ejecuta cada una?
@@ -1867,107 +1867,107 @@ Estado verificado al 2026-11-11: Hibernate ORM 7.4.15.Final (8.0.0.Beta4 es pre-
 
 ## Temas
 
-### Teoría relacional y SQL
-- [ ] Modelo relacional — tablas, claves primarias, foráneas, restricciones
-- [ ] Normalización — 1FN, 2FN, 3FN, BCNF; cuándo desnormalizar
-- [ ] DDL — `CREATE`, `ALTER`, `DROP`, tipos de datos, restricciones `CHECK`, `UNIQUE`
-- [ ] DML — `INSERT`, `UPDATE`, `DELETE`, `MERGE`/upsert
-- [ ] Consultas — `SELECT`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`, paginación
-- [ ] Joins — inner, left, right, full, cross, self
-- [ ] Subconsultas, correlacionadas y `EXISTS`
-- [ ] CTEs y CTEs recursivas
-- [ ] Funciones de ventana — `ROW_NUMBER`, `RANK`, `LAG`, `LEAD`, `SUM() OVER`
-- [ ] Operaciones de conjuntos — `UNION`, `INTERSECT`, `EXCEPT`
-- [ ] Índices — B-tree, hash, compuestos, cobertura, parciales, selectividad
-- [ ] Planes de ejecución — `EXPLAIN ANALYZE`, scans secuenciales vs por índice
-- [ ] Vistas y vistas materializadas
-- [ ] Procedimientos almacenados y triggers (cuándo evitarlos)
+### 12_1 Teoría relacional y SQL
+- [ ] 1.1 Modelo relacional — tablas, claves primarias, foráneas, restricciones
+- [ ] 1.1 Normalización — 1FN, 2FN, 3FN, BCNF; cuándo desnormalizar
+- [ ] 1.1 DDL — `CREATE`, `ALTER`, `DROP`, tipos de datos, restricciones `CHECK`, `UNIQUE`
+- [ ] 1.2 DML — `INSERT`, `UPDATE`, `DELETE`, `MERGE`/upsert
+- [ ] 1.2 Consultas — `SELECT`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`, paginación
+- [ ] 1.2 Joins — inner, left, right, full, cross, self
+- [ ] 1.3 Subconsultas, correlacionadas y `EXISTS`
+- [ ] 1.3 CTEs y CTEs recursivas
+- [ ] 1.3 Funciones de ventana — `ROW_NUMBER`, `RANK`, `LAG`, `LEAD`, `SUM() OVER`
+- [ ] 1.4 Operaciones de conjuntos — `UNION`, `INTERSECT`, `EXCEPT`
+- [ ] 1.4 Índices — B-tree, hash, compuestos, cobertura, parciales, selectividad
+- [ ] 1.4 Planes de ejecución — `EXPLAIN ANALYZE`, scans secuenciales vs por índice
+- [ ] 1.5 Vistas y vistas materializadas
+- [ ] 1.5 Procedimientos almacenados y triggers (cuándo evitarlos)
 
-### Transacciones
-- [ ] ACID
-- [ ] Niveles de aislamiento — READ COMMITTED, REPEATABLE READ, SERIALIZABLE
-- [ ] Anomalías — dirty read, non-repeatable read, phantom read, write skew, lost update
-- [ ] MVCC
-- [ ] Bloqueo optimista (versión) y pesimista (`SELECT ... FOR UPDATE`)
-- [ ] Deadlocks en base de datos
-- [ ] Transacciones distribuidas — ver [[Java 14 - Arquitectura, APIs y sistemas distribuidos]]
+### 12_2 Transacciones
+- [ ] 2.1 ACID
+- [ ] 2.1 Niveles de aislamiento — READ COMMITTED, REPEATABLE READ, SERIALIZABLE
+- [ ] 2.1 Anomalías — dirty read, non-repeatable read, phantom read, write skew, lost update
+- [ ] 2.2 MVCC
+- [ ] 2.2 Bloqueo optimista (versión) y pesimista (`SELECT ... FOR UPDATE`)
+- [ ] 2.2 Deadlocks en base de datos
+- [ ] 2.3 Transacciones distribuidas — ver [[Java 14 - Arquitectura, APIs y sistemas distribuidos]]
 
-### PostgreSQL
-- [ ] Tipos específicos — `jsonb`, arrays, `uuid`, rangos, enums
-- [ ] Búsqueda de texto completo y extensiones (pg_trgm, PostGIS)
-- [ ] `VACUUM`, autovacuum y bloat
-- [ ] Particionado, replicación y réplicas de lectura
-- [ ] `pg_stat_statements` y diagnóstico de consultas lentas
+### 12_3 PostgreSQL
+- [ ] 3.1 Tipos específicos — `jsonb`, arrays, `uuid`, rangos, enums
+- [ ] 3.1 Búsqueda de texto completo y extensiones (pg_trgm, PostGIS)
+- [ ] 3.1 `VACUUM`, autovacuum y bloat
+- [ ] 3.2 Particionado, replicación y réplicas de lectura
+- [ ] 3.2 `pg_stat_statements` y diagnóstico de consultas lentas
 
-### JDBC
-- [ ] `Connection`, `Statement`, `PreparedStatement`, `CallableStatement`, `ResultSet`
-- [ ] Prevención de inyección SQL — parámetros enlazados
-- [ ] Transacciones manuales — `setAutoCommit`, `commit`, `rollback`, savepoints
-- [ ] Batching y generated keys
-- [ ] Pools — HikariCP: tamaño, timeouts, fugas de conexión
-- [ ] `DataSource` y drivers
-- [ ] JDBC 4.2 y mapeo de `java.time`
-- [ ] Streaming de resultados y `fetchSize`
+### 12_4 JDBC
+- [ ] 4.1 `Connection`, `Statement`, `PreparedStatement`, `CallableStatement`, `ResultSet`
+- [ ] 4.1 Prevención de inyección SQL — parámetros enlazados
+- [ ] 4.1 Transacciones manuales — `setAutoCommit`, `commit`, `rollback`, savepoints
+- [ ] 4.2 Batching y generated keys
+- [ ] 4.2 Pools — HikariCP: tamaño, timeouts, fugas de conexión
+- [ ] 4.2 `DataSource` y drivers
+- [ ] 4.3 JDBC 4.2 y mapeo de `java.time`
+- [ ] 4.3 Streaming de resultados y `fetchSize`
 
-### JPA/Hibernate
-- [ ] Jakarta Persistence — entidades, `@Entity`, `@Id`, estrategias de generación
-- [ ] Ciclo de vida — transient, managed, detached, removed
-- [ ] Contexto de persistencia (persistence context), `EntityManager`
-- [ ] Mapeos — `@Column`, `@Embeddable`, `@Enumerated`, conversores
-- [ ] Asociaciones — `@OneToMany`, `@ManyToOne`, `@ManyToMany`, `@OneToOne`, lado propietario
-- [ ] Estrategias de carga — `LAZY` vs `EAGER`, proxies
-- [ ] Problema N+1 y soluciones — `JOIN FETCH`, entity graphs, `@BatchSize`
-- [ ] `LazyInitializationException`
-- [ ] JPQL, consultas nativas y Criteria API
-- [ ] Mapeo de herencia — `SINGLE_TABLE`, `JOINED`, `TABLE_PER_CLASS`, `@MappedSuperclass`
-- [ ] Dirty checking y `flush` — `FlushModeType`
-- [ ] Proyecciones y DTOs — interfaces, records, `SELECT new`
-- [ ] Cachés — primer nivel, segundo nivel, caché de consultas
-- [ ] Concurrencia — `@Version`, `LockModeType`
-- [ ] `equals`/`hashCode` en entidades
-- [ ] Hibernate 7 y Hibernate 8 (Beta, objetivo Jakarta Persistence 4.0)
-- [ ] Records y entidades — límites del mapeo
+### 12_5 JPA/Hibernate
+- [ ] 5.1 Jakarta Persistence — entidades, `@Entity`, `@Id`, estrategias de generación
+- [ ] 5.1 Ciclo de vida — transient, managed, detached, removed
+- [ ] 5.1 Contexto de persistencia (persistence context), `EntityManager`
+- [ ] 5.2 Mapeos — `@Column`, `@Embeddable`, `@Enumerated`, conversores
+- [ ] 5.2 Asociaciones — `@OneToMany`, `@ManyToOne`, `@ManyToMany`, `@OneToOne`, lado propietario
+- [ ] 5.2 Estrategias de carga — `LAZY` vs `EAGER`, proxies
+- [ ] 5.3 Problema N+1 y soluciones — `JOIN FETCH`, entity graphs, `@BatchSize`
+- [ ] 5.3 `LazyInitializationException`
+- [ ] 5.3 JPQL, consultas nativas y Criteria API
+- [ ] 5.4 Mapeo de herencia — `SINGLE_TABLE`, `JOINED`, `TABLE_PER_CLASS`, `@MappedSuperclass`
+- [ ] 5.4 Dirty checking y `flush` — `FlushModeType`
+- [ ] 5.4 Proyecciones y DTOs — interfaces, records, `SELECT new`
+- [ ] 5.5 Cachés — primer nivel, segundo nivel, caché de consultas
+- [ ] 5.5 Concurrencia — `@Version`, `LockModeType`
+- [ ] 5.5 `equals`/`hashCode` en entidades
+- [ ] 5.6 Hibernate 7 y Hibernate 8 (Beta, objetivo Jakarta Persistence 4.0)
+- [ ] 5.6 Records y entidades — límites del mapeo
 
-### Spring Data
-- [ ] Spring Data JPA — repositorios, derived queries, `@Query`
-- [ ] Paginación y ordenamiento — `Pageable`, `Slice`
-- [ ] Specifications y Query by Example
-- [ ] Auditoría — `@CreatedDate`, `@LastModifiedBy`
-- [ ] Spring Data JDBC — agregados
-- [ ] Proyecciones de Spring Data
-- [ ] Spring Data para NoSQL — visión general
+### 12_6 Spring Data
+- [ ] 6.1 Spring Data JPA — repositorios, derived queries, `@Query`
+- [ ] 6.1 Paginación y ordenamiento — `Pageable`, `Slice`
+- [ ] 6.1 Specifications y Query by Example
+- [ ] 6.2 Auditoría — `@CreatedDate`, `@LastModifiedBy`
+- [ ] 6.2 Spring Data JDBC — agregados
+- [ ] 6.2 Proyecciones de Spring Data
+- [ ] 6.3 Spring Data para NoSQL — visión general
 
-### `@Transactional`
-- [ ] Propagación — `REQUIRED`, `REQUIRES_NEW`, `NESTED`, `SUPPORTS`, `MANDATORY`, `NEVER`
-- [ ] Reglas de rollback — excepciones unchecked por defecto
-- [ ] Proxies y autoinvocación — `@Transactional` ignorado en llamadas internas
-- [ ] Alcance de la transacción y sesiones abiertas en la vista
-- [ ] Solo lectura y aislamiento
-- [ ] Transacciones y eventos (`@TransactionalEventListener`)
+### 12_7 `@Transactional`
+- [ ] 7.1 Propagación — `REQUIRED`, `REQUIRES_NEW`, `NESTED`, `SUPPORTS`, `MANDATORY`, `NEVER`
+- [ ] 7.1 Reglas de rollback — excepciones unchecked por defecto
+- [ ] 7.1 Proxies y autoinvocación — `@Transactional` ignorado en llamadas internas
+- [ ] 7.2 Alcance de la transacción y sesiones abiertas en la vista
+- [ ] 7.2 Solo lectura y aislamiento
+- [ ] 7.2 Transacciones y eventos (`@TransactionalEventListener`)
 
-### Migraciones
-- [ ] Flyway — versionadas, repetibles, baseline
-- [ ] Liquibase — changelogs
-- [ ] Estrategia expand/contract para cambios sin downtime
-- [ ] Nunca `ddl-auto=update` en producción
+### 12_8 Migraciones
+- [ ] 8.1 Flyway — versionadas, repetibles, baseline
+- [ ] 8.1 Liquibase — changelogs
+- [ ] 8.1 Estrategia expand/contract para cambios sin downtime
+- [ ] 8.2 Nunca `ddl-auto=update` en producción
 
-### Alternativas de acceso a datos
-- [ ] jOOQ — SQL tipado
-- [ ] MyBatis
-- [ ] JdbcTemplate / `JdbcClient`
+### 12_9 Alternativas de acceso a datos
+- [ ] 9.1 jOOQ — SQL tipado
+- [ ] 9.1 MyBatis
+- [ ] 9.1 JdbcTemplate / `JdbcClient`
 
-### NoSQL
-- [ ] MongoDB — documentos, índices, agregaciones
-- [ ] Redis — estructuras, TTL, uso como caché y locks
-- [ ] Elasticsearch — índices invertidos, mapeos
-- [ ] Cassandra — modelado por consulta, consistencia ajustable
-- [ ] Teorema CAP aplicado a la elección de base de datos
+### 12_10 NoSQL
+- [ ] 10.1 MongoDB — documentos, índices, agregaciones
+- [ ] 10.1 Redis — estructuras, TTL, uso como caché y locks
+- [ ] 10.1 Elasticsearch — índices invertidos, mapeos
+- [ ] 10.2 Cassandra — modelado por consulta, consistencia ajustable
+- [ ] 10.2 Teorema CAP aplicado a la elección de base de datos
 
-### Caché, multi-tenencia y pruebas
-- [ ] Estrategias de caché — cache-aside, write-through, write-behind; invalidación
-- [ ] Spring Cache (`@Cacheable`) y Caffeine
-- [ ] Multi-tenencia — esquema por tenant, base por tenant, discriminador
-- [ ] Pruebas de base de datos — Testcontainers, `@DataJpaTest`, datos de prueba y limpieza
+### 12_11 Caché, multi-tenencia y pruebas
+- [ ] 11.1 Estrategias de caché — cache-aside, write-through, write-behind; invalidación
+- [ ] 11.1 Spring Cache (`@Cacheable`) y Caffeine
+- [ ] 11.1 Multi-tenencia — esquema por tenant, base por tenant, discriminador
+- [ ] 11.2 Pruebas de base de datos — Testcontainers, `@DataJpaTest`, datos de prueba y limpieza
 
 ## Preguntas de dominio
 1. ¿Qué problema es N+1 y cómo se detecta y corrige?
@@ -2044,100 +2044,100 @@ Pares Java/Spring: Spring Boot 2.x corre sobre Java 8 y 11; Boot 3.x requiere Ja
 
 ## Temas
 
-### Spring Core
-- [ ] Contenedor IoC — `ApplicationContext`, `BeanFactory`
-- [ ] Inyección — constructor (preferida), setter, campo
-- [ ] Ciclo de vida de beans — `@PostConstruct`, `@PreDestroy`, `InitializingBean`
-- [ ] Ámbitos — singleton, prototype, request, session
-- [ ] Estilos de configuración — `@Configuration` + `@Bean`, estereotipos (`@Component`, `@Service`, `@Repository`), `@ComponentScan`
-- [ ] Perfiles y propiedades — `@Profile`, `@Value`, `@ConfigurationProperties`
-- [ ] AOP y proxies — JDK dinámico vs CGLIB, aspectos, `@Aspect`, autoinvocación
-- [ ] Eventos — `ApplicationEvent`, `@EventListener`
-- [ ] SpEL
-- [ ] Validación de nulos con JSpecify — `@NullMarked` (Framework 7)
+### 13_1 Spring Core
+- [ ] 1.1 Contenedor IoC — `ApplicationContext`, `BeanFactory`
+- [ ] 1.1 Inyección — constructor (preferida), setter, campo
+- [ ] 1.1 Ciclo de vida de beans — `@PostConstruct`, `@PreDestroy`, `InitializingBean`
+- [ ] 1.2 Ámbitos — singleton, prototype, request, session
+- [ ] 1.3 Estilos de configuración — `@Configuration` + `@Bean`, estereotipos (`@Component`, `@Service`, `@Repository`), `@ComponentScan`
+- [ ] 1.4 Perfiles y propiedades — `@Profile`, `@Value`, `@ConfigurationProperties`
+- [ ] 1.4 AOP y proxies — JDK dinámico vs CGLIB, aspectos, `@Aspect`, autoinvocación
+- [ ] 1.4 Eventos — `ApplicationEvent`, `@EventListener`
+- [ ] 1.5 SpEL
+- [ ] 1.5 Validación de nulos con JSpecify — `@NullMarked` (Framework 7)
 
-### Spring Boot
-- [ ] Auto-configuración — `@EnableAutoConfiguration`, condicionales, `AutoConfiguration.imports`
-- [ ] Starters
-- [ ] Actuator — endpoints, health, métricas
-- [ ] `@ConfigurationProperties` tipadas y validación
-- [ ] DevTools
-- [ ] Slices de pruebas — `@WebMvcTest`, `@DataJpaTest`, `@SpringBootTest`
-- [ ] Versiones y bases — Boot 3.x (Java 17+), Boot 4.0/4.1 (Jakarta EE 11, Java 17+)
-- [ ] Migración Boot 2 a 3 — `javax.*` a `jakarta.*`, Java 17, Hibernate 6
-- [ ] Migración Boot 3 a 4 — Jackson 3 (`tools.jackson`), JUnit 4 eliminado, Undertow eliminado, jars modularizados
-- [ ] Novedades de Boot 4.1 — soporte gRPC, filtro SSRF, propagación de contexto en `@Async`
-- [ ] Imágenes de contenedor y native — ver abajo
+### 13_2 Spring Boot
+- [ ] 2.1 Auto-configuración — `@EnableAutoConfiguration`, condicionales, `AutoConfiguration.imports`
+- [ ] 2.1 Starters
+- [ ] 2.1 Actuator — endpoints, health, métricas
+- [ ] 2.2 `@ConfigurationProperties` tipadas y validación
+- [ ] 2.2 DevTools
+- [ ] 2.2 Slices de pruebas — `@WebMvcTest`, `@DataJpaTest`, `@SpringBootTest`
+- [ ] 2.3 Versiones y bases — Boot 3.x (Java 17+), Boot 4.0/4.1 (Jakarta EE 11, Java 17+)
+- [ ] 2.3 Migración Boot 2 a 3 — `javax.*` a `jakarta.*`, Java 17, Hibernate 6
+- [ ] 2.3 Migración Boot 3 a 4 — Jackson 3 (`tools.jackson`), JUnit 4 eliminado, Undertow eliminado, jars modularizados
+- [ ] 2.4 Novedades de Boot 4.1 — soporte gRPC, filtro SSRF, propagación de contexto en `@Async`
+- [ ] 2.4 Imágenes de contenedor y native — ver abajo
 
-### Spring MVC
-- [ ] Controladores — `@RestController`, `@RequestMapping`, `@PathVariable`, `@RequestParam`, `@RequestBody`
-- [ ] Validación — Jakarta Bean Validation, `@Valid`, grupos
-- [ ] Manejo de excepciones — `@ControllerAdvice`, `ProblemDetail` (RFC 9457)
-- [ ] Negociación de contenido
-- [ ] Versionado de APIs — nativo en Framework 7
-- [ ] Clientes HTTP — `RestClient`, interfaces HTTP (`@HttpExchange`), clientes HTTP de servicio de Framework 7; `RestTemplate` deprecado
-- [ ] `WebClient`
-- [ ] Interceptores y filtros
+### 13_3 Spring MVC
+- [ ] 3.1 Controladores — `@RestController`, `@RequestMapping`, `@PathVariable`, `@RequestParam`, `@RequestBody`
+- [ ] 3.1 Validación — Jakarta Bean Validation, `@Valid`, grupos
+- [ ] 3.1 Manejo de excepciones — `@ControllerAdvice`, `ProblemDetail` (RFC 9457)
+- [ ] 3.2 Negociación de contenido
+- [ ] 3.2 Versionado de APIs — nativo en Framework 7
+- [ ] 3.3 Clientes HTTP — `RestClient`, interfaces HTTP (`@HttpExchange`), clientes HTTP de servicio de Framework 7; `RestTemplate` deprecado
+- [ ] 3.4 `WebClient`
+- [ ] 3.4 Interceptores y filtros
 
-### WebFlux y Reactor
-- [ ] Modelo reactivo — `Mono`, `Flux`, operadores, backpressure
-- [ ] Controladores reactivos y funcionales
-- [ ] Cuándo elegir WebFlux o MVC con virtual threads
-- [ ] Pruebas con `StepVerifier`
+### 13_4 WebFlux y Reactor
+- [ ] 4.1 Modelo reactivo — `Mono`, `Flux`, operadores, backpressure
+- [ ] 4.1 Controladores reactivos y funcionales
+- [ ] 4.1 Cuándo elegir WebFlux o MVC con virtual threads
+- [ ] 4.2 Pruebas con `StepVerifier`
 
-### Spring Security
-- [ ] Cadena de filtros (`SecurityFilterChain`)
-- [ ] Autenticación — `AuthenticationManager`, `UserDetailsService`, `PasswordEncoder`
-- [ ] Autorización — roles, autoridades, expresiones
-- [ ] OAuth 2.0 / OIDC — resource server, client, authorization server
-- [ ] JWT — validación, claims, expiración
-- [ ] Seguridad a nivel de método — `@PreAuthorize`
-- [ ] CSRF y CORS
-- [ ] Sesiones vs tokens sin estado
-- [ ] Pruebas de seguridad
+### 13_5 Spring Security
+- [ ] 5.1 Cadena de filtros (`SecurityFilterChain`)
+- [ ] 5.1 Autenticación — `AuthenticationManager`, `UserDetailsService`, `PasswordEncoder`
+- [ ] 5.1 Autorización — roles, autoridades, expresiones
+- [ ] 5.2 OAuth 2.0 / OIDC — resource server, client, authorization server
+- [ ] 5.2 JWT — validación, claims, expiración
+- [ ] 5.2 Seguridad a nivel de método — `@PreAuthorize`
+- [ ] 5.3 CSRF y CORS
+- [ ] 5.3 Sesiones vs tokens sin estado
+- [ ] 5.3 Pruebas de seguridad
 
-### Datos y mensajería
-- [ ] Spring Data — ver [[Java 12 - Persistencia y bases de datos]]
-- [ ] Spring Kafka y Spring AMQP — ver [[Java 14 - Arquitectura, APIs y sistemas distribuidos]]
-- [ ] Spring Batch — jobs, steps, chunks, reinicio
-- [ ] Spring Integration — patrones EIP
-- [ ] Spring Modulith — módulos, eventos, verificación de límites
-- [ ] Spring AI — clientes de modelos, herramientas, RAG, MCP (visión general)
+### 13_6 Datos y mensajería
+- [ ] 6.1 Spring Data — ver [[Java 12 - Persistencia y bases de datos]]
+- [ ] 6.1 Spring Kafka y Spring AMQP — ver [[Java 14 - Arquitectura, APIs y sistemas distribuidos]]
+- [ ] 6.1 Spring Batch — jobs, steps, chunks, reinicio
+- [ ] 6.2 Spring Integration — patrones EIP
+- [ ] 6.2 Spring Modulith — módulos, eventos, verificación de límites
+- [ ] 6.2 Spring AI — clientes de modelos, herramientas, RAG, MCP (visión general)
 
-### Spring Cloud
-- [ ] API Gateway
-- [ ] Configuración centralizada
-- [ ] Descubrimiento de servicios
-- [ ] Circuit breakers — Resilience4j (2.4.0)
-- [ ] Balanceo del lado del cliente
-- [ ] Trazabilidad distribuida
+### 13_7 Spring Cloud
+- [ ] 7.1 API Gateway
+- [ ] 7.1 Configuración centralizada
+- [ ] 7.1 Descubrimiento de servicios
+- [ ] 7.2 Circuit breakers — Resilience4j (2.4.0)
+- [ ] 7.2 Balanceo del lado del cliente
+- [ ] 7.2 Trazabilidad distribuida
 
-### Observabilidad, virtual threads y native
-- [ ] Micrometer (1.17.2) — métricas y trazas
-- [ ] Starter de OpenTelemetry
-- [ ] Virtual threads en Spring — `spring.threads.virtual.enabled`
-- [ ] GraalVM native image con Spring — procesamiento AOT, pistas de reflexión
-- [ ] Contenedores — buildpacks, imágenes en capas; ver [[Java 15 - Produccion]]
+### 13_8 Observabilidad, virtual threads y native
+- [ ] 8.1 Micrometer (1.17.2) — métricas y trazas
+- [ ] 8.1 Starter de OpenTelemetry
+- [ ] 8.1 Virtual threads en Spring — `spring.threads.virtual.enabled`
+- [ ] 8.2 GraalVM native image con Spring — procesamiento AOT, pistas de reflexión
+- [ ] 8.2 Contenedores — buildpacks, imágenes en capas; ver [[Java 15 - Produccion]]
 
-### Jakarta EE
-- [ ] Especificaciones clave — Servlet, CDI, JPA (Persistence), JAX-RS (REST), Bean Validation, JSON-B/JSON-P, WebSocket
-- [ ] Perfiles — Core, Web, Platform
-- [ ] Jakarta EE 11 (junio 2025, dato secundario); Jakarta EE 12 sin publicar a esta fecha (JDK mínimo 21 previsto; calendario conflictivo entre fuentes)
-- [ ] Del paquete `javax` a `jakarta` — Jakarta EE 9 como corte
-- [ ] Servidores — WildFly, Payara, Open Liberty, Tomcat/Jetty como contenedores de servlets
+### 13_9 Jakarta EE
+- [ ] 9.1 Especificaciones clave — Servlet, CDI, JPA (Persistence), JAX-RS (REST), Bean Validation, JSON-B/JSON-P, WebSocket
+- [ ] 9.2 Perfiles — Core, Web, Platform
+- [ ] 9.3 Jakarta EE 11 (junio 2025, dato secundario); Jakarta EE 12 sin publicar a esta fecha (JDK mínimo 21 previsto; calendario conflictivo entre fuentes)
+- [ ] 9.4 Del paquete `javax` a `jakarta` — Jakarta EE 9 como corte
+- [ ] 9.4 Servidores — WildFly, Payara, Open Liberty, Tomcat/Jetty como contenedores de servlets
 
-### Alternativas
-- [ ] Quarkus — 3.40.1 estable, 4.0.0.CR1; arranque rápido, native-first
-- [ ] Micronaut — 5.2.x; compile-time DI
-- [ ] Helidon — 27.0.1 (versión alineada con JDK)
-- [ ] Criterios — equipo, ecosistema, arranque, native, experiencia
+### 13_10 Alternativas
+- [ ] 10.1 Quarkus — 3.40.1 estable, 4.0.0.CR1; arranque rápido, native-first
+- [ ] 10.1 Micronaut — 5.2.x; compile-time DI
+- [ ] 10.1 Helidon — 27.0.1 (versión alineada con JDK)
+- [ ] 10.2 Criterios — equipo, ecosistema, arranque, native, experiencia
 
-### Bibliotecas habituales
-- [ ] Lombok (1.18.48) — ver [[Guia Lombok - Anotaciones y Buenas Practicas]]; riesgos de ocultar código
-- [ ] MapStruct (1.6.3) — mapeo en compilación
-- [ ] Jackson 2 (2.23.0) vs Jackson 3 (3.3.0, paquetes `tools.jackson`; anotaciones siguen en `com.fasterxml.jackson`)
-- [ ] Resilience4j
-- [ ] Validación, OpenAPI (springdoc), Apache Commons, Guava
+### 13_11 Bibliotecas habituales
+- [ ] 11.1 Lombok (1.18.48) — ver [[Guia Lombok - Anotaciones y Buenas Practicas]]; riesgos de ocultar código
+- [ ] 11.1 MapStruct (1.6.3) — mapeo en compilación
+- [ ] 11.2 Jackson 2 (2.23.0) vs Jackson 3 (3.3.0, paquetes `tools.jackson`; anotaciones siguen en `com.fasterxml.jackson`)
+- [ ] 11.3 Resilience4j
+- [ ] 11.3 Validación, OpenAPI (springdoc), Apache Commons, Guava
 
 ## Preguntas de dominio
 1. ¿Cómo funciona la auto-configuración de Spring Boot internamente?
@@ -2198,107 +2198,107 @@ Pares Java/Spring: Spring Boot 2.x corre sobre Java 8 y 11; Boot 3.x requiere Ja
 
 ## Temas
 
-### Principios y estilos de arquitectura
-- [ ] SOLID aplicado — [[Guia SOLID - Principios con ejemplos Java y Spring]]
-- [ ] GRASP — [[Guia GRASP - Principios de asignacion de responsabilidades]]
-- [ ] Arquitectura en capas — límites y fugas
-- [ ] Arquitectura hexagonal (puertos y adaptadores)
-- [ ] Clean Architecture — regla de dependencia
-- [ ] Screaming Architecture — estructura que comunica el dominio
-- [ ] Comparativa de estilos — [[Guia Arquitecturas de Software - Comparativa y Usos]]
-- [ ] Monolito modular — Spring Modulith, límites verificables
-- [ ] Monolito vs microservicios — criterios de decisión
-- [ ] ADRs (Architecture Decision Records)
-- [ ] Atributos de calidad y trade-offs (disponibilidad, latencia, consistencia, mantenibilidad)
+### 14_1 Principios y estilos de arquitectura
+- [ ] 1.1 SOLID aplicado — [[Guia SOLID - Principios con ejemplos Java y Spring]]
+- [ ] 1.1 GRASP — [[Guia GRASP - Principios de asignacion de responsabilidades]]
+- [ ] 1.1 Arquitectura en capas — límites y fugas
+- [ ] 1.2 Arquitectura hexagonal (puertos y adaptadores)
+- [ ] 1.2 Clean Architecture — regla de dependencia
+- [ ] 1.2 Screaming Architecture — estructura que comunica el dominio
+- [ ] 1.3 Comparativa de estilos — [[Guia Arquitecturas de Software - Comparativa y Usos]]
+- [ ] 1.3 Monolito modular — Spring Modulith, límites verificables
+- [ ] 1.3 Monolito vs microservicios — criterios de decisión
+- [ ] 1.4 ADRs (Architecture Decision Records)
+- [ ] 1.4 Atributos de calidad y trade-offs (disponibilidad, latencia, consistencia, mantenibilidad)
 
-### Domain-Driven Design
-- [ ] Estratégico — dominio, subdominios, bounded contexts, lenguaje ubicuo, context maps
-- [ ] Táctico — entidades, objetos de valor (records), agregados, repositorios, servicios de dominio, eventos de dominio
-- [ ] Invariantes y fronteras de transacción por agregado
-- [ ] Anti-corruption layer
-- [ ] Event Storming
+### 14_2 Domain-Driven Design
+- [ ] 2.1 Estratégico — dominio, subdominios, bounded contexts, lenguaje ubicuo, context maps
+- [ ] 2.2 Táctico — entidades, objetos de valor (records), agregados, repositorios, servicios de dominio, eventos de dominio
+- [ ] 2.3 Invariantes y fronteras de transacción por agregado
+- [ ] 2.3 Anti-corruption layer
+- [ ] 2.3 Event Storming
 
-### CQRS y Event Sourcing
-- [ ] CQRS — separación de modelos de lectura y escritura
-- [ ] Event Sourcing — eventos como fuente de verdad, snapshots, proyecciones
-- [ ] Consistencia eventual en lecturas
-- [ ] Cuándo no usarlos
+### 14_3 CQRS y Event Sourcing
+- [ ] 3.1 CQRS — separación de modelos de lectura y escritura
+- [ ] 3.1 Event Sourcing — eventos como fuente de verdad, snapshots, proyecciones
+- [ ] 3.1 Consistencia eventual en lecturas
+- [ ] 3.2 Cuándo no usarlos
 
-### Diseño de APIs REST
-- [ ] Recursos y URIs
-- [ ] Verbos y semántica — seguridad e idempotencia
-- [ ] Códigos de estado correctos
-- [ ] Paginación — offset vs cursor
-- [ ] Filtrado, orden y búsqueda
-- [ ] Versionado — URI, cabecera, nativo en Spring Framework 7
-- [ ] HATEOAS
-- [ ] Idempotencia con claves de idempotencia
-- [ ] Errores — RFC 9457 Problem Details
-- [ ] OpenAPI — contract-first vs code-first
-- [ ] Capas, DTOs y mapeo — [[Guia Arquitectura de APIs - DTOs, capas y responsabilidades]]
-- [ ] CRUD bien hecho — [[Guia CRUD - Conceptos, capas y buenas practicas]]
-- [ ] Rate limiting, ETag, caché HTTP
+### 14_4 Diseño de APIs REST
+- [ ] 4.1 Recursos y URIs
+- [ ] 4.1 Verbos y semántica — seguridad e idempotencia
+- [ ] 4.1 Códigos de estado correctos
+- [ ] 4.2 Paginación — offset vs cursor
+- [ ] 4.2 Filtrado, orden y búsqueda
+- [ ] 4.2 Versionado — URI, cabecera, nativo en Spring Framework 7
+- [ ] 4.3 HATEOAS
+- [ ] 4.3 Idempotencia con claves de idempotencia
+- [ ] 4.3 Errores — RFC 9457 Problem Details
+- [ ] 4.4 OpenAPI — contract-first vs code-first
+- [ ] 4.4 Capas, DTOs y mapeo — [[Guia Arquitectura de APIs - DTOs, capas y responsabilidades]]
+- [ ] 4.4 CRUD bien hecho — [[Guia CRUD - Conceptos, capas y buenas practicas]]
+- [ ] 4.5 Rate limiting, ETag, caché HTTP
 
-### Otros estilos de API
-- [ ] GraphQL — esquema, resolvers, N+1 con DataLoader
-- [ ] gRPC — Protobuf, streaming; soporte en Spring Boot 4.1
-- [ ] WebSocket y SSE
-- [ ] Webhooks
-- [ ] Evolución de contratos y compatibilidad hacia atrás
+### 14_5 Otros estilos de API
+- [ ] 5.1 GraphQL — esquema, resolvers, N+1 con DataLoader
+- [ ] 5.1 gRPC — Protobuf, streaming; soporte en Spring Boot 4.1
+- [ ] 5.1 WebSocket y SSE
+- [ ] 5.2 Webhooks
+- [ ] 5.2 Evolución de contratos y compatibilidad hacia atrás
 
-### Mensajería
-- [ ] Kafka en profundidad — topics, particiones, offsets, consumer groups, rebalanceos, retención, compactación, KRaft (clientes 4.4.0; 4.x solo KRaft)
-- [ ] Productores — `acks`, idempotencia, transacciones, batching
-- [ ] Consumidores — commits, reintentos, dead letter topics
-- [ ] RabbitMQ — exchanges, colas, ack, DLQ
-- [ ] Semánticas de entrega — at-most-once, at-least-once, exactly-once (límites)
-- [ ] Idempotencia del consumidor
-- [ ] Patrón Outbox
-- [ ] Sagas — coreografía vs orquestación
-- [ ] Evolución de esquemas — Avro/Protobuf, Schema Registry
-- [ ] Ordenamiento y particionado por clave
+### 14_6 Mensajería
+- [ ] 6.1 Kafka en profundidad — topics, particiones, offsets, consumer groups, rebalanceos, retención, compactación, KRaft (clientes 4.4.0; 4.x solo KRaft)
+- [ ] 6.2 Productores — `acks`, idempotencia, transacciones, batching
+- [ ] 6.2 Consumidores — commits, reintentos, dead letter topics
+- [ ] 6.2 RabbitMQ — exchanges, colas, ack, DLQ
+- [ ] 6.3 Semánticas de entrega — at-most-once, at-least-once, exactly-once (límites)
+- [ ] 6.3 Idempotencia del consumidor
+- [ ] 6.3 Patrón Outbox
+- [ ] 6.4 Sagas — coreografía vs orquestación
+- [ ] 6.4 Evolución de esquemas — Avro/Protobuf, Schema Registry
+- [ ] 6.4 Ordenamiento y particionado por clave
 
-### Microservicios
-- [ ] Patrones — API gateway, BFF, strangler fig, sidecar
-- [ ] Datos por servicio y sus costos
-- [ ] Comunicación síncrona vs asíncrona
-- [ ] Descubrimiento de servicios y configuración
-- [ ] Costos operativos — observabilidad, despliegue, pruebas
-- [ ] Anti-patrones — monolito distribuido, acoplamiento por base de datos compartida
+### 14_7 Microservicios
+- [ ] 7.1 Patrones — API gateway, BFF, strangler fig, sidecar
+- [ ] 7.1 Datos por servicio y sus costos
+- [ ] 7.1 Comunicación síncrona vs asíncrona
+- [ ] 7.2 Descubrimiento de servicios y configuración
+- [ ] 7.2 Costos operativos — observabilidad, despliegue, pruebas
+- [ ] 7.2 Anti-patrones — monolito distribuido, acoplamiento por base de datos compartida
 
-### Fundamentos de sistemas distribuidos
-- [ ] Falacias de la computación distribuida
-- [ ] Teorema CAP y PACELC
-- [ ] Modelos de consistencia — lineal, secuencial, causal, eventual
-- [ ] Consenso (Raft, Paxos) — visión general
-- [ ] Relojes — lógicos, vectoriales, desfase de relojes físicos
-- [ ] Replicación y particionado (sharding)
-- [ ] Transacciones distribuidas — 2PC y alternativas (sagas)
-- [ ] Idempotencia y deduplicación
-- [ ] Hashing consistente
+### 14_8 Fundamentos de sistemas distribuidos
+- [ ] 8.1 Falacias de la computación distribuida
+- [ ] 8.1 Teorema CAP y PACELC
+- [ ] 8.1 Modelos de consistencia — lineal, secuencial, causal, eventual
+- [ ] 8.2 Consenso (Raft, Paxos) — visión general
+- [ ] 8.2 Relojes — lógicos, vectoriales, desfase de relojes físicos
+- [ ] 8.2 Replicación y particionado (sharding)
+- [ ] 8.3 Transacciones distribuidas — 2PC y alternativas (sagas)
+- [ ] 8.3 Idempotencia y deduplicación
+- [ ] 8.3 Hashing consistente
 
-### Resiliencia
-- [ ] Timeouts en toda llamada remota
-- [ ] Reintentos con backoff exponencial y jitter
-- [ ] Circuit breaker
-- [ ] Bulkhead
-- [ ] Backpressure
-- [ ] Rate limiting y load shedding
-- [ ] Degradación elegante y fallbacks
-- [ ] Resilience4j y resiliencia nativa de Spring Framework 7
+### 14_9 Resiliencia
+- [ ] 9.1 Timeouts en toda llamada remota
+- [ ] 9.1 Reintentos con backoff exponencial y jitter
+- [ ] 9.1 Circuit breaker
+- [ ] 9.2 Bulkhead
+- [ ] 9.2 Backpressure
+- [ ] 9.2 Rate limiting y load shedding
+- [ ] 9.3 Degradación elegante y fallbacks
+- [ ] 9.3 Resilience4j y resiliencia nativa de Spring Framework 7
 
-### Cachés, gateways y descubrimiento
-- [ ] Caché local y distribuida (Redis, Caffeine); invalidación
-- [ ] CDN y caché HTTP
-- [ ] API gateways — Spring Cloud Gateway, Kong, Envoy
-- [ ] Service mesh (visión general)
-- [ ] Descubrimiento de servicios — DNS, Consul, Kubernetes
+### 14_10 Cachés, gateways y descubrimiento
+- [ ] 10.1 Caché local y distribuida (Redis, Caffeine); invalidación
+- [ ] 10.1 CDN y caché HTTP
+- [ ] 10.1 API gateways — Spring Cloud Gateway, Kong, Envoy
+- [ ] 10.2 Service mesh (visión general)
+- [ ] 10.2 Descubrimiento de servicios — DNS, Consul, Kubernetes
 
-### Práctica de diseño de sistemas
-- [ ] Estimación de capacidad (QPS, almacenamiento, ancho de banda)
-- [ ] Diseños clásicos — acortador de URLs, feed, chat, rate limiter, cola de trabajos
-- [ ] Documentar con diagramas C4
-- [ ] Revisar diseños propios con listas de atributos de calidad
+### 14_11 Práctica de diseño de sistemas
+- [ ] 11.1 Estimación de capacidad (QPS, almacenamiento, ancho de banda)
+- [ ] 11.1 Diseños clásicos — acortador de URLs, feed, chat, rate limiter, cola de trabajos
+- [ ] 11.1 Documentar con diagramas C4
+- [ ] 11.2 Revisar diseños propios con listas de atributos de calidad
 
 ## Preguntas de dominio
 1. ¿Qué diferencia hay entre arquitectura hexagonal y en capas?
@@ -2357,82 +2357,82 @@ Pares Java/Spring: Spring Boot 2.x corre sobre Java 8 y 11; Boot 3.x requiere Ja
 
 ## Temas
 
-### Seguridad de aplicaciones
-- [ ] OWASP Top 10 aplicado a Java — inyección, control de acceso roto, SSRF, componentes vulnerables
-- [ ] OWASP ASVS como lista de verificación
-- [ ] Gestión de secretos — Vault, secretos de Kubernetes, AWS Secrets Manager; nunca en el repositorio
-- [ ] Escaneo de dependencias y SBOM — ver [[Java 11 - Build, testing y calidad]]
-- [ ] Cabeceras de seguridad — CSP, HSTS, X-Content-Type-Options
-- [ ] Validación de entrada y codificación de salida
-- [ ] Endurecimiento de autenticación y autorización — MFA, rotación de tokens, mínimo privilegio
-- [ ] Deserialización segura — filtros (JEP 415)
-- [ ] TLS — TLS 1.3 y configuración de certificados; intercambio híbrido poscuántico en TLS 1.3 (JEP 527, Java 27)
-- [ ] Protección SSRF en Spring Boot 4.1 (`InetAddressFilter`)
-- [ ] Actualizaciones de seguridad del JDK — aplicar CPU trimestrales
+### 15_1 Seguridad de aplicaciones
+- [ ] 1.1 OWASP Top 10 aplicado a Java — inyección, control de acceso roto, SSRF, componentes vulnerables
+- [ ] 1.1 OWASP ASVS como lista de verificación
+- [ ] 1.1 Gestión de secretos — Vault, secretos de Kubernetes, AWS Secrets Manager; nunca en el repositorio
+- [ ] 1.2 Escaneo de dependencias y SBOM — ver [[Java 11 - Build, testing y calidad]]
+- [ ] 1.2 Cabeceras de seguridad — CSP, HSTS, X-Content-Type-Options
+- [ ] 1.2 Validación de entrada y codificación de salida
+- [ ] 1.3 Endurecimiento de autenticación y autorización — MFA, rotación de tokens, mínimo privilegio
+- [ ] 1.3 Deserialización segura — filtros (JEP 415)
+- [ ] 1.3 TLS — TLS 1.3 y configuración de certificados; intercambio híbrido poscuántico en TLS 1.3 (JEP 527, Java 27)
+- [ ] 1.4 Protección SSRF en Spring Boot 4.1 (`InetAddressFilter`)
+- [ ] 1.4 Actualizaciones de seguridad del JDK — aplicar CPU trimestrales
 
-### Observabilidad
-- [ ] Logging estructurado (JSON), niveles y correlación con MDC
-- [ ] Métricas — Micrometer: contadores, temporizadores, histogramas; métricas RED y USE
-- [ ] Trazas distribuidas — propagación de contexto
-- [ ] OpenTelemetry — SDK, instrumentación automática, agente
-- [ ] Dashboards — Grafana; Prometheus
-- [ ] Alertas y SLOs — SLI, SLO, presupuesto de error
-- [ ] Health checks y probes
-- [ ] Perfiles en producción — JFR continuo; ver [[Java 09 - JVM por dentro]]
+### 15_2 Observabilidad
+- [ ] 2.1 Logging estructurado (JSON), niveles y correlación con MDC
+- [ ] 2.1 Métricas — Micrometer: contadores, temporizadores, histogramas; métricas RED y USE
+- [ ] 2.1 Trazas distribuidas — propagación de contexto
+- [ ] 2.2 OpenTelemetry — SDK, instrumentación automática, agente
+- [ ] 2.2 Dashboards — Grafana; Prometheus
+- [ ] 2.2 Alertas y SLOs — SLI, SLO, presupuesto de error
+- [ ] 2.3 Health checks y probes
+- [ ] 2.3 Perfiles en producción — JFR continuo; ver [[Java 09 - JVM por dentro]]
 
-### Rendimiento
-- [ ] Pruebas de carga — Gatling, k6, JMeter
-- [ ] Perfilado en producción — JFR, async-profiler
-- [ ] Planificación de capacidad
-- [ ] Latencias de cola (p95, p99) y coordinated omission
-- [ ] Ajuste de pools (HTTP, base de datos, hilos)
-- [ ] Costo de GC y de arranque en entornos con autoescalado
+### 15_3 Rendimiento
+- [ ] 3.1 Pruebas de carga — Gatling, k6, JMeter
+- [ ] 3.1 Perfilado en producción — JFR, async-profiler
+- [ ] 3.1 Planificación de capacidad
+- [ ] 3.2 Latencias de cola (p95, p99) y coordinated omission
+- [ ] 3.2 Ajuste de pools (HTTP, base de datos, hilos)
+- [ ] 3.2 Costo de GC y de arranque en entornos con autoescalado
 
-### Contenedores
-- [ ] Dockerfile para Java — multi-stage, imagen base mínima, usuario no root
-- [ ] JARs en capas — herramienta `layertools` eliminada en Boot 4.1; usar alternativas de empaquetado en capas
-- [ ] Buildpacks (Paketo) y Jib
-- [ ] Ergonomía de la JVM en contenedores — `MaxRAMPercentage`, CPUs visibles
-- [ ] Imágenes con `jlink` y GraalVM native
-- [ ] Arranque rápido — AOT cache (Leyden), CRaC; ver [[Java 09 - JVM por dentro]]
-- [ ] Escaneo de imágenes
+### 15_4 Contenedores
+- [ ] 4.1 Dockerfile para Java — multi-stage, imagen base mínima, usuario no root
+- [ ] 4.1 JARs en capas — herramienta `layertools` eliminada en Boot 4.1; usar alternativas de empaquetado en capas
+- [ ] 4.1 Buildpacks (Paketo) y Jib
+- [ ] 4.2 Ergonomía de la JVM en contenedores — `MaxRAMPercentage`, CPUs visibles
+- [ ] 4.2 Imágenes con `jlink` y GraalVM native
+- [ ] 4.2 Arranque rápido — AOT cache (Leyden), CRaC; ver [[Java 09 - JVM por dentro]]
+- [ ] 4.3 Escaneo de imágenes
 
-### Kubernetes (fundamentos)
-- [ ] Pods, Deployments, Services, Ingress
-- [ ] Probes — liveness, readiness, startup
-- [ ] Recursos — requests y limits; efecto sobre GC y heap
-- [ ] ConfigMaps y Secrets
-- [ ] Autoescalado — HPA
-- [ ] Apagado ordenado (graceful shutdown)
-- [ ] Helm y Kustomize (visión general)
+### 15_5 Kubernetes (fundamentos)
+- [ ] 5.1 Pods, Deployments, Services, Ingress
+- [ ] 5.1 Probes — liveness, readiness, startup
+- [ ] 5.1 Recursos — requests y limits; efecto sobre GC y heap
+- [ ] 5.2 ConfigMaps y Secrets
+- [ ] 5.2 Autoescalado — HPA
+- [ ] 5.2 Apagado ordenado (graceful shutdown)
+- [ ] 5.3 Helm y Kustomize (visión general)
 
-### CI/CD y despliegue
-- [ ] Pipelines — build, test, análisis, imagen, despliegue
-- [ ] Estrategias — rolling, blue/green, canary
-- [ ] Feature flags
-- [ ] Migraciones de base de datos en despliegue — expand/contract
-- [ ] Rollbacks y despliegues reversibles
-- [ ] GitOps (visión general)
+### 15_6 CI/CD y despliegue
+- [ ] 6.1 Pipelines — build, test, análisis, imagen, despliegue
+- [ ] 6.1 Estrategias — rolling, blue/green, canary
+- [ ] 6.1 Feature flags
+- [ ] 6.2 Migraciones de base de datos en despliegue — expand/contract
+- [ ] 6.2 Rollbacks y despliegues reversibles
+- [ ] 6.2 GitOps (visión general)
 
-### Nube e infraestructura como código
-- [ ] Servicios AWS habituales para un backend Java — EC2, ECS/EKS, RDS/Aurora, S3, SQS/SNS, ElastiCache, CloudWatch, IAM, Secrets Manager, Lambda
-- [ ] Java en Lambda — arranque en frío, SnapStart, native
-- [ ] Infraestructura como código — Terraform, CloudFormation, CDK (visión general)
-- [ ] Costos y dimensionamiento
+### 15_7 Nube e infraestructura como código
+- [ ] 7.1 Servicios AWS habituales para un backend Java — EC2, ECS/EKS, RDS/Aurora, S3, SQS/SNS, ElastiCache, CloudWatch, IAM, Secrets Manager, Lambda
+- [ ] 7.2 Java en Lambda — arranque en frío, SnapStart, native
+- [ ] 7.2 Infraestructura como código — Terraform, CloudFormation, CDK (visión general)
+- [ ] 7.2 Costos y dimensionamiento
 
-### Operación
-- [ ] Respuesta a incidentes — detección, mitigación, comunicación
-- [ ] Postmortems sin culpa
-- [ ] Runbooks y guardias (on-call)
-- [ ] Diagnóstico de incidentes típicos — OOM, CPU alta, pausas de GC, pool de conexiones agotado, fugas de hilos
-- [ ] Gestión de la deuda técnica y actualizaciones
+### 15_8 Operación
+- [ ] 8.1 Respuesta a incidentes — detección, mitigación, comunicación
+- [ ] 8.1 Postmortems sin culpa
+- [ ] 8.1 Runbooks y guardias (on-call)
+- [ ] 8.2 Diagnóstico de incidentes típicos — OOM, CPU alta, pausas de GC, pool de conexiones agotado, fugas de hilos
+- [ ] 8.2 Gestión de la deuda técnica y actualizaciones
 
-### Actualizar JDK y frameworks en producción
-- [ ] Calendario — seguir el LTS vigente (25) y planear el siguiente (29, sept 2027)
-- [ ] Ambientes de prueba con el JDK nuevo antes de producción
-- [ ] Comparar rendimiento y GC antes y después
-- [ ] Actualizar la imagen base y distribución
-- [ ] Plan de reversa; ver [[Java 07 - Versiones y migracion]]
+### 15_9 Actualizar JDK y frameworks en producción
+- [ ] 9.1 Calendario — seguir el LTS vigente (25) y planear el siguiente (29, sept 2027)
+- [ ] 9.1 Ambientes de prueba con el JDK nuevo antes de producción
+- [ ] 9.1 Comparar rendimiento y GC antes y después
+- [ ] 9.2 Actualizar la imagen base y distribución
+- [ ] 9.2 Plan de reversa; ver [[Java 07 - Versiones y migracion]]
 
 ## Preguntas de dominio
 1. ¿Cómo detecta y responde a una vulnerabilidad en una dependencia transitiva?
@@ -2491,7 +2491,7 @@ Pares Java/Spring: Spring Boot 2.x corre sobre Java 8 y 11; Boot 3.x requiere Ja
 
 ## Temas
 
-### Escalera de proyectos
+### 16_1 Escalera de proyectos
 | Etapa | Proyecto | Fases que ejercita | Criterios de aceptación |
 |---|---|---|---|
 | 1 | CLI de gestión de tareas (archivo fuente compacto → proyecto Maven) | 01, 02, 03 | Persiste en archivo, tiene pruebas unitarias, README, empaquetado `jar` |
@@ -2506,84 +2506,84 @@ Pares Java/Spring: Spring Boot 2.x corre sobre Java 8 y 11; Boot 3.x requiere Ja
 | 10 | Proyecto legado Java 8 migrado 8 → 11 → 17 → 21 → 25 | 07 y todas | Ver abajo |
 | 11 | Proyecto integrador full-stack | todas | Ver abajo |
 
-- [ ] Etapa 1 completada
-- [ ] Etapa 2 completada
-- [ ] Etapa 3 completada
-- [ ] Etapa 4 completada
-- [ ] Etapa 5 completada
-- [ ] Etapa 6 completada
-- [ ] Etapa 7 completada
-- [ ] Etapa 8 completada
-- [ ] Etapa 9 completada
-- [ ] Etapa 10 completada
-- [ ] Etapa 11 completada
+- [ ] 1.1 Etapa 1 completada
+- [ ] 1.1 Etapa 2 completada
+- [ ] 1.1 Etapa 3 completada
+- [ ] 1.2 Etapa 4 completada
+- [ ] 1.2 Etapa 5 completada
+- [ ] 1.2 Etapa 6 completada
+- [ ] 1.3 Etapa 7 completada
+- [ ] 1.3 Etapa 8 completada
+- [ ] 1.3 Etapa 9 completada
+- [ ] 1.4 Etapa 10 completada
+- [ ] 1.4 Etapa 11 completada
 
-### Proyecto legado: Java 8 migrado paso a paso
-- [ ] Escribir deliberadamente una aplicación en Java 8 (Spring Boot 2.x, `javax`, `Date`, bucles, clases anónimas)
-- [ ] Cubrirla con pruebas de caracterización antes de migrar
-- [ ] Migrar 8 a 11 — [[Java LTS 8]] → [[Java LTS 11]]; corregir módulos eliminados
-- [ ] Migrar 11 a 17 — [[Java LTS 17]]; adoptar records, text blocks, `switch` expresión; Spring Boot 3 y `jakarta`
-- [ ] Migrar 17 a 21 — [[Java LTS 21]]; patrones, Sequenced Collections, virtual threads
-- [ ] Migrar 21 a 25 — [[Java LTS 25]]; Scoped Values, AOT cache, archivos compactos
-- [ ] Registrar para cada salto: cambios, roturas, tiempo, rendimiento antes y después
-- [ ] Publicar una guía con las lecciones aprendidas
+### 16_2 Proyecto legado: Java 8 migrado paso a paso
+- [ ] 2.1 Escribir deliberadamente una aplicación en Java 8 (Spring Boot 2.x, `javax`, `Date`, bucles, clases anónimas)
+- [ ] 2.1 Cubrirla con pruebas de caracterización antes de migrar
+- [ ] 2.1 Migrar 8 a 11 — [[Java LTS 8]] → [[Java LTS 11]]; corregir módulos eliminados
+- [ ] 2.2 Migrar 11 a 17 — [[Java LTS 17]]; adoptar records, text blocks, `switch` expresión; Spring Boot 3 y `jakarta`
+- [ ] 2.2 Migrar 17 a 21 — [[Java LTS 21]]; patrones, Sequenced Collections, virtual threads
+- [ ] 2.2 Migrar 21 a 25 — [[Java LTS 25]]; Scoped Values, AOT cache, archivos compactos
+- [ ] 2.3 Registrar para cada salto: cambios, roturas, tiempo, rendimiento antes y después
+- [ ] 2.3 Publicar una guía con las lecciones aprendidas
 
-### Proyecto integrador full-stack
-- [ ] Backend Java (Spring Boot 4.x) con arquitectura hexagonal, PostgreSQL, Kafka y OAuth2
-- [ ] Frontend Angular que consuma la API — ver [[Angular 00 - Indice]]
-- [ ] Contrato OpenAPI compartido y cliente generado
-- [ ] Observabilidad, CI/CD y despliegue en contenedores
-- [ ] Documentación: README, diagramas C4 y ADRs
-- [ ] Presentación del proyecto con métricas reales
+### 16_3 Proyecto integrador full-stack
+- [ ] 3.1 Backend Java (Spring Boot 4.x) con arquitectura hexagonal, PostgreSQL, Kafka y OAuth2
+- [ ] 3.1 Frontend Angular que consuma la API — ver [[Angular 00 - Indice]]
+- [ ] 3.1 Contrato OpenAPI compartido y cliente generado
+- [ ] 3.2 Observabilidad, CI/CD y despliegue en contenedores
+- [ ] 3.2 Documentación: README, diagramas C4 y ADRs
+- [ ] 3.2 Presentación del proyecto con métricas reales
 
-### Autoevaluación de dominio (preguntas difíciles por área)
-- [ ] Lenguaje — ¿Qué imprime un fragmento con caché de `Integer`, ternario con boxing y `+=` en `byte`? Explicar cada resultado
-- [ ] POO — ¿Cómo se rompe el contrato de `equals` en una jerarquía con `instanceof` y cómo lo resuelve el uso de records y sealed?
-- [ ] Colecciones — Explicar `HashMap.resize` y treeificación y construir un caso de colisión
-- [ ] Genéricos — ¿Por qué `List<? extends Number>` no permite `add`? Ejemplo con PECS
-- [ ] Streams — ¿Qué sucede con `sorted().limit()` en un stream paralelo infinito?
-- [ ] Concurrencia — Demostrar con el JMM un fallo de publicación insegura; explicar pinning
-- [ ] JVM — Explicar qué hace el JIT con un método caliente y cuándo desoptimiza
-- [ ] GC — Elegir recolector para tres perfiles de carga y justificar
-- [ ] Plataforma — ¿Qué restricciones impone la encapsulación fuerte a frameworks de DI?
-- [ ] Build — Resolver un conflicto de dependencias transitivas
-- [ ] Persistencia — Diagnosticar un N+1 y una anomalía de aislamiento
-- [ ] Spring — Explicar por qué `@Transactional` falla en autoinvocación
-- [ ] Arquitectura — Justificar un monolito modular frente a microservicios para un caso concreto
-- [ ] Distribuidos — Diseñar una saga con compensaciones y explicar "exactly-once"
-- [ ] Producción — Reconstruir un incidente de OOM en contenedor a partir de logs y JFR
-- [ ] Versiones — Dado un fragmento, indicar la versión mínima de Java que lo compila
+### 16_4 Autoevaluación de dominio (preguntas difíciles por área)
+- [ ] 4.1 Lenguaje — ¿Qué imprime un fragmento con caché de `Integer`, ternario con boxing y `+=` en `byte`? Explicar cada resultado
+- [ ] 4.2 POO — ¿Cómo se rompe el contrato de `equals` en una jerarquía con `instanceof` y cómo lo resuelve el uso de records y sealed?
+- [ ] 4.3 Colecciones — Explicar `HashMap.resize` y treeificación y construir un caso de colisión
+- [ ] 4.3 Genéricos — ¿Por qué `List<? extends Number>` no permite `add`? Ejemplo con PECS
+- [ ] 4.3 Streams — ¿Qué sucede con `sorted().limit()` en un stream paralelo infinito?
+- [ ] 4.4 Concurrencia — Demostrar con el JMM un fallo de publicación insegura; explicar pinning
+- [ ] 4.4 JVM — Explicar qué hace el JIT con un método caliente y cuándo desoptimiza
+- [ ] 4.4 GC — Elegir recolector para tres perfiles de carga y justificar
+- [ ] 4.5 Plataforma — ¿Qué restricciones impone la encapsulación fuerte a frameworks de DI?
+- [ ] 4.5 Build — Resolver un conflicto de dependencias transitivas
+- [ ] 4.5 Persistencia — Diagnosticar un N+1 y una anomalía de aislamiento
+- [ ] 4.6 Spring — Explicar por qué `@Transactional` falla en autoinvocación
+- [ ] 4.6 Arquitectura — Justificar un monolito modular frente a microservicios para un caso concreto
+- [ ] 4.6 Distribuidos — Diseñar una saga con compensaciones y explicar "exactly-once"
+- [ ] 4.7 Producción — Reconstruir un incidente de OOM en contenedor a partir de logs y JFR
+- [ ] 4.7 Versiones — Dado un fragmento, indicar la versión mínima de Java que lo compila
 
-### Certificación
-- [ ] Oracle Certified Professional: Java SE 21 Developer, examen 1Z0-830
-- [ ] Oracle Certified Professional: Java SE 25 Developer, examen 1Z0-831 — 50 preguntas, 120 min, 68% para aprobar, costo aproximado USD 245 (sin verificar: datos de sitios de terceros; confirmar en la página de certificación de Oracle)
-- [ ] Preparar con simulacros y revisar el temario oficial actualizado (sin verificar)
-- [ ] Certificaciones de nube y Kubernetes como complemento (opcional)
+### 16_5 Certificación
+- [ ] 5.1 Oracle Certified Professional: Java SE 21 Developer, examen 1Z0-830
+- [ ] 5.2 Oracle Certified Professional: Java SE 25 Developer, examen 1Z0-831 — 50 preguntas, 120 min, 68% para aprobar, costo aproximado USD 245 (sin verificar: datos de sitios de terceros; confirmar en la página de certificación de Oracle)
+- [ ] 5.3 Preparar con simulacros y revisar el temario oficial actualizado (sin verificar)
+- [ ] 5.3 Certificaciones de nube y Kubernetes como complemento (opcional)
 
-### Lecturas
-- [ ] The Java Language Specification (JLS) — https://docs.oracle.com/javase/specs/
-- [ ] The Java Virtual Machine Specification (JVMS)
-- [ ] Effective Java — Joshua Bloch
-- [ ] Java Concurrency in Practice — Brian Goetz et al.
-- [ ] Modern Java in Action — Raoul-Gabriel Urma et al.
-- [ ] Java Performance — Scott Oaks
-- [ ] Optimizing Cloud Native Java — Ben Evans
-- [ ] Clean Code — Robert C. Martin
-- [ ] Refactoring — Martin Fowler
-- [ ] Domain-Driven Design — Eric Evans
-- [ ] Designing Data-Intensive Applications — Martin Kleppmann
-- [ ] Head First Design Patterns / Design Patterns (GoF)
-- [ ] Java Generics and Collections — Naftalin y Wadler
-- [ ] Spring in Action — Craig Walls
+### 16_6 Lecturas
+- [ ] 6.1 The Java Language Specification (JLS) — https://docs.oracle.com/javase/specs/
+- [ ] 6.1 The Java Virtual Machine Specification (JVMS)
+- [ ] 6.1 Effective Java — Joshua Bloch
+- [ ] 6.2 Java Concurrency in Practice — Brian Goetz et al.
+- [ ] 6.2 Modern Java in Action — Raoul-Gabriel Urma et al.
+- [ ] 6.2 Java Performance — Scott Oaks
+- [ ] 6.3 Optimizing Cloud Native Java — Ben Evans
+- [ ] 6.3 Clean Code — Robert C. Martin
+- [ ] 6.3 Refactoring — Martin Fowler
+- [ ] 6.4 Domain-Driven Design — Eric Evans
+- [ ] 6.4 Designing Data-Intensive Applications — Martin Kleppmann
+- [ ] 6.4 Head First Design Patterns / Design Patterns (GoF)
+- [ ] 6.5 Java Generics and Collections — Naftalin y Wadler
+- [ ] 6.5 Spring in Action — Craig Walls
 
-### Mantenerse al día
-- [ ] Seguir el índice de JEPs — https://openjdk.org/jeps/
-- [ ] Páginas de cada release — https://openjdk.org/projects/jdk/NN/
-- [ ] https://inside.java/ y notas de versión del JDK
-- [ ] Listas de correo de OpenJDK (amber-dev, loom-dev, valhalla-dev, etc.)
-- [ ] Conferencias — JavaOne, Devoxx, JavaZone, QCon, Spring I/O
-- [ ] Boletines — JVM Weekly, Foojay
-- [ ] Actualizar este roadmap cada seis meses — ver [[Java 00 - Indice]]
+### 16_7 Mantenerse al día
+- [ ] 7.1 Seguir el índice de JEPs — https://openjdk.org/jeps/
+- [ ] 7.1 Páginas de cada release — https://openjdk.org/projects/jdk/NN/
+- [ ] 7.1 https://inside.java/ y notas de versión del JDK
+- [ ] 7.2 Listas de correo de OpenJDK (amber-dev, loom-dev, valhalla-dev, etc.)
+- [ ] 7.2 Conferencias — JavaOne, Devoxx, JavaZone, QCon, Spring I/O
+- [ ] 7.2 Boletines — JVM Weekly, Foojay
+- [ ] 7.3 Actualizar este roadmap cada seis meses — ver [[Java 00 - Indice]]
 
 ## Preguntas de dominio
 1. ¿Qué enseñó cada salto de la migración 8 → 25 del proyecto legado?
